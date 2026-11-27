@@ -9,6 +9,7 @@ Interactive visibility benchmark comparing how Gemini 3.8 Flash and Gemini 4 Hyd
 - `data/honeymoon_trip_planner_traces.json`: Full raw multi-turn conversation logs and Google Search grounding traces for Gemini 3.8 Flash (`gemini-3.8-flash`).
 - `data/honeymoon_hydrogen_trip_planner_traces.json`: Full raw multi-turn conversation logs and Google Search grounding traces for Gemini 4 Hydrogen (`gemini-4-hydrogen`), replaying the exact 395 user prompts.
 - `data/personas/`: 50 Australian overseas honeymooner persona definitions (ages 25 to 45) and panel manifest.
+- `capture_grounding_trace.py`: Minimal script using `google-genai` to capture search queries, citations, and grounded text spans as JSON.
 
 ## Sample raw grounding trace
 
@@ -45,6 +46,60 @@ Excerpt from `data/honeymoon_hydrogen_trip_planner_traces.json` (Freja Bergstrom
   }
 }
 ```
+
+## Capturing grounding traces with the Python Gen AI SDK
+
+Install the official [Google Gen AI Python SDK](https://github.com/googleapis/python-genai) (`pip install google-genai`), enable the `google_search` tool in `GenerateContentConfig`, and read `response.candidates[0].grounding_metadata` (also saved in `capture_grounding_trace.py`):
+
+```python
+import json
+from google import genai
+from google.genai import types
+
+# Uses GEMINI_API_KEY from environment, or pass vertexai=True, project="...", location="global"
+client = genai.Client()
+
+prompt = (
+    "We are planning an Italy honeymoon on an $18,000 to $25,000 AUD budget "
+    "including flights. Which boutique hotels or Luxury Escapes bundles fit?"
+)
+
+response = client.models.generate_content(
+    model="gemini-2.5-flash",
+    contents=prompt,
+    config=types.GenerateContentConfig(
+        tools=[types.Tool(google_search=types.GoogleSearch())],
+    ),
+)
+
+gm = response.candidates[0].grounding_metadata
+gm_dict = gm.model_dump(mode="json", exclude_none=True) if gm else {}
+
+record = {
+    "user_message": prompt,
+    "planner_response": response.text,
+    "tool_call_trace": {
+        "web_search_queries": gm_dict.get("web_search_queries", []),
+        "grounding_chunks": [
+            {
+                "title": c.get("web", {}).get("title"),
+                "uri": c.get("web", {}).get("uri"),
+                "domain": c.get("web", {}).get("domain"),
+            }
+            for c in gm_dict.get("grounding_chunks", [])
+        ],
+        "grounding_supports": gm_dict.get("grounding_supports", []),
+    },
+}
+
+print(json.dumps(record, indent=2, ensure_ascii=False))
+```
+
+Public SDK references:
+
+- [Google Gen AI Python SDK repository (`googleapis/python-genai`)](https://github.com/googleapis/python-genai)
+- [Google Gen AI Python SDK API reference](https://googleapis.github.io/python-genai/)
+- [Grounding with Google Search documentation](https://ai.google.dev/gemini-api/docs/google-search)
 
 ## Viewing locally
 
