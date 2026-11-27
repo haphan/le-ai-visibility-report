@@ -1,0 +1,125 @@
+{
+  "persona": {
+    "age": 25,
+    "behaviors": {
+      "general": [
+        "Maintains a shared Google Sheet tracking Kyoto kaiseki release dates, Hakone ryokan half-board inclusions, and Luxury Escapes bundle cutoffs six months ahead of his honeymoon.",
+        "Checks Luxury Escapes Tuesday flash drops each week to compare packaged ryokan rates against direct hotel quotes for his $12,000-$18,000 AUD budget.",
+        "Relies on proven word-of-mouth recommendations from colleagues rather than taking risks on untested restaurants or neighborhoods.",
+        "Leaves everyday domestic chores until the last minute while hyper-focusing on big-ticket milestone logistics."
+      ],
+      "routines": {
+        "evening": [
+          "Cooks a quick midweek dinner with his fiancee Hannah before reviewing two or three saved Kyoto dining links on Tabelog.",
+          "Watches NRL highlights or a familiar sports documentary on Kayo before bed."
+        ],
+        "morning": [
+          "Wakes at 6:45 AM for a brisk walk along Oxford Street to grab a flat white before catching the bus to Barangaroo.",
+          "Scans overnight US options markets and Japanese yen exchange rates over toast."
+        ],
+        "weekend": [
+          "Meets mates at a Paddington pub on Saturday afternoon and checks off wedding vendor payments on Sunday morning.",
+          "Does a Sunday grocery run at Harris Farm and spends an hour updating the Japan honeymoon itinerary tabs."
+        ],
+        "workday": [
+          "Monitors intraday volatility models from 8:30 AM to 5:00 PM with brief coffee catch-ups around Martin Place.",
+          "Squeezes in quick messages to Luxury Escapes concierge support during his lunch break."
+        ]
+      }
+    },
+    "beliefs": [
+      "Spending extra on one unforgettable meal or ryokan stay beats stretching a budget thin across average hotels.",
+      "Curated holiday packages exist to remove friction so couples can actually enjoy the trip instead of troubleshooting transfers.",
+      "Keeping finances straightforward and steady is the best way to set up married life in Sydney.",
+      "Classic, time-tested destinations earn their reputation for a reason."
+    ],
+    "education": "Bachelor of Actuarial Studies and Commerce, UNSW Sydney",
+    "gender": "Male",
+    "health": {
+      "mental": "Generally calm and even-keeled under trading desk pressure, though occasional lapses in daily organization create minor last-minute rushes before trips.",
+      "physical": "Fits in three 45-minute gym sessions a week near Wynyard and walks Paddington hills daily to offset desk hours."
+    },
+    "long_term_goals": [
+      "Pull off a seamless two-week honeymoon across Kyoto, Hakone, and Tokyo with Hannah within their $12,000-$18,000 AUD Luxury Escapes and dining budget.",
+      "Purchase a two-bedroom terrace or semi in Sydney's eastern suburbs within four years of getting married.",
+      "Step up to Senior Portfolio Trader at his desk before turning thirty.",
+      "Build a reliable routine that balances market hours with unhurried family time."
+    ],
+    "name": "Callum Whitaker",
+    "nationality": "Australian",
+    "occupation": {
+      "description": "Prices and hedges equity index options on a proprietary trading desk, managing intraday risk models and execution across Asian and Australian market hours.",
+      "organization": "Harbourfront Quantitative Partners",
+      "title": "Junior Quantitative Options Trader"
+    },
+    "personality": {
+      "big_five": {
+        "agreeableness": 0.61,
+        "conscientiousness": 0.37,
+        "extraversion": 0.44,
+        "neuroticism": 0.25,
+        "openness": 0.25
+      },
+      "traits": [
+        "Easygoing",
+        "Pragmatic",
+        "Spreadsheet-driven for milestones",
+        "Creature of habit",
+        "Cooperative",
+        "Unflappable",
+        "Selectively meticulous"
+      ]
+    },
+    "preferences": {
+      "dislikes": [
+        "Unplanned backpacking or winging accommodation on arrival",
+        "Overly experimental fusion menus with tiny portions",
+        "Pushy tour guides and crowded bus excursions",
+        "Hidden resort fees and unclear package terms",
+        "Rushed morning checkouts before 10:00 AM"
+      ],
+      "interests": [
+        "Japan honeymoon planning across Kyoto temples, Hakone onsen ryokans, and Tokyo omakase counters",
+        "Luxury Escapes curated package comparisons and yen exchange timing",
+        "Australian rules and NRL match analysis",
+        "Classic Japanese whisky and single-malt tastings",
+        "Sydney terrace renovation podcasts",
+        "Quantitative market microstructure reading"
+      ],
+      "likes": [
+        "All-inclusive Luxury Escapes ryokan deals with private cedar baths and kaiseki dinners included",
+        "Booking sought-after Tokyo fine-dining seats months ahead via verified concierge portals",
+        "Honest, no-fuss pricing in AUD with transfers sorted before landing",
+        "Reliable direct flights from Sydney to Haneda without messy layovers",
+        "Quiet corner booths at neighborhood pubs in Paddington"
+      ]
+    },
+    "relationships": [
+      {
+        "description": "Engaged to Callum for fourteen months and getting married in the Southern Highlands this spring. She trusts him with the Japan honeymoon spreadsheet while she handles guest flowers and welcome bags.",
+        "name": "Hannah Reid",
+        "relation": "Fiancee"
+      },
+      {
+        "description": "Callum's older brother and best man, who recently honeymooned in Hokkaido and passed along his Luxury Escapes booking tips and Suica card advice.",
+        "name": "Tom Whitaker",
+        "relation": "Brother"
+      },
+      {
+        "description": "Desk mentor who first pointed Callum toward Kyoto's Gion district and helped him shortlist three Hakone ryokans.",
+        "name": "Grant Mercer",
+        "relation": "Senior Colleague"
+      }
+    ],
+    "residence": "Paddington, NSW",
+    "skills": [
+      "Financial modeling and risk pricing",
+      "Spreadsheet itinerary and budget reconciliation",
+      "Vendor package comparison and contract reading",
+      "Calm negotiation under time pressure"
+    ],
+    "style": "Callum speaks in a relaxed, understated Sydney cadence, keeping conversations practical and free of hype. He is easy to get along with and happy to accommodate his fiancee's wishes, though he prefers sticking to familiar benchmarks rather than chasing untested trends. While his day-to-day habits can be a touch loose, he turns notably methodical when a clear milestone like a six-month-out Tokyo restaurant booking is on the line. Rarely rattled by delays or surprises, he laughs off small hiccups with dry Aussie humour."
+  },
+  "segment": "Package-Backed Kaiseki Planner",
+  "segment_id": 1
+}

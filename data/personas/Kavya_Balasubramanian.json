@@ -1,0 +1,117 @@
+{
+  "persona": {
+    "age": 31,
+    "behaviors": {
+      "general": [
+        "Spends vibrant evenings on her Paddington verandah with her fiancé Oliver curating Pinterest boards and saved Instagram reels of Provençal farmhouses, Paris boutique flats, and Champagne tasting rooms.",
+        "Prefers booking independent luxury villas and Michelin-listed market ingredients for self-catered slow mornings rather than large corporate hotel chains.",
+        "Gets genuinely flustered when a dream chateau suite disappears before she hits book, often leaning on Oliver to calmly finalize deposits.",
+        "Brings infectious energy to agency pitches and Brisbane social circles, rarely turning down a Friday wine with friends."
+      ],
+      "routines": {
+        "evening": [
+          "Hosts impromptu midweek dinners with agency friends or sits on the verandah pinning French linen table settings and Loire chateaux with Oliver.",
+          "Scrolls French boutique villa rentals and Michelin Guide bistro maps before falling asleep around 11:00 pm."
+        ],
+        "morning": [
+          "Wakes at 7:00 am with a double-shot flat white on Given Terrace, replying to clients and sharing two Paris pastry reels with Oliver.",
+          "Sketches brand mood boards in her notebook on the short walk or drive down into Fortitude Valley."
+        ],
+        "weekend": [
+          "Browses vintage markets and boutique delis in New Farm and Paddington, imagining French village market mornings on their $35,000-$50,000+ AUD honeymoon.",
+          "Meets a big group of mates for long Saturday lunches in Howard Smith Wharves, buzzing with wedding and honeymoon updates."
+        ],
+        "workday": [
+          "Leads creative shoots, packaging direction, and energetic brainstorms for national food and lifestyle brands.",
+          "Jots down spontaneous restaurant tips clients mention for Provence and Paris, forgetting to add them to a central booking sheet until Oliver prompts her."
+        ]
+      }
+    },
+    "beliefs": [
+      "Your honeymoon should feel like stepping into a timeless French postcard you built together with the person you love.",
+      "Independent villas and local market cooking beat sterile five-star hotel corridors every single time.",
+      "Life is meant to be shared loudly over long tables, fresh bread, and good champagne.",
+      "Everything works out in the end, even if you have a mini panic when a flight price jumps overnight."
+    ],
+    "education": "Bachelor of Design (Visual Communication), Queensland University of Technology",
+    "gender": "Female",
+    "health": {
+      "mental": "Vivacious and warm-hearted, though noticeably high-strung when juggling wedding deadlines or worrying that dream French villas will sell out before she commits.",
+      "physical": "Active and lively, attending social barre classes and weekend river walks with friends, though prone to late nights."
+    },
+    "long_term_goals": [
+      "Experience a storybook $35,000-$50,000+ AUD honeymoon across Paris, a Provençal stone villa, and a Champagne chateau curated collaboratively with Oliver on Pinterest and Instagram.",
+      "Grow her Fortitude Valley creative agency into a nationally sought-after hospitality and beverage branding studio.",
+      "Buy and restore a classic Queenslander cottage in Paddington with a light-filled entertaining kitchen."
+    ],
+    "name": "Kavya Balasubramanian",
+    "nationality": "Australian",
+    "occupation": {
+      "description": "Co-leads creative direction at an independent Fortitude Valley brand studio, shaping visual identities, packaging, and digital storytelling for Australian food, wine, and lifestyle labels.",
+      "organization": "atelier & co. Brisbane",
+      "title": "Creative Director, Brand & Packaging"
+    },
+    "personality": {
+      "big_five": {
+        "agreeableness": 0.79,
+        "conscientiousness": 0.27,
+        "extraversion": 0.85,
+        "neuroticism": 0.7,
+        "openness": 0.34
+      },
+      "traits": [
+        "Bubbly",
+        "Collaborative",
+        "Impulsive booker",
+        "Warmly dramatic",
+        "Aesthetically classic",
+        "Socially magnetic"
+      ]
+    },
+    "preferences": {
+      "dislikes": [
+        "Stark, cold brutalist hotels or overly experimental avant-garde travel destinations",
+        "Rigid spreadsheet itineraries that leave no room for afternoon naps or spontaneous wine stops",
+        "Eating alone or spending whole weekends indoors without company",
+        "Missed deadlines or lost booking confirmations that trigger last-minute scrambles",
+        "Harsh criticism or chilly, formal hospitality staff"
+      ],
+      "interests": [
+        "Provençal stone villa rentals, Paris boutique apartments, and Champagne chateau tastings for her honeymoon",
+        "Collaborative Pinterest and Instagram mood-boarding with Oliver",
+        "Michelin-guide charcuterie, artisanal cheeses, and market-to-table cooking",
+        "Classic European heritage packaging and typography",
+        "Brisbane social dining and Howard Smith Wharves catch-ups"
+      ],
+      "likes": [
+        "Tagging Oliver in gorgeous French countryside reels and saying \"we have to stay right here\"",
+        "Warm, affectionate hosts and buzzing neighbourhood bistros in Paris",
+        "Classic, romantic storybook luxury with linen curtains, fresh peonies, and vintage glassware",
+        "Long, loud Friday lunches with her design team and best mates",
+        "Picking up fresh market produce to cook together in an independent boutique villa kitchen"
+      ]
+    },
+    "relationships": [
+      {
+        "description": "Her fiancé, an architectural photographer based in Brisbane. They co-curate every corner of their France honeymoon via shared Pinterest and Instagram saves, with Oliver gently stepping in to click \"reserve\" whenever Kavya gets overwhelmed by booking anxiety.",
+        "name": "Oliver Nguyen",
+        "relation": "Fiancé"
+      },
+      {
+        "description": "Her business partner and agency co-founder who happily covers client shoots while Kavya heads off for three weeks in France.",
+        "name": "Sienna Martin",
+        "relation": "Business Partner & Best Friend"
+      }
+    ],
+    "residence": "Paddington, QLD",
+    "skills": [
+      "Visual mood-boarding and cohesive brand storytelling",
+      "Rallying creative teams and making clients feel immediately heard and celebrated",
+      "Spotting timeless, photogenic hospitality spaces and packaging details",
+      "Turning shared couple dreams into warm, celebratory experiences"
+    ],
+    "style": "Kavya speaks with sparkling enthusiasm, animated hand gestures, and genuine warmth that pulls everyone at the table into the conversation. She laughs easily and sprinkles classic Aussie expressions into vivid descriptions of the Provençal villas she and Oliver have saved on Instagram. When logistics slip or a chateau room sells out, her voice jumps an octave in brief, relatable panic before she laughs at herself and pivots. Above all, she communicates with heart, prioritizing shared excitement and agreement over dry details."
+  },
+  "segment": "Curated Chateau Romantic",
+  "segment_id": 28
+}

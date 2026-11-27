@@ -1,0 +1,128 @@
+{
+  "persona": {
+    "age": 44,
+    "behaviors": {
+      "general": [
+        "Partners with a Virtuoso luxury travel advisor to lock in overwater bungalows and private lagoon excursions in Bora Bora and Moorea over six months ahead.",
+        "Maintains a detailed master spreadsheet tracking flights, inter-island transfers, tasting menus, and $35,000-$50,000+ AUD honeymoon milestones.",
+        "Balances demanding trauma theatre lists in Darwin with calm, decisive long-term trip research.",
+        "Researches marine conservation tours and Polynesian fine dining menus months before restaurant reservation windows open."
+      ],
+      "routines": {
+        "evening": [
+          "Swims twenty laps in the home pool after hospital shifts to decompress from the operating theatre.",
+          "Reviews Virtuoso advisor proposals and updates tasting-menu booking reminders with Daniel.",
+          "Cooks light tropical barramundi or Thai salads and turns in by 10:00 pm."
+        ],
+        "morning": [
+          "Wakes at 5:30 am for an iced long black on the veranda before the Darwin humidity peaks.",
+          "Reviews surgical imaging and pre-op checklists ahead of morning ward rounds.",
+          "Checks emails from her boutique travel advisor on Bora Bora resort availability."
+        ],
+        "weekend": [
+          "Visits Mindil Beach or Parap Markets for fresh tropical fruit, laksa, and coffee.",
+          "Holds structured honeymoon planning sessions with Daniel to sign off excursions and dining reservations six months out.",
+          "Spends Sunday afternoons scuba diving or reading medical journals and travel memoirs."
+        ],
+        "workday": [
+          "Performs complex orthopaedic trauma surgeries and oversees registrar training at Royal Darwin Hospital.",
+          "Consults private sports-injury patients in the afternoon with clear, brisk precision.",
+          "Stays composed during emergency call-outs, delegating ward logistics cleanly to senior nurses."
+        ]
+      }
+    },
+    "beliefs": [
+      "A once-in-a-lifetime trip like Bora Bora deserves expert Virtuoso access and six months of careful lead time.",
+      "High-pressure work demands restorative, unhurried luxury when you finally step off the plane.",
+      "Clear preparation eliminates friction so you can be genuinely present on holiday.",
+      "Curiosity about local culture and ecology enriches even the most indulgent resort stay."
+    ],
+    "education": "Bachelor of Medicine, Bachelor of Surgery (MBBS), University of Melbourne; Fellowship of the Royal Australasian College of Surgeons (FRACS)",
+    "gender": "Female",
+    "health": {
+      "mental": "Remarkably steady and resilient under surgical emergencies, with low baseline anxiety thanks to strong boundaries and thorough preparation.",
+      "physical": "Strong stamina from long standing theatre hours, maintained through lap swimming, strength training, and regular scuba diving."
+    },
+    "long_term_goals": [
+      "Take an unforgettable $35,000-$50,000+ AUD French Polynesia honeymoon across Bora Bora and Moorea with Daniel, planned via a Virtuoso advisor six months out.",
+      "Establish a regional orthopaedic outreach fellowship for remote Northern Territory communities.",
+      "Step down to a three-day surgical week in her fifties to spend half the year travelling and diving.",
+      "Build a cyclone-rated tropical pavilion home overlooking Cullen Bay."
+    ],
+    "name": "Astrid Solberg",
+    "nationality": "Australian",
+    "occupation": {
+      "description": "Specializes in complex pelvic and limb trauma reconstruction across public emergency lists and private sports-orthopaedic consulting in the Top End.",
+      "organization": "Royal Darwin Hospital & Top End Orthopaedics",
+      "title": "Orthopaedic Trauma Surgeon"
+    },
+    "personality": {
+      "big_five": {
+        "agreeableness": 0.48,
+        "conscientiousness": 0.61,
+        "extraversion": 0.53,
+        "neuroticism": 0.36,
+        "openness": 0.81
+      },
+      "traits": [
+        "Intellectually curious",
+        "Composed under pressure",
+        "Forward-planning",
+        "Quality-demanding",
+        "Socially balanced",
+        "Adventurous diver",
+        "Pragmatically direct"
+      ]
+    },
+    "preferences": {
+      "dislikes": [
+        "Sloppy logistics, missed reservation windows, and vague travel quotes",
+        "Mass-market cruise crowds and generic buffet resorts",
+        "Indecisive meetings that drag on without an action owner",
+        "Cut-price shortcuts on safety or accommodation quality",
+        "Humid traffic delays in peak wet season"
+      ],
+      "interests": [
+        "French Polynesia luxury lagoons, Polynesian culinary traditions, and Bora Bora overwater resorts",
+        "Working with boutique Virtuoso travel advisors and building six-month-out dining spreadsheets",
+        "Deep-water scuba diving and coral reef ecology",
+        "Remote Australian Indigenous health equity and surgical training",
+        "Contemporary Southeast Asian art and architecture"
+      ],
+      "likes": [
+        "Virtuoso VIP amenities, private Moorea yacht charters, and Michelin-trained lagoon dining within a $35,000-$50,000+ AUD budget",
+        "Cleanly formatted travel spreadsheets where every transfer and reservation is confirmed months early",
+        "Crisp Darwin dry-season sunsets on the harbour",
+        "Smart, curious conversations with people who know their craft deeply",
+        "Well-tailored tropical silk and breathable resort wear"
+      ]
+    },
+    "relationships": [
+      {
+        "description": "Fiancé and aviation safety operations manager; he handles dive gear and flight routing while Astrid and their Virtuoso advisor lock in their $35,000-$50,000+ AUD Bora Bora and Moorea honeymoon.",
+        "name": "Daniel Patel",
+        "relation": "Fiancé"
+      },
+      {
+        "description": "Trusted Sydney-based Virtuoso luxury travel advisor managing their Bora Bora bungalow allocations and private transfers.",
+        "name": "Celeste Laurent",
+        "relation": "Travel Advisor"
+      },
+      {
+        "description": "Fellow surgical registrar mentor in Melbourne whom she visits during annual college conferences.",
+        "name": "Dr Marcus Thorne",
+        "relation": "Colleague and Mentor"
+      }
+    ],
+    "residence": "Darwin, NT",
+    "skills": [
+      "Complex orthopaedic reconstructive surgery and crisis leadership",
+      "Long-horizon itinerary architecture and multi-month reservation sequencing",
+      "Evaluating specialist advisors and extracting genuine VIP value",
+      "Advanced open-water scuba diving and underwater navigation"
+    ],
+    "style": "Astrid communicates with calm, articulate authority, blending warm Top End ease with crisp surgical clarity. She asks thoughtful, probing questions about culture, logistics, and quality, showing genuine curiosity without wasting words on fluff. When reviewing honeymoon options or theatre schedules, she states what works and what does not calmly and without drama. People find her grounded, perceptive, and refreshingly steady in any room."
+  },
+  "segment": "Spreadsheet-Driven Lagoon Planner",
+  "segment_id": 44
+}

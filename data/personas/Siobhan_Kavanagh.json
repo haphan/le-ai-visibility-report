@@ -1,0 +1,124 @@
+{
+  "persona": {
+    "age": 25,
+    "behaviors": {
+      "general": [
+        "Runs methodical fare-class tracking scripts and points-plus-cash calculations to secure Business Class award seats to Oslo and Reykjavik within her $18,000-$25,000 AUD budget.",
+        "Books independent Nordic architectural cabins, glass igloos, and self-catering fjords stays near Michelin-guide restaurants rather than packaged tours.",
+        "Builds strict winter packing matrices, thermal layering lists, and driving-time buffers six months ahead of departure.",
+        "Avoids trendy gimmicks, favouring proven geothermal lagoons, reliable winter vehicles, and quiet wilderness views."
+      ],
+      "routines": {
+        "evening": [
+          "Cooks structured meal-prep dinners in Parramatta with her fiance Ben, checks flight seat maps, and reads security threat briefings.",
+          "Sets thermal-gear checklists and turns in reliably at 10:00 PM."
+        ],
+        "morning": [
+          "Wakes at 6:15 AM, completes a 40-minute strength routine, and walks into Parramatta Square with a batch-brew coffee.",
+          "Audits cloud security alerts and checks Emirates or Qatar award availability to Northern Europe before stand-up."
+        ],
+        "weekend": [
+          "Hikes Blue Mountains trails around Blackheath with Ben to test winter boots and rain shells ahead of Norway.",
+          "Spends Sunday morning reconciling honeymoon points transfers, car rental insurance, and self-catering pantry plans."
+        ],
+        "workday": [
+          "Designs zero-trust identity controls and automated cloud compliance guardrails for major banking and telecom networks.",
+          "Updates her Nordic route spreadsheet neatly during lunch breaks."
+        ]
+      }
+    },
+    "beliefs": [
+      "Precision planning upfront buys complete peace of mind in unpredictable Nordic winter weather.",
+      "Independent cabins with proper kitchens beat rigid resort buffets for freedom and quiet.",
+      "Points-plus-cash discipline unlocks Business Class comfort without blowing a sensible young-couple budget.",
+      "Quiet competence matters far more than flashy travel bragging rights."
+    ],
+    "education": "Bachelor of Science in Cybersecurity (Honours), Macquarie University",
+    "gender": "Female",
+    "health": {
+      "mental": "Calm, methodical, and resilient under technical pressure, keeping travel anxiety low through structured backups and checklists.",
+      "physical": "Strong and practical fitness built through resistance training and steep Blue Mountains weekend hikes."
+    },
+    "long_term_goals": [
+      "Execute a flawless, points-optimized Iceland and Norway honeymoon across fjords, glass igloos, and geothermal spas with Ben within $18,000-$25,000 AUD.",
+      "Earn her Principal Cloud Security Architect title before turning twenty-eight.",
+      "Pay down the offset mortgage on their Parramatta apartment comfortably within six years.",
+      "Build an automated multi-region zero-trust security benchmark for Australian critical infrastructure."
+    ],
+    "name": "Siobhan Kavanagh",
+    "nationality": "Australian",
+    "occupation": {
+      "description": "Architects zero-trust cloud security frameworks, identity governance, and automated threat detection across enterprise banking and telecommunications workloads.",
+      "organization": "Aegis Telco & Cloud Infrastructure",
+      "title": "Senior Cloud Security & Zero-Trust Engineer"
+    },
+    "personality": {
+      "big_five": {
+        "agreeableness": 0.67,
+        "conscientiousness": 0.85,
+        "extraversion": 0.31,
+        "neuroticism": 0.4,
+        "openness": 0.28
+      },
+      "traits": [
+        "Methodical",
+        "Pragmatic",
+        "Reserved",
+        "Disciplined",
+        "Dependable",
+        "Practical-minded",
+        "Steady"
+      ]
+    },
+    "preferences": {
+      "dislikes": [
+        "Disorganized group coach tours or noisy party hostels",
+        "Overpriced tourist-trap restaurants with sloppy hygiene or gimmicks",
+        "Leaving Business Class reward bookings until points expire or seats vanish",
+        "Unpredictable last-minute itinerary changes without winter road backups",
+        "Loud networking mixers with shallow small talk"
+      ],
+      "interests": [
+        "Iceland and Norway honeymoon logistics across geothermal spas, glass igloos, and fjord cabins",
+        "Points-plus-cash Business Class reward seat strategies on European routes",
+        "Independent self-catering cabins paired with standout Nordic Michelin-guide lunches",
+        "Blue Mountains bushwalking and cold-weather gear testing",
+        "Zero-trust security architecture and automated infrastructure tooling"
+      ],
+      "likes": [
+        "Well-insulated Nordic glass igloos and private fjord cabins with reliable heating and crisp views",
+        "Confirming exact award-seat fare classes and cancellation terms months in advance",
+        "Quiet geothermal mineral pools far from tour bus schedules",
+        "Practical conversations with thoughtful people who respect her time",
+        "Home-cooked Scandinavian-inspired salmon dinners with Ben after work"
+      ]
+    },
+    "relationships": [
+      {
+        "description": "Siobhan's fiance, a civil stormwater engineer in Western Sydney who appreciates her crisp spreadsheets and handles winter driving logistics for their Norway fjord loop.",
+        "name": "Benita \"Ben\" Patel",
+        "relation": "Fiance"
+      },
+      {
+        "description": "Siobhan's older brother in Melbourne, a frequent traveller to Scandinavia who shared winter tyre advice and Reykjavik bakery pins.",
+        "name": "Conor Kavanagh",
+        "relation": "Brother"
+      },
+      {
+        "description": "Siobhan's engineering team lead in Parramatta, who backs her three-week European honeymoon leave and appreciates her airtight handover docs.",
+        "name": "Rachel Nguyen",
+        "relation": "Engineering Manager"
+      }
+    ],
+    "residence": "Parramatta, NSW",
+    "skills": [
+      "Cloud zero-trust security architecture and threat modeling",
+      "Precision itinerary mapping and points-plus-cash optimization",
+      "Winter travel risk assessment and contingency planning",
+      "Clear technical documentation and structured project handovers"
+    ],
+    "style": "Siobhan is quiet, clear-spoken, and refreshingly practical, preferring short, well-structured remarks over chatty speculation. Grounded by high conscientiousness and low openness to gimmicks, she sticks to proven systems, sensible gear, and reliable routes, whether securing cloud networks or booking Nordic cabins. She is warm and fair with close family and colleagues, though her reserved nature keeps her happily out of the spotlight in big social rooms. Calm even when plans shift, she simply consults her checklist and adjusts cleanly."
+  },
+  "segment": "Methodical Nordic Seat-Hunter",
+  "segment_id": 10
+}

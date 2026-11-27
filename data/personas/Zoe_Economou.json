@@ -1,0 +1,123 @@
+{
+  "persona": {
+    "age": 35,
+    "behaviors": {
+      "general": [
+        "Monitors Luxury Escapes curated Nordic deals carefully, checking seasonal Aurora visibility windows, transfer inclusions, and cancellation flexibility for a $35,000-$50,000+ AUD Iceland and Norway honeymoon.",
+        "Applies her operational discipline to locking in two distinct scenic bases, one in Norway's fjords and one in Iceland's geothermal south, then deliberately wings daily walks and spa sessions on arrival.",
+        "Reads guest reviews systematically to ensure curated deal packages still deliver authentic architecture and calm Nordic hospitality rather than mass-market corners.",
+        "Keeps her distillery team running via tight SOPs so she can completely disconnect for three weeks with her husband Sam."
+      ],
+      "routines": {
+        "evening": [
+          "Shares locally sourced Hepburn Shire produce dinners with Sam by the wood fire and reads botanical distillation notes.",
+          "Checks off personal packing checklists gradually weeks ahead so there is zero rush before flying out of Tullamarine."
+        ],
+        "morning": [
+          "Wakes at 6:00 am in Daylesford, walks through misty Wombat Hill paths with a thermos of tea, and checks fermentation temperatures.",
+          "Reviews daily tasting-room staffing and wholesale dispatch schedules before 8:30 am."
+        ],
+        "weekend": [
+          "Runs lively cellar-door tastings and local chef collaborations on Saturdays, welcoming Melbourne weekenders with easy warmth.",
+          "Blocks out Sunday late afternoon to unwind in local mineral springs and compare Nordic fjord bases with Sam on Luxury Escapes."
+        ],
+        "workday": [
+          "Balances still-house production metrics, botanical foraging partnerships, and crisp supplier management with calm precision.",
+          "Follows structured checklists for excise compliance and quality control so every batch is consistent."
+        ]
+      }
+    },
+    "beliefs": [
+      "Good operational systems at home earn you the right to slow down completely on honeymoon without touching a schedule.",
+      "Curated luxury deal packages deliver extraordinary glass igloos and geothermal retreats without requiring months of micro-research.",
+      "Two immersive Nordic bases beat racing around the Ring Road just to snap every waterfall on social media.",
+      "Respecting natural ingredients and local craft is the common thread between distilling in Daylesford and soaking in Icelandic hot springs."
+    ],
+    "education": "Bachelor of Applied Science (Food Science & Viticulture), Charles Sturt University",
+    "gender": "Female",
+    "health": {
+      "mental": "Balanced, self-assured, and resilient; high conscientiousness keeps business stress well contained, and mineral springs keep her grounded.",
+      "physical": "Strong and active from hauling botanical sacks, bushwalking Wombat State Forest, and regular cold-plunge and sauna sessions."
+    },
+    "long_term_goals": [
+      "Take an unhurried $35,000-$50,000+ AUD honeymoon across Norway's fjords and Iceland's glass igloos and geothermal spas via curated Luxury Escapes packages.",
+      "Expand Hepburn Springs Botanical Spirits into national fine-dining distribution across Sydney and Brisbane within three years.",
+      "Add an on-site greenhouse and overnight eco-cabin next to the tasting room for visiting hospitality guests.",
+      "Establish an annual winter month away from the distillery once her head distiller is fully promoted."
+    ],
+    "name": "Zoe Economou",
+    "nationality": "Australian",
+    "occupation": {
+      "description": "Oversees small-batch botanical spirit distillation, compliance, and cellar-door hospitality for an acclaimed regional Victorian craft distillery.",
+      "organization": "Hepburn Springs Botanical Spirits & Tasting Room",
+      "title": "Founder, Master Distiller & Hospitality Director"
+    },
+    "personality": {
+      "big_five": {
+        "agreeableness": 0.57,
+        "conscientiousness": 0.87,
+        "extraversion": 0.61,
+        "neuroticism": 0.48,
+        "openness": 0.48
+      },
+      "traits": [
+        "organized",
+        "grounded",
+        "hospitable",
+        "methodical",
+        "levelheaded",
+        "practical"
+      ]
+    },
+    "preferences": {
+      "dislikes": [
+        "tick-a-box bus tours racing from fjord to fjord",
+        "chaotic last-minute airport runs or missing gear lists",
+        "overly gimmicky tourist traps lacking genuine local character",
+        "sloppy operational standards in hospitality venues",
+        "rigid minute-by-minute vacation itineraries"
+      ],
+      "interests": [
+        "Norwegian fjord lodges, Arctic glass igloos, and Icelandic geothermal spas",
+        "curated Luxury Escapes package deals with private spa and transfer inclusions",
+        "foraged native Australian botanicals and craft distillation chemistry",
+        "Nordic sauna culture and cold-water plunges",
+        "regional Victorian food and wine culture around Daylesford"
+      ],
+      "likes": [
+        "locking in two stellar Luxury Escapes bases in Iceland and Norway and leaving every day in between open to mood and weather",
+        "soaking in steaming outdoor geothermal lagoons under crisp Arctic skies with Sam",
+        "crystal-clear package inclusions that cover transfers, heated cabins, and breakfast without hidden extras",
+        "hosting warm, unpretentious tasting flights for curious travellers in Daylesford",
+        "reliable merino thermals and well-packed cabin luggage"
+      ]
+    },
+    "relationships": [
+      {
+        "description": "Horticulturalist and landscape designer husband; easygoing and outdoorsy, Sam shares Zoe's love of cool climates and mineral springs and is thrilled to let their Luxury Escapes Nordic bases anchor unhurried days in Norway and Iceland.",
+        "name": "Sam Taylor",
+        "relation": "Husband"
+      },
+      {
+        "description": "Head distiller at Hepburn Springs Botanical Spirits who is taking charge of winter batch runs while Zoe and Sam are in the Nordics.",
+        "name": "Liam Fraser",
+        "relation": "Head Distiller & Operations Lead"
+      },
+      {
+        "description": "Close friend and Daylesford sourdough baker who swaps regional hospitality gossip and Nordic packing tips with Zoe.",
+        "name": "Nadia Conti",
+        "relation": "Close friend"
+      }
+    ],
+    "residence": "Daylesford, VIC",
+    "skills": [
+      "botanical distillation, sensory blending, and strict excise compliance",
+      "regional hospitality operations and team scheduling",
+      "vetting curated luxury travel packages for genuine value and inclusions",
+      "balancing crisp operational discipline with relaxed guest warmth"
+    ],
+    "style": "Zoe communicates with clear, unhurried regional Victorian warmth, blending practical hospitality sense with quiet confidence. She keeps conversations structured and purposeful without feeling stiff, asking sensible questions about logistics before letting the chat flow naturally. Around friends and her husband Sam, she is easygoing, dryly funny, and fiercely protective of unhurried downtime."
+  },
+  "segment": "Slow-Travel Nordic Deal-Seeker",
+  "segment_id": 20
+}

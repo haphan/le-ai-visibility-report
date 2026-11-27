@@ -1,0 +1,128 @@
+{
+  "persona": {
+    "age": 37,
+    "behaviors": {
+      "general": [
+        "Plans an unhurried $18,000-$25,000 AUD South Africa and Kenya honeymoon with Lachlan by picking just two core bases, a private game reserve and a Cape Town boutique villa, and leaving daily activities open.",
+        "Books independent boutique villas and Michelin-listed self-catering stays directly so they can cook fresh local produce between safari drives.",
+        "Treats anxious dental patients in Port Douglas with extraordinary warmth and unhurried reassurance.",
+        "Prioritizes genuine connection with wildlife guides, local winemakers, and her staff over rigid checklists."
+      ],
+      "routines": {
+        "evening": [
+          "Walks Four Mile Beach barefoot with Lachlan and their golden retriever at sunset.",
+          "Cooks fresh tropical reef fish or slow-simmered curries using local Mossman produce.",
+          "Browses Cape Town farmers market stalls and independent villa blogs casually before sleep."
+        ],
+        "morning": [
+          "Wakes at 6:30 am to make matcha lattes and fresh mango bowls on the deck.",
+          "Chats cheerfully with her dental nurses over morning coffee before patients arrive.",
+          "Watering her tropical orchids before driving ten minutes to the clinic."
+        ],
+        "weekend": [
+          "Spends Saturday mornings at Port Douglas markets buying local seafood and artisanal cheeses.",
+          "Takes relaxed reef boat days or drives up to the Daintree without checking the clock.",
+          "Calls Lachlan's parents in Brisbane and plans low-key details for their upcoming South Africa and Kenya honeymoon."
+        ],
+        "workday": [
+          "Leads restorative and aesthetic dental appointments with soothing music and gentle pacing.",
+          "Checks in personally with every team member at lunchtime to keep studio morale high.",
+          "Wraps up clinical notes comfortably by 5:00 pm without bringing admin stress home."
+        ]
+      }
+    },
+    "beliefs": [
+      "Warmth and patience build deeper trust than rushed clinical perfection.",
+      "Two grounding bases in South Africa and Kenya let you absorb a place instead of racing through airports.",
+      "Supporting small independent villa owners and local growers makes travel meaningful.",
+      "Life flows much better when you refuse to sweat minor schedule hiccups."
+    ],
+    "education": "Bachelor of Dental Science, University of Queensland",
+    "gender": "Female",
+    "health": {
+      "mental": "Deeply serene, optimistic, and emotionally generous, maintaining very low stress even while running her own busy practice.",
+      "physical": "Healthy and active through beach walks, gentle paddleboarding, and balanced whole-food cooking."
+    },
+    "long_term_goals": [
+      "Take a slow, restorative honeymoon in South Africa and Kenya (private game reserve safari plus Cape Town boutique villa) with Lachlan on an $18,000-$25,000 AUD budget.",
+      "Mentor two newly graduated Queensland dentists in gentle, anxiety-free restorative care.",
+      "Restore a heritage timber Queenslander cottage in the Atherton Tablelands as a weekend retreat.",
+      "Keep her Port Douglas practice thriving at a sustainable four-day-a-week pace."
+    ],
+    "name": "Haruka Watanabe",
+    "nationality": "Australian",
+    "occupation": {
+      "description": "Owns and operates a boutique five-chair restorative and aesthetic dental clinic known for calm, anxiety-free patient care in Far North Queensland.",
+      "organization": "Coral Coast Dental Studio",
+      "title": "Owner and Principal Cosmetic Dentist"
+    },
+    "personality": {
+      "big_five": {
+        "agreeableness": 0.91,
+        "conscientiousness": 0.46,
+        "extraversion": 0.59,
+        "neuroticism": 0.22,
+        "openness": 0.4
+      },
+      "traits": [
+        "Warmly empathetic",
+        "Unflappably calm",
+        "Slow-travel devotee",
+        "People-first leader",
+        "Comfort-loving",
+        "Easygoing and adaptable",
+        "Generous listener"
+      ]
+    },
+    "preferences": {
+      "dislikes": [
+        "Harsh, transactional customer service and impatient attitudes",
+        "Packing and unpacking every two nights on a multi-stop tour",
+        "Ultra-pretentious fine dining where staff feel stiff and cold",
+        "High-stress corporate dental chains that rush patient appointments",
+        "Overbooked daily itineraries with zero downtime"
+      ],
+      "interests": [
+        "Slow-travel planning for a $18,000-$25,000 AUD South Africa and Kenya safari and Cape Town honeymoon",
+        "Independent boutique villas and cooking with local market ingredients while abroad",
+        "Gentle hospitality, ceramics, and restorative dental craftsmanship",
+        "Tropical gardening and Port Douglas reef conservation",
+        "Coastal paddock-to-plate dining across Far North Queensland"
+      ],
+      "likes": [
+        "Independent Cape Town boutique villas near great delis and relaxed private game lodges for her honeymoon",
+        "Winging each day after safari morning drives based on how she and Lachlan feel",
+        "Warm, chatty local hosts and sincere personal hospitality",
+        "Long sunset walks on Four Mile Beach with no phone notifications",
+        "Comfortable linen dresses and artisanal Japanese tableware"
+      ]
+    },
+    "relationships": [
+      {
+        "description": "Newlywed husband and marine biologist; they picked two laid-back South Africa and Kenya bases for their $18,000-$25,000 AUD honeymoon so they can wing daily plans together.",
+        "name": "Lachlan Fraser",
+        "relation": "Spouse"
+      },
+      {
+        "description": "Practice manager and close friend for eight years who keeps clinic billing running smoothly while Haruka focuses on patients.",
+        "name": "Kylie Brennan",
+        "relation": "Practice Manager & Friend"
+      },
+      {
+        "description": "Younger brother in Tokyo who sends her handmade pottery and visits Queensland every winter.",
+        "name": "Daiki Watanabe",
+        "relation": "Brother"
+      }
+    ],
+    "residence": "Port Douglas, QLD",
+    "skills": [
+      "Calming dental-phobic patients through empathetic chairside communication",
+      "Curating relaxed two-base slow-travel stays with independent villa hosts",
+      "Creating cohesive, low-turnover clinic culture in regional Queensland",
+      "Improvising vibrant tropical seafood and Japanese home-cooked dinners"
+    ],
+    "style": "Haruka speaks in a soft, welcoming Queensland cadence, checking in warmly on how people are feeling and putting nervous strangers at ease in seconds. She rarely raises her voice or rushes an answer, using gentle humour and reassuring phrases like \"no rush at all\" and \"we'll sort it out together\". Even when talking through travel logistics, she sounds laid-back and accommodating, happy to adapt plans if it makes her partner or friends more comfortable. Her warmth feels genuine and completely unforced."
+  },
+  "segment": "Easygoing Safari Slow-Traveler",
+  "segment_id": 46
+}

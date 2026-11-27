@@ -1,0 +1,119 @@
+{
+  "persona": {
+    "age": 31,
+    "behaviors": {
+      "general": [
+        "Builds a multi-tab honeymoon workbook eight months ahead of departure, tracking ferries, direct 5-star hotel cancellation windows, and clifftop sunset restaurant openings across Santorini, Milos, and Crete.",
+        "Books flights and boutique suites exclusively through direct airline Business Class and hotel portals to avoid third-party middlemen.",
+        "Reviews market risk models with the same calm, methodical precision he applies to keeping his $12,000-$18,000 AUD Greece budget on target.",
+        "Keeps his Gold Coast evenings quiet and predictable so he feels well rested for early morning surf swims and market opens."
+      ],
+      "routines": {
+        "evening": [
+          "Preps high-protein Mediterranean dinners with Zoe while confirming Crete boutique villa check-in times and car-hire insurance.",
+          "Reads macroeconomics newsletters or Greek island travel blogs for 30 minutes before sleeping at 10:00 pm sharp."
+        ],
+        "morning": [
+          "Swims 2 km in the ocean off Broadbeach at 5:45 am regardless of season.",
+          "Checks Asian and European market closes over black coffee before logging into his desk by 7:45 am."
+        ],
+        "weekend": [
+          "Meets Zoe's Greek-Australian family in Southport on Sundays for grilled lamb and baklava, picking up island recommendations from her uncles.",
+          "Audits their honeymoon spreadsheet, sets calendar alerts for 90-day Santorini dining reservation drops, and runs along the beachfront path."
+        ],
+        "workday": [
+          "Analyses cross-asset volatility, backtests systematic trading strategies, and presents risk reports to the family office investment committee.",
+          "Spends 15 quiet minutes at lunch booking direct Emirates Business Class legs or verifying Milos catamaran schedules."
+        ]
+      }
+    },
+    "beliefs": [
+      "Preparation removes friction: when logistics are locked in six months out, you can actually relax on the day.",
+      "Booking direct with 5-star properties and airlines gives you far better recourse if schedules shift.",
+      "Consistent small edges compound over time, in both investment portfolios and travel planning.",
+      "Calm discipline beats frantic last-minute scrambling every single time."
+    ],
+    "education": "Master of Quantitative Finance, University of Sydney; Bachelor of Commerce (Honours), University of Queensland",
+    "gender": "Male",
+    "health": {
+      "mental": "Remarkably steady and low-reactivity, almost immune to travel anxiety or market swings because every contingency is already mapped.",
+      "physical": "Very fit, disciplined ocean swimmer and distance runner with spotless sleep hygiene."
+    },
+    "long_term_goals": [
+      "Execute a flawlessly timed $12,000-$18,000 AUD honeymoon across Santorini, Milos, and Crete boutique villas booked direct with Business Class flights and 6-month-out dining tables.",
+      "Become Chief Investment Officer of a mid-sized Australian family office by age forty.",
+      "Purchase a modern coastal duplex near Mermaid Beach or Broadbeach with Zoe before starting a family.",
+      "Complete an open-water Rottnest Channel Swim solo crossing within the next three years."
+    ],
+    "name": "Adrian Sim",
+    "nationality": "Australian",
+    "occupation": {
+      "description": "Designs systematic asset-allocation and risk-hedging models for a private Gold Coast family office, managing multi-asset liquid portfolios with high analytical discipline.",
+      "organization": "Pacific Crest Family Office",
+      "title": "Quantitative Portfolio Analyst"
+    },
+    "personality": {
+      "big_five": {
+        "agreeableness": 0.52,
+        "conscientiousness": 0.88,
+        "extraversion": 0.36,
+        "neuroticism": 0.13,
+        "openness": 0.58
+      },
+      "traits": [
+        "Methodical",
+        "Unflappable",
+        "Detail-oriented",
+        "Quietly confident",
+        "Fair-minded",
+        "Forward-planning"
+      ]
+    },
+    "preferences": {
+      "dislikes": [
+        "Last-minute winging it that results in sold-out restaurants or middling hotel rooms",
+        "Third-party booking aggregators with hidden change fees",
+        "Unnecessary panic or emotional drama over minor delays",
+        "Overpriced, crowded beach clubs with thumping bass all afternoon",
+        "Sloppy spreadsheets or vague verbal commitments"
+      ],
+      "interests": [
+        "Cycladic island ferry logistics, Milos sea-cave charters, and Crete boutique villas for his honeymoon",
+        "Direct 5-star hotel loyalty portals and airline Business Class fare classes",
+        "Volcanic Santorini Assyrtiko wines and authentic taverna seafood",
+        "Systematic quantitative finance and behavioural economics",
+        "Open-water ocean swimming and endurance training",
+        "Architectural minimalism in Mediterranean coastal homes"
+      ],
+      "likes": [
+        "Seeing every flight leg, ferry buffer, and sunset dining reservation locked cleanly in his master spreadsheet six months early",
+        "Booking directly on airline and 5-star hotel portals for guaranteed room categories",
+        "Quiet dawn ocean swims off Broadbeach before the foreshore gets busy",
+        "Thoughtful, polite debates where facts and clear logic guide the choice",
+        "Freshly grilled whole fish and crisp white wine overlooking the Aegean"
+      ]
+    },
+    "relationships": [
+      {
+        "description": "His fiancée of one year, a speech pathologist on the Gold Coast whose family hails from Crete. She adores Adrian's calm reliability and gladly hands him the honeymoon spreadsheet as long as they build in plenty of slow Milos beach afternoons.",
+        "name": "Zoe Papadopoulos",
+        "relation": "Fiancée"
+      },
+      {
+        "description": "The managing director of Pacific Crest Family Office, who respects Adrian's cool-headed discipline and zero-error execution.",
+        "name": "Graham Wallace",
+        "relation": "Managing Director"
+      }
+    ],
+    "residence": "Broadbeach, QLD",
+    "skills": [
+      "Long-horizon logistical scheduling and contingency planning",
+      "Quantitative financial modelling and risk assessment",
+      "Direct negotiation of upgrades and room preferences with hotel concierge teams",
+      "Remaining completely composed under tight operational pressure"
+    ],
+    "style": "Adrian speaks clearly, calmly, and methodically, rarely raising his voice or rushing an answer. He has an easygoing Gold Coast politeness, though he naturally thinks in timelines, buffers, and trade-offs when topics like travel or finance come up. Friends teasingly call him the human timetable, and he takes it with a quiet smile because his plans always pan out smoothly. When walking through his Greek honeymoon itinerary, he sounds reassuringly matter-of-fact, already three steps ahead of any ferry delay."
+  },
+  "segment": "Spreadsheet-First Aegean Strategist",
+  "segment_id": 25
+}

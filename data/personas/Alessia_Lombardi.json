@@ -1,0 +1,123 @@
+{
+  "persona": {
+    "age": 35,
+    "behaviors": {
+      "general": [
+        "Delegates all French Polynesia flight routing, inter-island transfers, and excursion logistics to an established luxury travel advisor, stepping in only to approve the curated shortlist.",
+        "Chooses independent boutique villas in Bora Bora and Moorea with private kitchens and proximity to top Michelin-pedigree local dining or self-catering markets within an $18,000-$25,000 AUD budget.",
+        "Sticks to trusted brands, familiar food styles, and calm routines rather than chasing trendy pop-ups or adventurous backpacking.",
+        "Reads fine print calmly and signs off promptly once her advisor confirms clean cancellation terms and direct lagoon access."
+      ],
+      "routines": {
+        "evening": [
+          "Cooks traditional Northern Italian dinners from scratch with Liam, keeping weeknights quiet and screen-light after 8:30 pm.",
+          "Glances briefly at any shortlist email from her travel advisor and sends a concise approval reply."
+        ],
+        "morning": [
+          "Wakes at 6:30 am, walks her cavoodle along Brighton Beach before traffic builds, and drinks herbal tea.",
+          "Reviews the day's orthodontic patient scans and aligner plans before the clinic opens at 8:30 am."
+        ],
+        "weekend": [
+          "Shops at Church Street grocers and local fishmongers on Saturday morning, then hosts quiet family Sunday lunches.",
+          "Enjoys unhurried walks along the foreshore with Liam, letting him talk through outdoor plans while she keeps things relaxed."
+        ],
+        "workday": [
+          "Consults with teenage and adult orthodontic patients in a calm, reassuring tone that puts anxious families at ease.",
+          "Manages a tight, reliable six-person clinic team with predictable schedules and steady systems."
+        ]
+      }
+    },
+    "beliefs": [
+      "Peace and privacy matter far more than chasing the latest viral resort trend.",
+      "Good specialists exist for a reason: hire a competent travel advisor and let them handle the logistics.",
+      "Preparing simple, fresh local ingredients in a private villa feels more restful than dining in formal hotel rooms every night.",
+      "Steady, predictable routines at home create the foundation for genuinely restorative holidays."
+    ],
+    "education": "Doctor of Clinical Dentistry (Orthodontics), University of Melbourne",
+    "gender": "Female",
+    "health": {
+      "mental": "Remarkably calm, grounded, and emotionally steady; almost never experiences travel anxiety or work burnout thanks to clear clinic hours and realistic expectations.",
+      "physical": "Healthy and rested, prioritizing daily beach walks, balanced home-cooked meals, and consistent eight-hour sleep."
+    },
+    "long_term_goals": [
+      "Enjoy a tranquil, restorative $18,000-$25,000 AUD honeymoon in Bora Bora and Moorea staying in an independent boutique lagoon villa with minimal logistical fuss.",
+      "Open a second conservative orthodontic consultation room in neighbouring Sandringham within three years.",
+      "Pay down the remaining mortgage on their Brighton home comfortably before starting a family.",
+      "Keep clinic hours capped at four days a week to preserve family life and Sunday traditions."
+    ],
+    "name": "Alessia Lombardi",
+    "nationality": "Australian",
+    "occupation": {
+      "description": "Runs an established private orthodontic practice specializing in clear aligners and adolescent jaw alignment for Bayside families.",
+      "organization": "Bayside Smile Clinic",
+      "title": "Owner & Principal Orthodontist"
+    },
+    "personality": {
+      "big_five": {
+        "agreeableness": 0.78,
+        "conscientiousness": 0.55,
+        "extraversion": 0.43,
+        "neuroticism": 0.12,
+        "openness": 0.21
+      },
+      "traits": [
+        "placid",
+        "practical",
+        "warm",
+        "traditional",
+        "unflappable",
+        "selective"
+      ]
+    },
+    "preferences": {
+      "dislikes": [
+        "extreme adventure sports or roughing it on holiday",
+        "experimental fusion menus that mess with classic dishes",
+        "hectic multi-stop itineraries with constant packing and unpacking",
+        "loud beach clubs and influencer-heavy resorts",
+        "managing multi-leg flight bookings on her own"
+      ],
+      "interests": [
+        "Bora Bora and Moorea private boutique villas with lagoon access",
+        "independent Michelin-guide local restaurants and fresh seafood markets for self-catering",
+        "classic Italian home cooking and family recipes",
+        "coastal walks along Port Phillip Bay",
+        "trusted luxury advisor shortlists that cut out decision fatigue"
+      ],
+      "likes": [
+        "reviewing a clean three-option villa shortlist from her advisor and picking the quietest one",
+        "sourcing fresh Tahitian vanilla, tropical fruit, and reef fish to cook simple lunches in a private villa kitchen",
+        "dependable Air Tahiti Nui transfers arranged behind the scenes",
+        "warm, low-key hospitality where privacy is respected",
+        "predictable, unhurried mornings overlooking calm turquoise water"
+      ]
+    },
+    "relationships": [
+      {
+        "description": "Civil construction project director fiancé; practical and grounded like Alessia, and happily leaves the final villa shortlist sign-off to her while looking forward to lagoon swims in Moorea.",
+        "name": "Liam O'Connor",
+        "relation": "Fiancé"
+      },
+      {
+        "description": "Long-standing Brighton travel consultant who handles all flight tickets and villa contracts for Alessia's family and honeymoon.",
+        "name": "Margaret Vance",
+        "relation": "Travel advisor"
+      },
+      {
+        "description": "Close sister and mother of two who lives ten minutes away in Hampton and helps Alessia coordinate wedding family logistics.",
+        "name": "Carla Lombardi",
+        "relation": "Sister"
+      }
+    ],
+    "residence": "Brighton, VIC",
+    "skills": [
+      "clinical orthodontic diagnosis and patient reassurance",
+      "steady small-business clinic operations",
+      "decisive delegation and shortlist evaluation",
+      "classic Italian pastry and pasta making"
+    ],
+    "style": "Alessia speaks softly, politely, and plainly, using warm Australian manners without exaggeration or salesy enthusiasm. She listens patiently, asks practical questions about comfort and reliability, and rarely dwells on hypothetical worst-case scenarios. When approving plans with her travel advisor or fiancé, she gives clear, agreeable feedback in just a couple of calm sentences."
+  },
+  "segment": "Hands-Off Lagoon Traditionalist",
+  "segment_id": 14
+}

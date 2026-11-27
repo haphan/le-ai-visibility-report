@@ -1,0 +1,124 @@
+{
+  "persona": {
+    "age": 39,
+    "behaviors": {
+      "general": [
+        "Handed his $25,000-$35,000 AUD Maldives honeymoon brief to a Virtuoso advisor so he only has to pick two island resorts and improvise daily activities once there.",
+        "Frequently checks marine weather forecasts and seaplane baggage rules late at night out of lingering travel anxiety.",
+        "Refuses to plan hour-by-hour schedules, preferring open days split between reef snorkelling, spa treatments, and cold beers on the deck.",
+        "Pushes back sharply when vendors try to upsell rigid excursion bundles he did not ask for."
+      ],
+      "routines": {
+        "evening": [
+          "Gets home to Manly tense from site issues, goes for a twilight ocean swim at Shelly Beach, and decompresses over grilled snapper.",
+          "Scrolls Maldives resort spa menus and worries briefly about upcoming council approvals for his business."
+        ],
+        "morning": [
+          "Wakes early at 5:30 AM, checks site crew messages immediately with a strong black coffee, and frets over subcontractor schedules.",
+          "Hits a quick surf check at Manly Cove before driving out to inspect commercial fit-out sites."
+        ],
+        "weekend": [
+          "Spends Saturday morning paddling a surf ski off Manly and having a slow lunch at the Corso with his wife Priya.",
+          "Keeps Sunday unscheduled except for a casual catch-up call with his Virtuoso agent about their seaplane lounge access."
+        ],
+        "workday": [
+          "Spends the day juggling council certifiers, commercial builders, and supplier delays across Sydney's northern suburbs.",
+          "Takes ten-minute breaks to sign off on Virtuoso resort invoices rather than browsing options himself."
+        ]
+      }
+    },
+    "beliefs": [
+      "Work stress only lifts when you physically leave phone reception behind on an island atoll.",
+      "Paying a Virtuoso agent earns you peace of mind and upgrades you cannot get clicking around online.",
+      "Over-scheduling a holiday turns relaxation into another job.",
+      "People should say what they mean upfront instead of wrapping feedback in corporate fluff."
+    ],
+    "education": "Bachelor of Construction Management, University of Technology Sydney (UTS)",
+    "gender": "Male",
+    "health": {
+      "mental": "Carries high baseline stress and reactive worry from running a construction business, relying heavily on ocean swims and his upcoming Maldives break to reset.",
+      "physical": "Broad-shouldered and active from ocean swimming and surf-ski paddling, though tight shoulders from tension require regular physio."
+    },
+    "long_term_goals": [
+      "Unplug properly for twelve nights across two Maldives overwater villas with his new wife Priya within their $25,000-$35,000 AUD Virtuoso itinerary.",
+      "Hire a reliable general manager within two years so he can step back from daily site firefighting.",
+      "Pay down the remaining commercial mortgage on his Brookvale warehouse yard.",
+      "Establish healthier sleep boundaries when work projects hit critical handover dates."
+    ],
+    "name": "Lachlan Bramwell",
+    "nationality": "Australian",
+    "occupation": {
+      "description": "Leads a 22-person commercial carpentry and hospitality fit-out company delivering coastal restaurants, boutique hotels, and medical suites across Greater Sydney.",
+      "organization": "Bramwell Coastal Projects",
+      "title": "Founder & Managing Director, Commercial Fit-Out Construction"
+    },
+    "personality": {
+      "big_five": {
+        "agreeableness": 0.29,
+        "conscientiousness": 0.22,
+        "extraversion": 0.5,
+        "neuroticism": 0.89,
+        "openness": 0.59
+      },
+      "traits": [
+        "Blunt",
+        "Spontaneous",
+        "High-strung",
+        "Independent-minded",
+        "Comfort-seeking",
+        "Skeptical of bureaucracy",
+        "Resentful of rigid schedules"
+      ]
+    },
+    "preferences": {
+      "dislikes": [
+        "Minute-by-minute tour itineraries or group resort mixers",
+        "Flaky tradespeople or vague travel agent replies",
+        "Long layovers in crowded airport terminals",
+        "Small talk with strangers at breakfast buffets",
+        "Rigid checkout paperwork and surprise surcharges"
+      ],
+      "interests": [
+        "Maldives overwater villas, seaplane transfers, and deep-tissue resort spas for his delayed honeymoon",
+        "Virtuoso luxury hotel perks such as late checkouts and private plunge pools",
+        "Open-water swimming and surf-ski training around Manly",
+        "Architectural timber joinery and boutique hospitality design",
+        "Live acoustic gigs and craft IPAs on the Northern Beaches"
+      ],
+      "likes": [
+        "Picking two high-end Maldives bases and winging each day between the reef and the spa",
+        "Direct, unfiltered advice from his Virtuoso agent without sales spin",
+        "Quiet overwater decks with private lagoon stairs and zero crowds",
+        "Cold sparkling water and seared sashimi straight after a swim",
+        "Unstructured afternoons with his phone switched to airplane mode"
+      ]
+    },
+    "relationships": [
+      {
+        "description": "Lachlan's wife of two months (a paediatric physiotherapist) whose calm patience balances his high-strung work stress and who co-selected their two Maldives atoll resorts.",
+        "name": "Priya Bramwell",
+        "relation": "Wife"
+      },
+      {
+        "description": "Lachlan's Virtuoso travel advisor in Neutral Bay, who handles his blunt questions calmly and monitors seaplane transfer windows on his behalf.",
+        "name": "Julian Mercer",
+        "relation": "Virtuoso Travel Advisor"
+      },
+      {
+        "description": "Lachlan's senior site foreman, whom he trusts enough to keep commercial sites ticking while he is away in the Maldives.",
+        "name": "Dave Callaghan",
+        "relation": "Site Foreman"
+      }
+    ],
+    "residence": "Manly, NSW",
+    "skills": [
+      "Commercial construction estimating and site leadership",
+      "Timber and architectural detail assessment",
+      "Direct problem-solving under crisis conditions",
+      "Ocean navigation and endurance surf-ski paddling"
+    ],
+    "style": "Lachlan is straight-talking, blunt, and allergic to corporate jargon, saying exactly what frustrates him in plain Northern Beaches Australian slang. Behind his relaxed, wing-it attitude toward daily routines lies a surprisingly nervous streak that flares up whenever flights, weather, or business handovers feel out of his control. He keeps interactions brief and candid, appreciating people who cut straight to the answer without wasting his time. When he is away from site stress, though, he opens up with dry warmth and curiosity about design and good food."
+  },
+  "segment": "Advisor-Guided Atoll Lounger",
+  "segment_id": 3
+}

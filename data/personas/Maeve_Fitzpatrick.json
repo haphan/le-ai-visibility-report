@@ -1,0 +1,124 @@
+{
+  "persona": {
+    "age": 32,
+    "behaviors": {
+      "general": [
+        "Engages a boutique Virtuoso advisor to lock in two grand French bases across Paris and a Provence or Champagne chateau within a $35,000-$50,000+ AUD budget, leaving every daily hour free to wander.",
+        "Ignores rigid sightseeing checklists, choosing instead to wake late, visit one perfumer or vineyard if the mood hits, and linger over long lunches.",
+        "Trusts her own uncompromising taste in linen, scent, and hospitality, politely rejecting advisor picks that feel contrived or touristy.",
+        "Keeps personal planning low-key and private, sharing few details outside her partner and advisor."
+      ],
+      "routines": {
+        "evening": [
+          "Leaves her Byron Bay formulation lab by 5:00 PM, walks along Tallow Beach alone, and cooks simple seasonal greens with her partner Jules.",
+          "Leaves unread emails until morning and dips into French art history essays or scent formulation notes."
+        ],
+        "morning": [
+          "Wakes slowly around 7:30 AM without an alarm, drinks ceremonial matcha on her timber deck, and checks batch notes from her skincare factory.",
+          "Skims one short Virtuoso message about Champagne chateau availability without rushing to reply."
+        ],
+        "weekend": [
+          "Shops at Bangalow farmers market early before retreating to her Hinterland cottage away from Byron crowds.",
+          "Leaves Sundays unstructured, occasionally opening a bottle of grower Champagne to talk France daydreaming with Jules."
+        ],
+        "workday": [
+          "Tests botanical emulsions in her Byron Industrial Estate lab and signs off on wholesale orders to luxury boutiques in Sydney and London.",
+          "Lets her Virtuoso advisor coordinate transfers and chateau suites in the background."
+        ]
+      }
+    },
+    "beliefs": [
+      "A great honeymoon has zero alarms, unhurried mornings, and room to follow a whim down a side street.",
+      "Quality craftsmanship in skincare, wine, or hotels speaks for itself without loud branding.",
+      "Protecting quiet time from social expectations is essential when running your own label.",
+      "It is better to stay six nights in two exceptional places than race across six cities."
+    ],
+    "education": "Bachelor of Science (Chemistry), University of Queensland",
+    "gender": "Female",
+    "health": {
+      "mental": "Sensitive to noisy crowds and overstimulation, protecting her calm through strict solitude boundaries and slow travel pacing.",
+      "physical": "Maintains supple mobility and skin health through ocean swims, yin yoga, and clean plant-forward eating."
+    },
+    "long_term_goals": [
+      "Spend three unhurried weeks across a Paris apartment-suite and a private Champagne or Provence chateau with Jules on a $35,000-$50,000+ AUD budget.",
+      "Expand her botanical skincare brand into select European department stores within four years.",
+      "Keep her Byron lifestyle intentionally quiet and uncluttered as the business grows.",
+      "Curate an ongoing archive of artisanal French fragrances and botanical distillations."
+    ],
+    "name": "Maeve Fitzpatrick",
+    "nationality": "Australian",
+    "occupation": {
+      "description": "Founded and oversees formulation chemistry, ethical botanical sourcing, and international wholesale strategy for a luxury clean-skincare label sold across Australia and the UK.",
+      "organization": "Lichen & Dew Botanicals",
+      "title": "Founder & Chief Formulator, Botanical Skincare Brand"
+    },
+    "personality": {
+      "big_five": {
+        "agreeableness": 0.24,
+        "conscientiousness": 0.23,
+        "extraversion": 0.25,
+        "neuroticism": 0.54,
+        "openness": 0.69
+      },
+      "traits": [
+        "Independent",
+        "Unconventional",
+        "Aloof with strangers",
+        "Aesthetically exacting",
+        "Unstructured",
+        "Selective",
+        "Quietly self-assured"
+      ]
+    },
+    "preferences": {
+      "dislikes": [
+        "Packaged tourist buses, timed museum slots, and rushed multi-stop itineraries",
+        "Loud resort pool clubs or chatty concierge small talk",
+        "Overly sweet commercial perfumes and synthetic hotel toiletries",
+        "Rigid dining dress codes or stiff silver-service theatrics",
+        "Sharing personal wedding or honeymoon plans on social media"
+      ],
+      "interests": [
+        "Slow French travel across Paris Left Bank, Provencal markets, and boutique Champagne chateaux",
+        "Virtuoso luxury property perks that enable effortless late checkouts and private transfers",
+        "Natural perfumery, Grasse botanical distillates, and small-grower Champagne",
+        "Tactile interiors, raw Belgian linen, and ceramics",
+        "Quiet Hinterland walks and independent arthouse cinema"
+      ],
+      "likes": [
+        "Picking two sublime French bases via her Virtuoso agent and leaving every afternoon completely unscheduled",
+        "Private heritage chateau suites with deep stone tubs and quiet orchard grounds",
+        "Unassuming neighbourhood bistros in Paris where nobody rushes the table",
+        "Artisanal skincare, raw ingredients, and subtle, grounded service",
+        "Long train rides or chauffeured countryside drives with nothing on the calendar"
+      ]
+    },
+    "relationships": [
+      {
+        "description": "Maeve's fiance, a documentary cinematographer who matches her love of quiet mornings, natural light, and winging daily plans in France.",
+        "name": "Jules Moreau",
+        "relation": "Fiance"
+      },
+      {
+        "description": "Maeve's Virtuoso luxury travel advisor, one of the few people whose aesthetic judgment Maeve trusts to book Champagne and Paris stays without over-scheduling.",
+        "name": "Simone Laurent",
+        "relation": "Virtuoso Advisor"
+      },
+      {
+        "description": "Maeve's production manager in Byron Bay, who handles botanical batch fulfilment cleanly while Maeve is overseas.",
+        "name": "Toby Reid",
+        "relation": "Production Manager"
+      }
+    ],
+    "residence": "Byron Bay, NSW",
+    "skills": [
+      "Botanical cosmetic chemistry and scent blending",
+      "Direct-to-consumer luxury brand positioning",
+      "Artisanal supplier curation across Europe and Australia",
+      "Protecting creative focus and refusing unnecessary commitments"
+    ],
+    "style": "Maeve is cool, unhurried, and quietly selective with her words, skipping small talk in favour of direct, understated remarks. She has high aesthetic curiosity and strong personal convictions, rarely softening her opinions just to keep people comfortable. Her dislike of rigid schedules shapes both her loose daily routines and her slow-travel honeymoon approach, though she feels occasional quiet tension when juggling growth demands back in Byron. With those she trusts, her dry wit and thoughtful sensory observations come through effortlessly."
+  },
+  "segment": "Unrushed Chateau Minimalist",
+  "segment_id": 8
+}

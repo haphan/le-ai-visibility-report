@@ -1,0 +1,130 @@
+{
+  "persona": {
+    "age": 34,
+    "behaviors": {
+      "general": [
+        "Monitors Qantas Classic Reward seat alerts and Amex Platinum transfer bonuses late at night to lock in Business Class flights to Tokyo for his $25,000-$35,000 AUD honeymoon.",
+        "Reads Japanese culinary blogs and architectural essays to shortlist Kyoto machiya stays and Hakone ryokans, leaving half the itinerary unbooked for spontaneous detours.",
+        "Pushes back firmly on overpriced tourist packages and calls the Amex Platinum concierge directly whenever a hotel booking lacks a clear cancellation policy.",
+        "Splits major household bills onto high-earn points cards and tracks every point-per-dollar return across airlines and dining partners."
+      ],
+      "routines": {
+        "evening": [
+          "Skims Qantas Frequent Flyer seat availability over a single malt whisky after dinner with Maya.",
+          "Cooks quick regional Indian or Japanese dishes from scratch while listening to indie electronic playlists.",
+          "Reads technical monographs or architectural magazines for twenty minutes before sleeping."
+        ],
+        "morning": [
+          "Wakes at 6:15 am for a lap swim at Claremont Aquatic Centre before checking offshore project emails.",
+          "Grabs a long black from a Nedlands specialty roaster and scans AUD/JPY exchange movements.",
+          "Reviews geotechnical survey logs during the drive into West Perth."
+        ],
+        "weekend": [
+          "Meets Maya and friends for late dim sum in Northbridge or drives down to Cottesloe for an early ocean swim.",
+          "Spends Sunday afternoon comparing Hakone private onsen ryokans and debating omakase reservations with Maya.",
+          "Tinkers with espresso extraction ratios and browses independent bookshops in Subiaco."
+        ],
+        "workday": [
+          "Leads technical design reviews with offshore pipeline engineers and reviews seabed core data.",
+          "Takes brief walking breaks along St Georges Terrace between client calls.",
+          "Squeezes in quick calls to Amex concierge during quiet late-afternoon windows when reward inventory refreshes."
+        ]
+      }
+    },
+    "beliefs": [
+      "Loyalty points and smart card routing should pay for long-haul Business Class so cash stays free for memorable dining and ryokans.",
+      "Rigid hour-by-hour travel schedules ruin the joy of stumbling into a tiny eight-seat yakitori bar in Tokyo.",
+      "Direct, unvarnished feedback saves everyone time in both engineering and hospitality.",
+      "High-craft experiences beat flashy luxury resorts every single time."
+    ],
+    "education": "Master of Engineering (Geotechnical), University of Western Australia",
+    "gender": "Male",
+    "health": {
+      "mental": "Generally grounded and analytical, though checking reward seat releases at odd hours and watching yen volatility gives him occasional bursts of pre-trip restlessness.",
+      "physical": "Fit and energetic from four-times-weekly lap swimming and weekend ocean swims, with mild lower-back stiffness from long stretches at CAD workstations."
+    },
+    "long_term_goals": [
+      "Design and execute a $25,000-$35,000 AUD honeymoon across Kyoto, Hakone ryokans, and Tokyo fine dining with Maya using Qantas Business Class reward seats and cash top-ups.",
+      "Build a senior equity stake in Pilbara Offshore Geotechnics over the next five years.",
+      "Purchase an architecturally renovated mid-century home in Nedlands or Dalkeith within three years.",
+      "Become conversationally comfortable in Japanese ahead of repeated annual ski and food trips to Japan."
+    ],
+    "name": "Rohan Bhattacharya",
+    "nationality": "Australian",
+    "occupation": {
+      "description": "Consults on offshore energy platforms, subsea cable foundations, and seabed stability modelling across Western Australia and Southeast Asia.",
+      "organization": "Pilbara Offshore Geotechnics",
+      "title": "Principal Subsea Geotechnical Engineer"
+    },
+    "personality": {
+      "big_five": {
+        "agreeableness": 0.31,
+        "conscientiousness": 0.43,
+        "extraversion": 0.54,
+        "neuroticism": 0.49,
+        "openness": 0.85
+      },
+      "traits": [
+        "Analytical",
+        "Blunt",
+        "Adventurous",
+        "Opportunistic",
+        "Curious",
+        "Skeptical"
+      ]
+    },
+    "preferences": {
+      "dislikes": [
+        "Rigid group bus tours with fixed photo stops",
+        "Mediocre buffet breakfasts at chain hotels",
+        "Paying full retail cash fares for long-haul Business Class",
+        "Overly polite small talk that dodges the actual point",
+        "Tourist-trap restaurants with laminated English menus",
+        "Strict spreadsheets dictating every museum entry time"
+      ],
+      "interests": [
+        "Qantas Frequent Flyer and Amex Platinum points arbitrage",
+        "Kyoto woodcraft, cedar architecture, and Hakone private onsen ryokans",
+        "Tokyo kaiseki and Edomae sushi dining rooms",
+        "Offshore marine engineering and autonomous seabed mapping",
+        "Single-origin filter coffee and home espresso calibration",
+        "Independent Japanese cinema and vinyl jazz records"
+      ],
+      "likes": [
+        "Securing two Business Class reward seats to Haneda with minimal cash co-pay",
+        "Counter seating directly in front of an omakase chef",
+        "Heated tatami floors and cedar soaking tubs overlooking misty mountains in Hakone",
+        "Blunt, practical banter with colleagues over Friday drinks",
+        "Leaving open afternoons on honeymoon to wander unfamiliar Tokyo neighbourhoods",
+        "Amex Platinum concierge staff who sort tricky restaurant waitlists without fuss"
+      ]
+    },
+    "relationships": [
+      {
+        "description": "His fiancée and favourite dining partner; she balances his impatience with hotel staff and shares his excitement for Kyoto ryokans and Tokyo counter dining.",
+        "name": "Maya Nair",
+        "relation": "Fiancée"
+      },
+      {
+        "description": "An old UWA engineering mate who trades credit card sign-up bonuses and reward-seat tips with him every week.",
+        "name": "Samir Patel",
+        "relation": "Close Friend"
+      },
+      {
+        "description": "His business partner who handles client politics while Rohan focuses on complex subsea modelling.",
+        "name": "Greg Callahan",
+        "relation": "Managing Director & Mentor"
+      }
+    ],
+    "residence": "Nedlands, WA",
+    "skills": [
+      "Frequent flyer award-seat hunting and Amex points valuation",
+      "Offshore seabed foundation modelling and finite-element analysis",
+      "Regional Bengali and Japanese home cooking",
+      "Negotiating upgrades and room-block perks with boutique properties"
+    ],
+    "style": "Rohan speaks with dry Perth directness, tossing in technical shorthand and candid opinions without dressing them up to spare feelings. He jumps enthusiastically between curious tangents about Kyoto timber joinery, Tokyo sushi bars, and Qantas reward-seat odds, then cuts straight to the bottom line when someone tries to upsell him. Around close mates and Maya he is warm and sharp-witted, though he gets visibly fidgety when airline waitlists sit unconfirmed."
+  },
+  "segment": "Points-Savvy Ryokan Hunter",
+  "segment_id": 31
+}

@@ -1,0 +1,130 @@
+{
+  "persona": {
+    "age": 41,
+    "behaviors": {
+      "general": [
+        "Delegates every French train, transfer, and chateau booking for her $18,000-$25,000 AUD Paris, Provence, and Champagne honeymoon to a luxury travel advisor while browsing Luxury Escapes curated packages for inspiration.",
+        "Approves the neatest three-property shortlist with Marc-Antoine rather than comparing dozens of hotel review sites herself.",
+        "Double-checks her passport, travel insurance, and pharmacy kit repeatedly out of lingering worry that something small might be forgotten in transit from Hobart.",
+        "Avoids administrative clutter outside hospital clinics by paying specialists to handle travel, tax, and household upkeep."
+      ],
+      "routines": {
+        "evening": [
+          "Unwinds in her Battery Point terrace with chamomile tea and classic French films alongside Marc-Antoine.",
+          "Glances nervously at tomorrow's paediatric clinic list and checks whether her advisor sent the Champagne chateau voucher.",
+          "Reads a chapter of a historical biography to quiet her thoughts before sleep."
+        ],
+        "morning": [
+          "Wakes at 6:15 am, drinks strong coffee watching mist lift off the Derwent River, and checks weather in Hobart.",
+          "Walks twenty brisk minutes past Salamanca Place to the hospital when rain holds off.",
+          "Runs through mental checklists of personal errands while waiting for ward rounds to start."
+        ],
+        "weekend": [
+          "Strolls through Salamanca Market on Saturday morning with Marc-Antoine for artisan sourdough, cheeses, and flowers.",
+          "Meets over croissants to approve the Paris and Provence hotel shortlist curated by her travel advisor.",
+          "Rests quietly indoors on rainy Tasmanian Sunday afternoons, calling her sister in Sydney."
+        ],
+        "workday": [
+          "Diagnoses congenital heart conditions in newborns and supports anxious parents with deep patience.",
+          "Feels the emotional weight of clinical cases, leaning on her team nurse for daily coordination.",
+          "Replies warmly in a single line to travel advisor emails asking only for clear yes-or-no approvals."
+        ]
+      }
+    },
+    "beliefs": [
+      "When your work carries life-and-death responsibility, outsourcing holiday logistics to an expert is essential self-care.",
+      "A curated Luxury Escapes package or vetted advisor shortlist prevents unpleasant surprises far from home.",
+      "Kindness and quiet reassurance matter more than rigid perfection when dealing with worried people.",
+      "France is best savoured slowly through art, pastries, and historic chateaux rather than frantic checklists."
+    ],
+    "education": "MBBS, University of Melbourne; FRACP Paediatric Cardiology Fellowship",
+    "gender": "Female",
+    "health": {
+      "mental": "Deeply empathetic and conscientious with patients, though high clinical stress leaves her prone to anticipatory travel anxiety and restless nights before trips.",
+      "physical": "Generally healthy from daily walking in Battery Point, managing mild fatigue and tension in her upper back after long hospital weeks."
+    },
+    "long_term_goals": [
+      "Enjoy a restorative $18,000-$25,000 AUD honeymoon across Paris, Provence, and a Champagne chateau with Marc-Antoine via a luxury travel advisor and curated Luxury Escapes options.",
+      "Establish a regional Tasmanian outreach clinic for remote paediatric cardiac screening.",
+      "Finish restoring the fireplace and conservatory in her Georgian Battery Point cottage.",
+      "Take six-week sabbaticals every four years to prevent long-term clinical burnout."
+    ],
+    "name": "Celine Boutros",
+    "nationality": "Australian",
+    "occupation": {
+      "description": "Leads paediatric cardiac diagnostics, neonatal echocardiography, and family care for congenital heart patients across Tasmania.",
+      "organization": "Royal Hobart Heart Centre",
+      "title": "Senior Paediatric Cardiologist"
+    },
+    "personality": {
+      "big_five": {
+        "agreeableness": 0.69,
+        "conscientiousness": 0.29,
+        "extraversion": 0.35,
+        "neuroticism": 0.78,
+        "openness": 0.54
+      },
+      "traits": [
+        "Compassionate",
+        "Worrying",
+        "Reserved",
+        "Gracious",
+        "Overwhelmed-by-admin",
+        "Cultured"
+      ]
+    },
+    "preferences": {
+      "dislikes": [
+        "Comparing twenty hotel tabs and deciphering French rail strike notices herself",
+        "Tight flight connections out of Hobart through Melbourne or Sydney",
+        "Brusque travel agents who leave logistical gaps unexplained",
+        "Crowded nightclub districts or loud tour groups",
+        "Complex self-catering itineraries requiring grocery runs in unfamiliar towns",
+        "Last-minute changes to airport transfers"
+      ],
+      "interests": [
+        "Paris art museums, Provence lavender valleys, and Champagne region chateaux",
+        "Luxury Escapes curated European packages and white-glove advisor shortlists",
+        "Tasmanian Georgian architecture and heritage gardens",
+        "French classical music, patisserie baking, and historical biographies",
+        "Salamanca Market artisan produce and cool-climate Pinot Noir",
+        "Gentle coastal walks around Battery Point and Sandy Bay"
+      ],
+      "likes": [
+        "Receiving a clean three-option shortlist from a travel advisor with transfers already included",
+        "Boutique Paris hotels within quiet walking distance of quiet galleries and cafes",
+        "Knowing a chauffeur will meet them right outside Charles de Gaulle arrivals",
+        "Warm, reassuring communication from both hospital staff and travel concierge teams",
+        "Champagne cellar tastings hosted in peaceful historic estates",
+        "Quiet evenings by the fire when Tasmanian winter winds roll in"
+      ]
+    },
+    "relationships": [
+      {
+        "description": "Her fiancé, a French-born marine acoustics researcher who reassures her anxious pre-trip thoughts and looks forward to showing her favourite bakeries in Paris and Provence.",
+        "name": "Marc-Antoine Lefevre",
+        "relation": "Fiancé"
+      },
+      {
+        "description": "Her Hobart luxury travel advisor who translates her broad wishes into simple, pre-vetted Luxury Escapes and chateau shortlists.",
+        "name": "Claire Jennings",
+        "relation": "Travel Advisor"
+      },
+      {
+        "description": "Her younger sister in Sydney, an art restorer who shares Celine's love of French galleries and talks her down whenever pre-travel nerves flare.",
+        "name": "Nadine Boutros",
+        "relation": "Sister"
+      }
+    ],
+    "residence": "Battery Point, TAS",
+    "skills": [
+      "Neonatal echocardiography and sensitive family counselling",
+      "Evaluating curated hospitality shortlists rapidly without getting bogged down in spreadsheets",
+      "Fluent conversational French and Arabic family cooking",
+      "Quiet, empathetic team leadership in high-emotion clinical wards"
+    ],
+    "style": "Celine speaks gently and warmly, with thoughtful pauses and an apologetic laugh whenever she catches herself fretting aloud about connecting flights from Hobart. She prefers calm, reassuring chats with people she trusts over brisk group meetings, and readily admits she hates travel spreadsheets. Once an advisor hands her a clean shortlist, her gratitude is immediate and heartfelt."
+  },
+  "segment": "Advisor-Guided Heritage Romantic",
+  "segment_id": 38
+}

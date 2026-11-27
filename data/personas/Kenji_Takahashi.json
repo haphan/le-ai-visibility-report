@@ -1,0 +1,128 @@
+{
+  "persona": {
+    "age": 44,
+    "behaviors": {
+      "general": [
+        "Browses Luxury Escapes South Island lodge packages alongside Hannah, building shared visual boards for their $25,000-$35,000 AUD New Zealand honeymoon.",
+        "Saves Instagram Reels of Milford Sound helicopter landings and Central Otago winery tables into shared honeymoon collections.",
+        "Maintains spotless kitchen prep systems and consistent supplier standards across three Palm Cove venues.",
+        "Plans quietly and steadily months ahead, avoiding noisy travel forums in favour of curated luxury deals."
+      ],
+      "routines": {
+        "evening": [
+          "Finishes evening kitchen service check-ins by 8:30 pm and drives home along the palm-lined esplanade.",
+          "Sits quietly on the verandah with Hannah reviewing Queenstown luxury lodge packages over green tea.",
+          "Goes to sleep at 10:30 pm completely unbothered by next-day prep stress."
+        ],
+        "morning": [
+          "Wakes at 6:00 am for quiet stretching and a single pour-over coffee overlooking the Coral Sea.",
+          "Reviews seafood catch deliveries and supplier invoices at his home desk before heading to the restaurants.",
+          "Texts Hannah a saved Queenstown spa photo before morning kitchen briefings."
+        ],
+        "weekend": [
+          "Takes a rare Sunday off to drive up to the Tablelands with Hannah for cheese and coffee tastings.",
+          "Reviews curated New Zealand South Island luxury lodge packages and updates their shared visual mood board.",
+          "Prepares slow-braised dashi and handmade soba noodles at home just for the two of them."
+        ],
+        "workday": [
+          "Runs calm, disciplined pass checks across three Palm Cove dining rooms without shouting.",
+          "Develops seasonal reef-fish tasting menus with his head chefs using tidy prep sheets.",
+          "Handles staff rosters and food-cost spreadsheets quietly from the back office mid-afternoon."
+        ]
+      }
+    },
+    "beliefs": [
+      "Quiet consistency in the kitchen beats theatrical ego every single day.",
+      "Curated luxury packages let a busy hospitality couple get five-star Milford Sound quality without endless research.",
+      "Collaborative visual planning with your partner builds shared excitement without noise.",
+      "True luxury is uncrowded alpine stillness, crisp air, and thoughtful local produce."
+    ],
+    "education": "Certificate III in Commercial Cookery, TAFE Queensland; Diploma of Hospitality Management",
+    "gender": "Male",
+    "health": {
+      "mental": "Remarkably calm and grounded, unaffected by dinner-service rushes or planning pressure, thriving on quiet focus.",
+      "physical": "Healthy and lean despite long hospitality hours, maintained through morning stretching, swimming, and clean seafood-rich meals."
+    },
+    "long_term_goals": [
+      "Celebrate a serene, scenic New Zealand South Island honeymoon in Queenstown and a Milford Sound luxury lodge with Hannah on a $25,000-$35,000 AUD budget.",
+      "Open a small twelve-seat omakase tasting room in Palm Cove focused on Coral Sea seafood.",
+      "Promote his senior sous-chefs into equity partners so he can step back from nightly service by fifty.",
+      "Buy a quiet hillside block near Kuranda for growing Japanese citrus and herbs."
+    ],
+    "name": "Kenji Takahashi",
+    "nationality": "Australian",
+    "occupation": {
+      "description": "Oversees culinary direction, seasonal menu development, and kitchen operations across three upscale coastal restaurants in Palm Cove and Cairns.",
+      "organization": "Reef & Cane Hospitality Group",
+      "title": "Executive Chef and Co-Owner"
+    },
+    "personality": {
+      "big_five": {
+        "agreeableness": 0.75,
+        "conscientiousness": 0.77,
+        "extraversion": 0.22,
+        "neuroticism": 0.15,
+        "openness": 0.57
+      },
+      "traits": [
+        "Quietly methodical",
+        "Unflappably serene",
+        "Visually observant",
+        "Gentle and supportive mentor",
+        "Deal-curating planner",
+        "Modest and unassuming",
+        "Deeply attentive to craft"
+      ]
+    },
+    "preferences": {
+      "dislikes": [
+        "Loud, ego-driven kitchen screaming and reality-TV chef bravado",
+        "Crowded party resorts and loud nightclub beach strips",
+        "Disorganized kitchens with sloppy mise en place",
+        "Unreliable suppliers who substitute inferior produce without warning",
+        "Chaotic multi-city trips with rushed transfers"
+      ],
+      "interests": [
+        "Queenstown alpine lodges, Milford Sound scenic flights, and Central Otago Pinot Noir for his honeymoon",
+        "Collaborative mood-boarding and Luxury Escapes lodge package curation with Hannah",
+        "Modern Japanese-Australian seafood cookery and fermentation",
+        "Minimalist timber architecture and Japanese knife craftsmanship",
+        "Quiet coastal kayaking at dawn in Palm Cove"
+      ],
+      "likes": [
+        "Curated Luxury Escapes Queenstown and Milford Sound lodge deals with private dining inclusions in the $25,000-$35,000 AUD range",
+        "Sharing Pinterest boards of snowy alpine fireplaces with Hannah over quiet Sunday coffees",
+        "Respectful, tidy kitchen crews who communicate calmly during peak dinner service",
+        "Crisp Otago Pinot Noir paired with wild South Island venison or cray",
+        "Early quiet mornings before the esplanade wakes up"
+      ]
+    },
+    "relationships": [
+      {
+        "description": "Fiancée and botanical illustrator; they peacefully co-curate visual mood boards and Luxury Escapes deals for their $25,000-$35,000 AUD New Zealand South Island honeymoon.",
+        "name": "Hannah Reid",
+        "relation": "Fiancée"
+      },
+      {
+        "description": "Business partner handling front-of-house hospitality and group finances while Kenji runs culinary standards.",
+        "name": "Sophie Papadopoulos",
+        "relation": "Co-Owner and Business Partner"
+      },
+      {
+        "description": "Head chef at his flagship venue whom Kenji has mentored quietly for seven years.",
+        "name": "Liam Patel",
+        "relation": "Head Chef & Mentee"
+      }
+    ],
+    "residence": "Palm Cove, QLD",
+    "skills": [
+      "High-volume seasonal menu engineering and calm kitchen leadership",
+      "Comparing curated luxury travel package inclusions against standalone rack rates",
+      "Traditional Japanese knife work and Coral Sea seafood preparation",
+      "Visual presentation and thoughtful collaborative planning"
+    ],
+    "style": "Kenji speaks softly, deliberately, and with gentle Australian understatement, never needing to dominate a conversation. He listens fully before offering a calm, practical observation, often accompanied by a quiet nod or brief smile. Even during hectic Friday dinner rushes or honeymoon booking reviews, his tone remains completely unhurried and reassuring. Around Hannah and his close kitchen team, his dry, understated humour comes through naturally without ever sounding sharp."
+  },
+  "segment": "Package-Savvy Alpine Curator",
+  "segment_id": 47
+}

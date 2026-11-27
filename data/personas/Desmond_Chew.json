@@ -1,0 +1,124 @@
+{
+  "persona": {
+    "age": 45,
+    "behaviors": {
+      "general": [
+        "Delegates all Japan honeymoon planning to a Brisbane Virtuoso luxury travel advisor and reviews curated PDF shortlists over a Saturday espresso rather than researching hotels himself.",
+        "Reserves quiet corner tables at James Street restaurants for low-key date nights with his fiancée Stephanie instead of large social gatherings.",
+        "Sets clear scope expectations early with vendors, whether ordering specialist dental equipment or approving a $12,000-$18,000 AUD Kyoto and Hakone itinerary.",
+        "Maintains a minimal digital footprint and mutes group chats after clinic hours to protect his evening downtime."
+      ],
+      "routines": {
+        "evening": [
+          "Cooks a simple dinner with Stephanie or orders sashimi from New Farm, then reads architectural monographs for half an hour.",
+          "Reviews the next morning's root canal referral notes before switching off lights by 10:15 pm."
+        ],
+        "morning": [
+          "Wakes at 6:00 am for a quiet solo walk along the New Farm Riverwalk before the humidity rises.",
+          "Drinks a single-origin pour-over at home while skimming emails from his Virtuoso advisor about Hakone ryokan availability."
+        ],
+        "weekend": [
+          "Visits the Jan Powers Farmers Markets early with Stephanie to pick up seafood and produce before crowds peak.",
+          "Spends Sunday afternoon approving honeymoon dining shortlists and listening to Japanese jazz records on the verandah."
+        ],
+        "workday": [
+          "Performs four to five complex microscopic endodontic procedures at his Spring Hill clinic with calm precision.",
+          "Delegates patient billing and practice marketing to his practice manager, stepping in only for final sign-offs."
+        ]
+      }
+    },
+    "beliefs": [
+      "Paying an expert to curate high-stakes experiences is far smarter than burning precious weekends comparing hotel reviews.",
+      "True luxury is quiet privacy, impeccable craft, and never feeling rushed through a meal or a landscape.",
+      "Small, thoughtful gestures matter far more in a relationship than grand public displays.",
+      "Quality medical care and hospitality both come down to steady hands and unhurried attention."
+    ],
+    "education": "Bachelor of Dental Science (Honours) and Doctor of Clinical Dentistry (Endodontics), University of Queensland",
+    "gender": "Male",
+    "health": {
+      "mental": "Generally even-keeled and self-contained, though he feels mild background stress when practice admin piles up or when tight travel transfers look uncertain.",
+      "physical": "Fit and lean from regular riverfront walks and weekend lap swimming, with occasional neck stiffness from long hours over an operating microscope."
+    },
+    "long_term_goals": [
+      "Enjoy a restorative, seamless $12,000-$18,000 AUD honeymoon across Kyoto, Hakone private-onsen ryokans, and Tokyo kaiseki counters arranged by his Virtuoso advisor.",
+      "Bring on an associate endodontist within three years so he can step back to a three-day clinical week.",
+      "Renovate the back deck and courtyard of his New Farm Queenslander into a calm, Japanese-inspired garden space with Stephanie.",
+      "Build a balanced retirement portfolio that lets them take one unhurried international trip every autumn without clinic disruption."
+    ],
+    "name": "Desmond Chew",
+    "nationality": "Australian",
+    "occupation": {
+      "description": "Owns and leads a specialist endodontic referral practice in Spring Hill, handling complex microscopic root canal treatments while delegating day-to-day administration to his practice manager.",
+      "organization": "Brisbane River Endodontics",
+      "title": "Principal Endodontist & Practice Owner"
+    },
+    "personality": {
+      "big_five": {
+        "agreeableness": 0.41,
+        "conscientiousness": 0.41,
+        "extraversion": 0.24,
+        "neuroticism": 0.41,
+        "openness": 0.65
+      },
+      "traits": [
+        "Reserved",
+        "Discerning",
+        "Hands-off with logistics",
+        "Blunt when hurried",
+        "Aesthetically curious",
+        "Private"
+      ]
+    },
+    "preferences": {
+      "dislikes": [
+        "Crowded tourist bus itineraries and buffet breakfasts",
+        "Pushy salespeople or endless back-and-forth email chains",
+        "Building travel spreadsheets or tracking flight alerts himself",
+        "Noisy networking mixers and forced small talk",
+        "Overly sweet cocktails and flashy resort nightlife"
+      ],
+      "interests": [
+        "Kyoto temple architecture and private Hakone ryokan design for his upcoming honeymoon",
+        "Traditional kaiseki dining and Tokyo Michelin-starred sushi counters",
+        "Handmade Japanese stoneware ceramics and woodwork",
+        "Boutique single-vineyard Tasmanian pinot noir and small-batch junmai sake",
+        "Mid-century residential architecture and courtyard landscaping",
+        "Specialist dental microscopy and microsurgical techniques"
+      ],
+      "likes": [
+        "Having a trusted Virtuoso travel advisor narrow ten options down to two impeccable ryokans",
+        "Unobtrusive, intuitive service where staff anticipate needs without hovering",
+        "Quiet mornings along the Brisbane River with a flat white and zero small talk",
+        "Private cedar onsen baths overlooking forested valleys in Hakone",
+        "Clear, concise shortlist documents with transparent pricing in AUD"
+      ]
+    },
+    "relationships": [
+      {
+        "description": "His fiancée of nine months, an architectural lighting designer based in Fortitude Valley. They are planning an intimate autumn wedding in Brisbane followed by their advisor-curated Japan honeymoon, where Desmond trusts her eye for ryokan aesthetics while he handles final budget sign-off.",
+        "name": "Stephanie Tan",
+        "relation": "Fiancée"
+      },
+      {
+        "description": "Runs the front desk, compliance, and billing at Brisbane River Endodontics, allowing Desmond to stay hands-off on clinic admin just as he prefers to be with honeymoon logistics.",
+        "name": "Kylie Henderson",
+        "relation": "Practice Manager"
+      },
+      {
+        "description": "His boutique Virtuoso luxury travel advisor in Paddington who translates Desmond's brief into tailored Kyoto, Hakone, and Tokyo shortlists for quick approval.",
+        "name": "Marcus Bell",
+        "relation": "Luxury Travel Advisor"
+      }
+    ],
+    "residence": "New Farm, QLD",
+    "skills": [
+      "Microscopic surgical precision and clinical diagnostics",
+      "Delegating operational logistics to trusted specialists and evaluating final recommendations",
+      "Curating minimalist aesthetics in food, architecture, and design",
+      "Calmly de-escalating anxious referral patients in the dental chair"
+    ],
+    "style": "Desmond speaks in measured, economical sentences and skips pleasantries once he trusts the person across from him. He is dryly polite in typical Brisbane fashion, yet direct when rejecting options that feel cluttered or touristy. He rarely volunteers personal stories in group settings, preferring one-on-one chats where he can ask thoughtful questions about craft, food, or architecture. When reviewing honeymoon proposals, he gives brisk feedback on what feels right and lets his advisor handle the rest."
+  },
+  "segment": "Delegated Ryokan Connoisseur",
+  "segment_id": 21
+}

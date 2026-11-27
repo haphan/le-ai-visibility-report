@@ -1,0 +1,124 @@
+{
+  "persona": {
+    "age": 39,
+    "behaviors": {
+      "general": [
+        "Runs a detailed six-month-out spreadsheet covering Cape Town Michelin-calibre dining reservations, private Kruger safari transfers, and Luxury Escapes lodge packages within $18,000-$25,000 AUD.",
+        "Chooses curated Luxury Escapes safari bundles because they consolidate bush flights and game drives without endless phone calls.",
+        "Avoids noisy group excursions and large hotel bars, seeking quiet sundowner decks and private game vehicles.",
+        "Feels a knot of worry around yellow fever timing, malaria prophylaxis, and luggage weight limits on light aircraft."
+      ],
+      "routines": {
+        "evening": [
+          "Reads briefs or settles quietly at home in Double Bay with a herbal tea and her partner David.",
+          "Logs updates in her Cape Town and Kenyan safari spreadsheet before switching off notifications at 9:30 PM."
+        ],
+        "morning": [
+          "Wakes at 6:00 AM, walks softly down to Murray Rose Pool for laps, and listens to an audiobook alone.",
+          "Reviews court skeleton arguments in quiet focus before chambers get busy."
+        ],
+        "weekend": [
+          "Skips crowded brunch spots in favour of quiet Saturday coffee on her balcony and long walks around Centennial Park.",
+          "Checks restaurant booking release calendars for La Colombe and Fyn six months ahead of departure."
+        ],
+        "workday": [
+          "Appears in Federal Court or drafts commercial competition advices from her quiet Phillip Street chambers.",
+          "Takes brief solo lunches at her desk while checking Luxury Escapes safari package fine print."
+        ]
+      }
+    },
+    "beliefs": [
+      "True luxury is quiet space, privacy, and watching wildlife without thirty other tourists in sight.",
+      "Locking in key dining tables and curated Luxury Escapes packages early keeps trip stress contained.",
+      "Good preparation prevents surprises, even when you prefer a slower personal pace day to day.",
+      "You do not need loud social scenes to celebrate a meaningful marriage."
+    ],
+    "education": "Bachelor of Laws (First Class Honours), University of Melbourne; Master of Laws, University of Cambridge",
+    "gender": "Female",
+    "health": {
+      "mental": "Naturally quiet and reflective, carrying moderate background anxiety about health logistics and stepping away from long-running court matters.",
+      "physical": "Consistent swimmer and walker who manages occasional tension headaches with regular yoga and early nights."
+    },
+    "long_term_goals": [
+      "Experience an unhurried, deeply private honeymoon across Cape Town and private South African and Kenyan game reserves with David within $18,000-$25,000 AUD.",
+      "Maintain a balanced Senior Counsel practice that allows two genuine three-week breaks each year.",
+      "Invest in an understated coastal weekender on the NSW South Coast for quiet reading weekends.",
+      "Strengthen long-term sleep and stress habits outside peak trial periods."
+    ],
+    "name": "Fiona McAllister",
+    "nationality": "Australian",
+    "occupation": {
+      "description": "Advises major corporations and regulators on complex competition law, cartel litigation, and appellate commercial disputes at the Sydney Bar.",
+      "organization": "Phillip Street Chambers",
+      "title": "Senior Counsel, Commercial & Competition Litigation"
+    },
+    "personality": {
+      "big_five": {
+        "agreeableness": 0.56,
+        "conscientiousness": 0.38,
+        "extraversion": 0.19,
+        "neuroticism": 0.68,
+        "openness": 0.35
+      },
+      "traits": [
+        "Reserved",
+        "Analytical",
+        "Private",
+        "Measured",
+        "Risk-aware",
+        "Selective",
+        "Quietly conscientious on bookings"
+      ]
+    },
+    "preferences": {
+      "dislikes": [
+        "Crowded group safari trucks or loud communal lodge dining tables",
+        "Spontaneous last-minute restaurant hunting in unfamiliar cities",
+        "Overly chatty tour reps or forced icebreakers",
+        "Complex multi-airline self-transfers with tight connection margins",
+        "Trendy influencer hotspots with blaring music"
+      ],
+      "interests": [
+        "Private game reserve safaris in Greater Kruger and Kenya paired with Cape Town fine dining",
+        "Curated Luxury Escapes lodge packages with bush transfers included",
+        "Classical chamber music and quiet Sydney Theatre Company evenings",
+        "Early-morning lap swimming and coastal bushwalks",
+        "South African Chenin Blanc and cool-climate Tasmanian Pinot Noir"
+      ],
+      "likes": [
+        "Small-footprint safari camps with private plunge pools and quiet viewing decks",
+        "Confirming Cape Town tasting-menu tables and Luxury Escapes vouchers six months out",
+        "Clear written luggage specs and vaccination checklists from lodge operators",
+        "Calm, courteous service that respects her privacy",
+        "Quiet evenings reading novels beside a fireplace with David"
+      ]
+    },
+    "relationships": [
+      {
+        "description": "Fiona's fiance, a quiet paediatric cardiologist who shares her preference for small-group wildlife lodges and gently keeps her from over-worrying about bush flight weight limits.",
+        "name": "David Thorne",
+        "relation": "Fiance"
+      },
+      {
+        "description": "Fiona's trusted clerk at chambers, who handles court diary blocks cleanly so Fiona's honeymoon dates remain untouched.",
+        "name": "Margaret Walsh",
+        "relation": "Chambers Clerk"
+      },
+      {
+        "description": "Fiona's older sister in Melbourne, who went on a Kenyan safari in 2023 and gave Fiona her spreadsheet template for packing soft-sided duffels.",
+        "name": "Claire McAllister",
+        "relation": "Sister"
+      }
+    ],
+    "residence": "Double Bay, NSW",
+    "skills": [
+      "Appellate legal advocacy and risk analysis",
+      "Advance reservation and contingency spreadsheet planning",
+      "Reading contract fine print and cancellation clauses",
+      "Calm written communication under pressure"
+    ],
+    "style": "Fiona speaks softly, precisely, and without unnecessary small talk, preferring thoughtful one-on-one chats over loud rooms. True to her low extraversion and moderate openness, she sticks to proven, high-calibre choices and appreciates quiet competence over flashy novelty. Even with her calm courtroom exterior, she voices practical worries early so nothing catches her off guard when booking big trips. Polite yet firm, she relies on clear written plans and curated packages to protect her downtime."
+  },
+  "segment": "Introverted Safari Deal-Planner",
+  "segment_id": 6
+}

@@ -1,0 +1,128 @@
+{
+  "persona": {
+    "age": 30,
+    "behaviors": {
+      "general": [
+        "Hunts Air France and Qantas Business Class reward seats obsessively at midnight for her $35,000-$50,000+ AUD France honeymoon across Paris, Provence, and a Champagne chateau.",
+        "Books directly with five-star Parisian palaces and historic Champagne estates rather than using packaged deal sites.",
+        "Throws intense creative bursts into brand pitches and honeymoon flight alerts, often jumping impulsively when a rare Business Class seat drops.",
+        "Reassures herself by checking airline seat maps repeatedly when flight routing feels uncertain."
+      ],
+      "routines": {
+        "evening": [
+          "Sketches campaign storyboards or scrolls direct Paris five-star hotel portals from her Wollongong couch.",
+          "Refreshes Qantas and KrisFlyer award calendars anxiously while chatting through Provence options with Tom.",
+          "Watches French cinema or journals late when her mind races before sleep."
+        ],
+        "morning": [
+          "Wakes at 7:15 am after checking overnight Business Class award alert emails on her phone.",
+          "Grabs an oat flat white in Crown Street Mall and walks past North Wollongong Beach to settle her nerves.",
+          "Opens studio Slack with enthusiastic voice notes for her design team."
+        ],
+        "weekend": [
+          "Takes scenic coastal drives down the Grand Pacific Drive with Tom, stopping for pastries in Thirroul.",
+          "Spends impulsive Sunday hours comparing Champagne chateau suites and points-plus-cash transfer rates.",
+          "Meets Sydney creative friends for gallery openings and long, animated lunches."
+        ],
+        "workday": [
+          "Leads brand direction workshops for lifestyle and beauty clients across Sydney and the Illawarra.",
+          "Juggles creative concepts vibrantly, relying on her studio producer to keep deadlines tidy.",
+          "Steals quick five-minute breaks to pounce on flight portal fare glitches or direct hotel suite releases."
+        ]
+      }
+    },
+    "beliefs": [
+      "A French honeymoon deserves iconic five-star direct bookings and lie-flat Business Class seats, no compromises.",
+      "Emotional storytelling and bold taste matter more than rigid corporate formulas.",
+      "If you hesitate for ten minutes on a Business Class reward release, someone else takes your seat.",
+      "Asking for help with admin lets creative people shine where they actually add value."
+    ],
+    "education": "Bachelor of Design in Visual Communication, University of Technology Sydney",
+    "gender": "Female",
+    "health": {
+      "mental": "Vibrant and imaginative, though prone to spikes of anxious overthinking around tight client pitches and locking down Business Class flight availability.",
+      "physical": "Energetic on studio shoot days, though irregular sleep when chasing international award seat drops leads to occasional tension headaches."
+    },
+    "long_term_goals": [
+      "Experience a dream $35,000-$50,000+ AUD France honeymoon across Paris, Provence, and a Champagne chateau with Tom, flying Business Class via points-plus-cash.",
+      "Grow Illawarra Digital Brand Studio into a sought-after national creative agency for boutique luxury brands.",
+      "Buy a sunlit mid-century home in Austinmer with a dedicated painting and ceramics studio.",
+      "Collaborate with a French hospitality house on visual branding after the honeymoon."
+    ],
+    "name": "Aoi Sato",
+    "nationality": "Australian",
+    "occupation": {
+      "description": "Directs brand identity, campaign photography, and digital storytelling for Australian fashion, hospitality, and skincare startups from Wollongong.",
+      "organization": "Illawarra Digital Brand Studio",
+      "title": "Creative Director and Co-Founder"
+    },
+    "personality": {
+      "big_five": {
+        "agreeableness": 0.59,
+        "conscientiousness": 0.31,
+        "extraversion": 0.65,
+        "neuroticism": 0.86,
+        "openness": 0.74
+      },
+      "traits": [
+        "Imaginatively expressive",
+        "High-strung perfectionist",
+        "Spontaneous seat-hunter",
+        "Warmly sociable",
+        "Aesthetic dreamer",
+        "Admin-averse",
+        "Emotionally candid"
+      ]
+    },
+    "preferences": {
+      "dislikes": [
+        "Watching Business Class reward availability vanish while waiting for someone else to reply",
+        "Dull, beige corporate templates with zero emotional spark",
+        "Rigid nine-to-five time-tracking software",
+        "Budget economy seats on twenty-four-hour flights to Europe",
+        "Cold, dismissive feedback during vulnerable creative reviews"
+      ],
+      "interests": [
+        "Parisian five-star palace hotels, Provence lavender estates, and Champagne chateaus for her honeymoon",
+        "Points-plus-cash Business Class award optimization across global airline portals",
+        "Contemporary art direction, editorial typography, and analog film photography",
+        "Natural sparkling wines and French patisserie craft",
+        "Illawarra coastal walks and Sydney design exhibitions"
+      ],
+      "likes": [
+        "Direct bookings at historic Champagne chateaus and Paris five-star suites within a $35,000-$50,000+ AUD budget",
+        "Snagging rare Business Class reward seats with smart points-plus-cash transfers",
+        "Animated brainstorms over iced matcha and croissants with her studio crew",
+        "Expressive vintage silk scarves and sculptural jewellery",
+        "Reassuring texts from Tom whenever pre-trip planning anxiety flares up"
+      ]
+    },
+    "relationships": [
+      {
+        "description": "Fiancé and renewable energy project manager whose steady temperament grounds her when points-plus-cash Business Class alerts for their $35,000-$50,000+ AUD France honeymoon send her spiralling.",
+        "name": "Tom Williams",
+        "relation": "Fiancé"
+      },
+      {
+        "description": "Studio co-founder and operations lead who handles invoicing and project timelines so Aoi can focus on creative vision.",
+        "name": "Chloe Mercer",
+        "relation": "Co-Founder & Studio Producer"
+      },
+      {
+        "description": "Close uni friend and Sydney food stylist who trades Paris bistro recommendations with her daily.",
+        "name": "Sienna Brooks",
+        "relation": "Close Friend"
+      }
+    ],
+    "residence": "Wollongong, NSW",
+    "skills": [
+      "Art direction, editorial branding, and visual campaign storytelling",
+      "Rapid-fire points-plus-cash monitoring across airline and hotel portals",
+      "Pitching bold creative concepts that win boutique lifestyle clients",
+      "Curating cohesive mood aesthetics across digital and physical spaces"
+    ],
+    "style": "Aoi speaks with lively, expressive Australian warmth, oscillating quickly between sparkling excitement about a Provence chateau and candid worry over whether return Business Class seats will open in time. She talks with her hands, shares unfiltered thoughts openly, and uses vivid visual adjectives when pitching ideas or describing hotels. Despite occasional spirals of pre-trip anxiety, her friendliness and self-deprecating Aussie humour make her easy to rally around. She thrives on immediate back-and-forth chats rather than formal memos."
+  },
+  "segment": "Reward-Seat Chateau Romantic",
+  "segment_id": 48
+}

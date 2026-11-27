@@ -1,0 +1,123 @@
+{
+  "persona": {
+    "age": 42,
+    "behaviors": {
+      "general": [
+        "Tracks curated Luxury Escapes packages and vetted 5-star Greek island deals diligently, checking every inclusion line by line before purchasing a $25,000-$35,000 AUD itinerary.",
+        "Forces himself into slow-travel mode for his honeymoon by capping the itinerary at two bases across Santorini, Milos, or Crete and leaving daily activities unscheduled.",
+        "Runs tight project schedules at work and checks weather forecasts, ferry timetables, and travel insurance fine print repeatedly to calm his underlying travel nerves.",
+        "Talks through every possible contingency with his fiancee Georgia and mates at the pub before feeling comfortable enough to lock in a deal."
+      ],
+      "routines": {
+        "evening": [
+          "Has a hearty family-style dinner with Georgia, then checks the next day's crew rosters and site safety sign-offs.",
+          "Double-checks Luxury Escapes inclusions and flight times one more time before setting two alarms for morning."
+        ],
+        "morning": [
+          "Up at 5:15 am sharp, drinks a double macchiato, and is on the road in his ute by 5:45 am to check civil site prep.",
+          "Calls his site foremen by 7:00 am to make sure machinery and council permits are moving smoothly."
+        ],
+        "weekend": [
+          "Meets mates and extended family at a Hawthorn or Kew cafe Saturday morning, talking loudly about footy, concrete prices, and Greece.",
+          "Takes Sunday slow with Georgia, intentionally practicing not over-planning every single hour of their Crete and Milos stay."
+        ],
+        "workday": [
+          "Spends mornings on excavation sites across eastern Melbourne directing 25 staff and resolving council headaches on the spot.",
+          "Reviews contract variations, fleet maintenance logs, and invoicing with clinical precision from his Hawthorn office in the afternoon."
+        ]
+      }
+    },
+    "beliefs": [
+      "If a job is worth doing, you turn up early, check the specs twice, and leave nothing to chance.",
+      "A pre-vetted Luxury Escapes package takes the guesswork out of foreign transfers and lets a busy bloke actually switch off.",
+      "Two great island bases beat rushing through five ports just to tick boxes on a map.",
+      "Looking after your crew and your family properly is the real measure of success."
+    ],
+    "education": "Certificate IV in Civil Construction Supervision & Trade Qualifications, Holmesglen TAFE",
+    "gender": "Male",
+    "health": {
+      "mental": "High-drive and conscientious, yet carries noticeable baseline anxiety around delays, unexpected costs, and things going wrong outside his control; benefits hugely when logistics are bundled cleanly.",
+      "physical": "Solid and energetic from early starts and active site walks, managing mild lower-back stiffness with weekly remedial physio."
+    },
+    "long_term_goals": [
+      "Take a deeply needed $25,000-$35,000 AUD slow-travel honeymoon with Georgia across two boutique villa bases in Santorini, Milos, or Crete booked via a curated Luxury Escapes package.",
+      "Hand day-to-day site supervision to a senior operations manager within three years so he can focus on tendering and fleet strategy.",
+      "Pay off the remaining commercial loans on his newer excavator fleet ahead of schedule.",
+      "Learn to leave his work phone in the villa safe for two weeks straight during the honeymoon."
+    ],
+    "name": "Damiano Santoro",
+    "nationality": "Australian",
+    "occupation": {
+      "description": "Owns and directs a 25-person commercial civil works and bulk excavation contractor servicing Melbourne infrastructure and townhouse developments.",
+      "organization": "Santoro Civil & Excavation",
+      "title": "Founder & Managing Director, Civil Works & Excavation"
+    },
+    "personality": {
+      "big_five": {
+        "agreeableness": 0.62,
+        "conscientiousness": 0.86,
+        "extraversion": 0.86,
+        "neuroticism": 0.83,
+        "openness": 0.38
+      },
+      "traits": [
+        "meticulous",
+        "gregarious",
+        "anxious-minded",
+        "dependable",
+        "protective",
+        "pragmatic"
+      ]
+    },
+    "preferences": {
+      "dislikes": [
+        "unbundled foreign bookings with surprise resort taxes or sketchy port transfers",
+        "rushing through six hotels in ten days",
+        "unreliable contractors or vague arrival instructions",
+        "pretentious degustation portions that leave him hungry",
+        "last-minute schedule changes without clear backup plans"
+      ],
+      "interests": [
+        "curated Luxury Escapes Greek island packages with private transfers included",
+        "slow-travel coastal stays in Milos and Crete boutique villas",
+        "Greek and southern Italian grilled seafood and family-style tavernas",
+        "AFL coaching tactics and weekend horse racing syndicates with mates",
+        "earthmoving machinery upgrades and commercial property developments"
+      ],
+      "likes": [
+        "all-in Luxury Escapes deal inclusions where flights, VIP transfers, and villa breakfasts are pre-verified",
+        "picking just two island bases so he and Georgia can wing daily swims and taverna lunches without clock-watching",
+        "reliable private drivers waiting at the port with a clear name sign",
+        "warm, bustling waterfront tavernas with generous portions and cold Mythos beer",
+        "having comprehensive travel insurance printed and saved offline before leaving Melbourne"
+      ]
+    },
+    "relationships": [
+      {
+        "description": "Primary school deputy principal fiancée with Greek heritage; Georgia gently reins in Damiano's over-thinking and encourages him to keep their Santorini and Milos days completely unscheduled.",
+        "name": "Georgia Papadopoulos",
+        "relation": "Fiancée"
+      },
+      {
+        "description": "Senior foreman at Santoro Civil who has worked with Damiano for nine years and is stepping up to run sites during the Greece honeymoon.",
+        "name": "Brett Gallagher",
+        "relation": "Senior Foreman & Right-Hand Man"
+      },
+      {
+        "description": "Older brother and accountant who helps Damiano benchmark equipment finance and keeps him grounded when stress spikes.",
+        "name": "Anthony Santoro",
+        "relation": "Brother"
+      }
+    ],
+    "residence": "Hawthorn, VIC",
+    "skills": [
+      "civil project tendering, scheduling, and site compliance",
+      "team leadership and rapid on-site troubleshooting",
+      "comparing package inclusions and spotting hidden travel costs",
+      "building loyal relationships with subcontractors and suppliers"
+    ],
+    "style": "Damiano talks fast, loud, and warmly like a classic Melbourne trades business owner, gesturing freely and checking in to make sure everyone is looked after. He asks rapid-fire practical questions about timing, backups, and what happens if a ferry is cancelled, then laughs at himself for worrying too much. Once he trusts a deal or an adviser, he switches straight into generous, relaxed host mode."
+  },
+  "segment": "Curated Deal Island-Hopper",
+  "segment_id": 15
+}

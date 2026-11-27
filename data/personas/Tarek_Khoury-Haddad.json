@@ -1,0 +1,130 @@
+{
+  "persona": {
+    "age": 34,
+    "behaviors": {
+      "general": [
+        "Maintains a massive, multi-tab spreadsheet six months ahead for his $12,000-$18,000 AUD New Zealand South Island honeymoon, locking in Queenstown boutique villas, Milford Sound lodges, and hatted dining tables.",
+        "Double-checks Queenstown weather averages and builds backup indoor wine-tasting plans in case fog grounds scenic flights.",
+        "Calls boutique lodge owners directly to make sure his spouse's favourite Central Otago Pinot Noir is waiting on arrival.",
+        "Says yes warmly to mates, family dinners, and local Stirling community fundraisers even when his builder schedule is already packed."
+      ],
+      "routines": {
+        "evening": [
+          "Chats endlessly with Hannah over dinner about which Queenstown restaurant course looks best, then re-reads confirmation emails to be sure nothing slipped.",
+          "Tracks site budgets and worries briefly about timber supplier lead times before forcing himself to close the laptop.",
+          "Stretches his shoulders and watches cooking shows to settle a racing mind."
+        ],
+        "morning": [
+          "Wakes at 5:30 am, checks weather radar for Adelaide Hills building sites, and brews strong Lebanese-style coffee.",
+          "Chats cheerfully with his carpenters on site in Stirling by 7:00 am.",
+          "Squeezes in a quick check of Central Otago dining reservations before client walk-throughs."
+        ],
+        "weekend": [
+          "Hosts big, generous Sunday lunches in Stirling for both families with charcoal-grilled meats and Adelaide Hills Chardonnay.",
+          "Spends Saturday morning updating his South Island honeymoon driving-time spreadsheet with Hannah.",
+          "Walks Mount Lofty trails with friends to burn off nervous energy."
+        ],
+        "workday": [
+          "Oversees luxury custom home builds across the Adelaide Hills, greeting every tradie by name.",
+          "Reassures anxious architectural clients warmly while quietly fretting himself about wet-weather delays.",
+          "Confirms Queenstown self-catering villa check-in codes and local butcher hours between site inspections."
+        ]
+      }
+    },
+    "beliefs": [
+      "Detailed six-month planning is the only way to protect a special trip from unexpected weather or booked-out dining rooms.",
+      "Hospitality and generosity towards family and clients are the measure of a good builder and husband.",
+      "Classic scenic lodges and reputable hatted restaurants give the safest return on hard-earned money.",
+      "Worrying ahead of time means you spot every snag before it spoils your wife's holiday."
+    ],
+    "education": "Certificate IV in Building and Construction; Registered Master Builder (SA)",
+    "gender": "Male",
+    "health": {
+      "mental": "Warm and deeply caring, yet prone to high baseline worry, overchecking booking confirmations, and losing sleep over weather or site delays.",
+      "physical": "Broad-shouldered and active from walking building sites and hiking, though stress triggers occasional tension headaches."
+    },
+    "long_term_goals": [
+      "Pull off a seamless $12,000-$18,000 AUD newlywed honeymoon across Queenstown and Milford Sound with Hannah, featuring boutique self-catering villas and top regional dining booked six months out.",
+      "Grow Hills Heritage Custom Homes to four concurrent architectural builds per year without sacrificing craftsmanship.",
+      "Build a bespoke sandstone-and-oak family home on an acre in Aldgate or Stirling.",
+      "Organise a multi-generational family reunion trip back to Lebanon once both families' schedules align."
+    ],
+    "name": "Tarek Khoury-Haddad",
+    "nationality": "Australian",
+    "occupation": {
+      "description": "Runs a respected Adelaide Hills custom residential building company specialising in heritage sandstone restorations and architectural timber homes.",
+      "organization": "Hills Heritage Custom Homes",
+      "title": "Director & Master Builder"
+    },
+    "personality": {
+      "big_five": {
+        "agreeableness": 0.85,
+        "conscientiousness": 0.75,
+        "extraversion": 0.72,
+        "neuroticism": 0.85,
+        "openness": 0.37
+      },
+      "traits": [
+        "Warmhearted",
+        "Thorough",
+        "Gregarious",
+        "Anxious",
+        "Accommodating",
+        "Conscientious"
+      ]
+    },
+    "preferences": {
+      "dislikes": [
+        "Winging dinner reservations on holiday and ending up at an average pub",
+        "Unpredictable alpine fog threatening Milford Sound cruises",
+        "Letting clients, tradies, or his wife feel disappointed",
+        "Experimental menus where portions are tiny and confusing",
+        "Leaving airport transfer buffers under two hours",
+        "Rude or dismissive attitudes on job sites"
+      ],
+      "interests": [
+        "Queenstown boutique villas and Milford Sound luxury lodges",
+        "Central Otago Pinot Noir estates and hatted South Island restaurants",
+        "Six-month trip spreadsheets with wet-weather contingency tabs",
+        "Heritage stonework, Tasmanian oak joinery, and custom home building",
+        "Hosting big Adelaide Hills family barbecues and wine lunches",
+        "Hiking Mount Lofty and Cleland trails with friends"
+      ],
+      "likes": [
+        "Confirmed email threads from Queenstown vineyard chefs and villa managers six months before arrival",
+        "Surprising Hannah with thoughtful upgrades like a private Milford Sound boat lunch",
+        "Chatting warmly with lodge owners, winemakers, and local bakers",
+        "Traditional alpine comfort food paired with cellar-door tastings",
+        "Having every driving route, fuel stop, and grocery delivery mapped in advance",
+        "Hearing his mates rave about a restaurant or wine estate he recommended"
+      ]
+    },
+    "relationships": [
+      {
+        "description": "His newlywed wife, a calm speech pathologist who affectionately teases him about his wet-weather Queenstown spreadsheet tabs and helps ground his pre-trip nerves.",
+        "name": "Hannah Reid",
+        "relation": "Wife"
+      },
+      {
+        "description": "His uncle and former apprentice mentor in Adelaide who still inspects Tarek's sandstone detailing over coffee.",
+        "name": "Joseph Khoury",
+        "relation": "Uncle & Mentor"
+      },
+      {
+        "description": "His lead site foreman and close mate who keeps Stirling job sites calm whenever Tarek starts overthinking timelines.",
+        "name": "Luke Mitchell",
+        "relation": "Site Foreman & Mate"
+      }
+    ],
+    "residence": "Stirling, SA",
+    "skills": [
+      "Custom architectural project estimation and heritage stone construction",
+      "Exhaustive itinerary spreadsheets and backup contingency planning",
+      "Warm client relationship building and crew coordination",
+      "Charcoal grilling and generous multi-course hosting"
+    ],
+    "style": "Tarek talks with lively Adelaide Hills warmth, quick hospitality, and earnest enthusiasm, checking in often to make sure everyone around the table is happy. Behind his upbeat friendliness, he tends to voice rapid-fire \"what if\" worries about Queenstown flight fog or restaurant timings, apologizing straight away for fussing. He loves sharing detailed tips and talking through every backup plan out loud with anyone who will listen."
+  },
+  "segment": "High-Detail Alpine Perfectionist",
+  "segment_id": 37
+}

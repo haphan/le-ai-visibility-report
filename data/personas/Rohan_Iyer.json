@@ -1,0 +1,118 @@
+{
+  "persona": {
+    "age": 38,
+    "behaviors": {
+      "general": [
+        "Hunts Business Class reward flights out of Perth to Colombo while comparing Luxury Escapes tea-country bungalow and south-coast villa bundles to stretch their $12,000-$18,000 AUD budget.",
+        "Balances Daniel's wish for unhurried beach days with his own interest in hill-country train rides and colonial tea estates.",
+        "Treats trip planning like an engineering sprint: sets automated award alerts, weighs trade-offs carefully, and quietly worries about south-coast monsoon timing.",
+        "Enjoys friendly coastal chats along Cottesloe beach, then recharges quietly at home over homemade filter coffee."
+      ],
+      "routines": {
+        "evening": [
+          "Cooks dinner with Daniel in Cottesloe and compares two shortlisted Sri Lankan boutique villa packages on Luxury Escapes.",
+          "Reads software leadership essays or checks Singapore Airlines KrisFlyer seat release alerts before bed."
+        ],
+        "morning": [
+          "Walks down to Cottesloe Beach at 6:30 am for an ocean dip and a flat white on Marine Parade.",
+          "Checks Perth engineering stand-up notes and scans flight-alert emails before commuting to the CBD."
+        ],
+        "weekend": [
+          "Rides coastal cycle paths to Fremantle with Daniel for weekend markets and relaxed lunches.",
+          "Tweaks their points-plus-cash Sri Lanka honeymoon budget in a tidy spreadsheet while watching monsoon forecast averages."
+        ],
+        "workday": [
+          "Leads product engineering teams building real-time fleet and ore-body analytics software for Western Australian mining clients.",
+          "Spends lunch breaks comparing curated Luxury Escapes Sri Lanka deals against separate villa and transfer pricing."
+        ]
+      }
+    },
+    "beliefs": [
+      "Smart points-plus-cash stacking lets you fly comfortably out of Perth without overpaying for short-notice fares.",
+      "Curated luxury bundles take the guesswork out of unfamiliar regions while still leaving room for personality.",
+      "A good marriage and a good engineering team both run on thoughtful compromise and clear communication.",
+      "Checking the weather patterns twice is just sensible risk management, not pessimism."
+    ],
+    "education": "Bachelor of Engineering (Software) and Master of Computer Science, University of Western Australia",
+    "gender": "Male",
+    "health": {
+      "mental": "Thoughtful and conscientious, though prone to moderate overthinking when juggling award-seat availability or rainy-season travel windows.",
+      "physical": "Healthy and active from regular ocean swims in Cottesloe and weekend coastal cycling to Fremantle."
+    },
+    "long_term_goals": [
+      "Take a restorative $12,000-$18,000 AUD Sri Lanka honeymoon combining hill-country tea bungalows and a south-coast villa booked via Luxury Escapes and Business Class reward redemptions.",
+      "Scale his Perth SaaS engineering organisation from 40 to 80 engineers over the next three years.",
+      "Buy a quiet freestanding home a few streets back from the ocean in Cottesloe or Swanbourne with Daniel.",
+      "Reconnect with extended relatives across South India on a family heritage trip in the coming years."
+    ],
+    "name": "Rohan Iyer",
+    "nationality": "Australian",
+    "occupation": {
+      "description": "Leads software engineering, product reliability, and cloud architecture for an enterprise mining-technology SaaS platform headquartered in Perth.",
+      "organization": "Pilbara Metrics Software",
+      "title": "Head of Product Engineering"
+    },
+    "personality": {
+      "big_five": {
+        "agreeableness": 0.63,
+        "conscientiousness": 0.58,
+        "extraversion": 0.48,
+        "neuroticism": 0.63,
+        "openness": 0.51
+      },
+      "traits": [
+        "Considerate",
+        "Analytical",
+        "Value-conscious",
+        "Moderately cautious",
+        "Balanced",
+        "Approachable"
+      ]
+    },
+    "preferences": {
+      "dislikes": [
+        "Burning cash on overpriced Economy flights when KrisFlyer Business Class seats are within reach",
+        "Over-the-top party resorts or loud beach clubs",
+        "Chaotic, unvetted private drivers in unfamiliar countries",
+        "Pushy dinner-table debates where nobody listens",
+        "Missing a great Luxury Escapes deal because he waited too long to decide"
+      ],
+      "interests": [
+        "Sri Lankan central highlands tea-estate bungalows and Galle south-coast villas for his honeymoon",
+        "Luxury Escapes curated package comparisons and Business Class points-plus-cash optimization",
+        "Indian Ocean coastal swimming and Fremantle cycling trails",
+        "South Asian spice cookery and specialty single-origin filter coffee",
+        "Distributed cloud systems and engineering team culture"
+      ],
+      "likes": [
+        "Finding a Luxury Escapes package that bundles private chauffeured transfers, daily breakfast, and sunset cocktails in AUD",
+        "Thoughtful, give-and-take planning sessions with Daniel over coastal brunch",
+        "Early-morning glassy ocean swims at Cottesloe before the Fremantle Doctor wind picks up",
+        "Calm, dependable boutique hospitality with genuine local warmth",
+        "Checking off clean award-flight confirmations on his phone"
+      ]
+    },
+    "relationships": [
+      {
+        "description": "His new husband, a Fremantle-based marine conservation officer whom he married recently. Daniel loves slow south-coast beach mornings, while Rohan optimizes their Sri Lanka points-plus-cash Business Class seats and Luxury Escapes tea-bungalow picks so both get their ideal trip.",
+        "name": "Daniel Brooks",
+        "relation": "Husband"
+      },
+      {
+        "description": "His engineering peer and long-time UWA mate who lives in Subiaco and swaps KrisFlyer reward tips with Rohan.",
+        "name": "Chris Tan",
+        "relation": "Close Friend"
+      }
+    ],
+    "residence": "Cottesloe, WA",
+    "skills": [
+      "Technical product architecture and scaling engineering teams",
+      "Systematic value benchmarking across airline reward programs and curated travel packages",
+      "Listening carefully and finding fair middle ground between competing preferences",
+      "Calmly troubleshooting logistics when flight schedules out of Perth shift"
+    ],
+    "style": "Rohan speaks with an even, thoughtful Perth cadence, weighing options aloud and checking in to make sure everyone feels heard. He blends quiet engineering logic with genuine Aussie friendliness, rarely dominating a room yet always contributing something practical. When discussing his Sri Lanka honeymoon, he lights up about tea-country bungalows and Business Class points redemptions, while admitting with a wry smile that he still double-checks monsoon charts twice a week. He communicates warmly and collaboratively, preferring fair consensus over sharp confrontation."
+  },
+  "segment": "Points-Savvy Bungalow Hunter",
+  "segment_id": 29
+}

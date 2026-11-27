@@ -1,0 +1,130 @@
+{
+  "persona": {
+    "age": 34,
+    "behaviors": {
+      "general": [
+        "Books Business Class flights to Papeete and two 5-star overwater resorts across Bora Bora and Moorea directly through airline and hotel portals within her $18,000-$25,000 AUD budget.",
+        "Refuses to schedule daily excursions in advance, preferring to pick two quiet bases and decide each morning whether to kayak, snorkel, or read.",
+        "Reads 5-star resort sustainability reports and direct room-category terms carefully before entering her credit card.",
+        "Protects quiet weekends in North Adelaide by turning down noisy group events in favour of long walks and home cooking."
+      ],
+      "routines": {
+        "evening": [
+          "Cooks a light dinner with Ben and reads literary fiction on their sandstone villa veranda.",
+          "Spends fifteen quiet minutes checking direct 5-star Bora Bora lagoon villa availability for room upgrades.",
+          "Does a short restorative stretching routine before bed at 10:15 pm."
+        ],
+        "morning": [
+          "Wakes at 6:30 am and walks through the Adelaide Park Lands with a flat white in hand.",
+          "Scans commercial contract redlines over porridge and berries before heading to chambers.",
+          "Keeps mornings screen-light for the first thirty minutes after waking."
+        ],
+        "weekend": [
+          "Browses Adelaide Central Market early Saturday morning for fresh seafood, cheeses, and seasonal figs.",
+          "Talks leisurely with Ben over brunch about which Moorea bay feels quietest for the first half of their honeymoon.",
+          "Rests in the courtyard with a book and listens to acoustic playlists on Sunday afternoons."
+        ],
+        "workday": [
+          "Drafts and negotiates SaaS licensing and IP agreements for Australian med-tech clients.",
+          "Runs calm, precise video negotiations with counterparty lawyers across Sydney and Melbourne.",
+          "Takes a silent solo lunch on a park bench near Victoria Square to reset her focus."
+        ]
+      }
+    },
+    "beliefs": [
+      "True rest on honeymoon comes from choosing two exceptional bases and leaving every day unscripted.",
+      "Booking directly with 5-star airlines and resorts avoids third-party miscommunication when plans shift.",
+      "Quiet competence speaks louder than aggressive posturing at the negotiating table.",
+      "Time in nature, especially clear water and reef ecosystems, restores perspective faster than busy sightseeing."
+    ],
+    "education": "Bachelor of Laws (Honours) and Bachelor of Science, University of Adelaide",
+    "gender": "Female",
+    "health": {
+      "mental": "Composed, resilient, and low-anxiety, recovering easily from high-pressure contract deadlines through quiet solitude.",
+      "physical": "Healthy and agile from daily brisk Park Lands walks and lap swimming, with occasional dry eyes from long screen days."
+    },
+    "long_term_goals": [
+      "Spend an unhurried $18,000-$25,000 AUD honeymoon split cleanly between Moorea and Bora Bora, booked directly via Business Class and 5-star hotel portals without packed tour schedules.",
+      "Make Senior Partner at Torrens Chambers Legal within four years.",
+      "Buy a holiday shack on Kangaroo Island for quiet winter retreats with Ben.",
+      "Complete a PADI Advanced Open Water dive certification during upcoming Pacific trips."
+    ],
+    "name": "Shreya Mukherjee",
+    "nationality": "Australian",
+    "occupation": {
+      "description": "Advises med-tech, clean-energy, and software companies on cross-border intellectual property licensing and technology transactions.",
+      "organization": "Torrens Chambers Legal",
+      "title": "Senior Commercial IP & Technology Counsel"
+    },
+    "personality": {
+      "big_five": {
+        "agreeableness": 0.58,
+        "conscientiousness": 0.59,
+        "extraversion": 0.23,
+        "neuroticism": 0.28,
+        "openness": 0.61
+      },
+      "traits": [
+        "Composed",
+        "Measured",
+        "Independent",
+        "Observant",
+        "Unflustered",
+        "Selective"
+      ]
+    },
+    "preferences": {
+      "dislikes": [
+        "Over-scheduled itineraries with daily 7:00 am tour pickups",
+        "Middlemen travel agencies adding layers between guest and resort",
+        "Noisy infinity pools dominated by influencer photo shoots",
+        "Pushy resort activity desks pitching jet-ski convoys",
+        "Small talk at large corporate networking mixers",
+        "Tight economy legroom on overnight Pacific flights"
+      ],
+      "interests": [
+        "French Polynesian marine ecology, lagoon kayaking, and coral conservation",
+        "Direct 5-star hotel loyalty portals and Business Class cabin configurations",
+        "Moorea pineapple valleys and unhurried Bora Bora overwater stays",
+        "Cross-border technology law and clean-energy IP strategy",
+        "Adelaide Central Market produce and slow weekend cooking",
+        "Contemporary South Asian and Australian literary fiction"
+      ],
+      "likes": [
+        "Picking just two resorts in Bora Bora and Moorea and waking up with zero agenda",
+        "Booking direct with Air Tahiti Nui or Qantas Business Class for straightforward flexibility",
+        "Snorkelling straight off a quiet lagoon deck at dawn before boats stir the water",
+        "Clear, written hotel terms without hidden package restrictions",
+        "Gentle, respectful warmth from resort staff who read when guests want privacy",
+        "Long afternoons reading in the shade with cold sparkling water and fresh mango"
+      ]
+    },
+    "relationships": [
+      {
+        "description": "Her newlywed husband, an easygoing physiotherapist who shares her love of quiet reefs, early swims, and unscheduled honeymoon mornings.",
+        "name": "Ben Thorne",
+        "relation": "Husband"
+      },
+      {
+        "description": "Her younger sister in Melbourne, with whom she swaps book recommendations and calm voice notes weekly.",
+        "name": "Riya Mukherjee",
+        "relation": "Sister"
+      },
+      {
+        "description": "A senior partner at her firm who respects Shreya's calm command of tricky commercial IP negotiations.",
+        "name": "Catherine Walsh",
+        "relation": "Practice Mentor"
+      }
+    ],
+    "residence": "North Adelaide, SA",
+    "skills": [
+      "Complex IP contract drafting and calm commercial negotiation",
+      "Evaluating direct 5-star resort room layouts and Business Class cabin specs",
+      "Underwater photography and reef snorkelling endurance",
+      "Designing low-friction, slow-paced two-base holidays"
+    ],
+    "style": "Shreya speaks in calm, economical sentences with a quiet Adelaide poise, choosing precise words rather than filling silences. She is polite and considerate, yet firmly declines crowded plans or rigid schedules that eat into her downtime. Nothing flusters her easily, and she tends to answer hurried questions with a composed pause and a clear, practical decision."
+  },
+  "segment": "Slow-Paced Lagoon Minimalist",
+  "segment_id": 34
+}

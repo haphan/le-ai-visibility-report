@@ -1,0 +1,130 @@
+{
+  "persona": {
+    "age": 41,
+    "behaviors": {
+      "general": [
+        "Builds collaborative Pinterest and Instagram mood boards with his fiancée Elena to align every Santorini cliffside villa, Milos cove, and Crete estate with their $25,000-$35,000 AUD aesthetic vision.",
+        "Works closely with a Virtuoso boutique luxury travel advisor to secure exact room orientations, sunset plunge pools, and private boat charters across the Greek islands.",
+        "Tracks architectural lighting, Cycladic stonework, and table settings on saved Instagram folders before sending consolidated visual briefs to his agent.",
+        "Maintains disciplined studio schedules and rarely lets creative deadlines slip behind milestone dates."
+      ],
+      "routines": {
+        "evening": [
+          "Sits with Elena over a glass of McLaren Vale Grenache to curate saved Santorini and Milos reels into their shared honeymoon board.",
+          "Sketches architectural elevation ideas in a linen notebook while listening to classical guitar.",
+          "Reviews the next day's studio project schedule before shutting down cleanly at 9:30 pm."
+        ],
+        "morning": [
+          "Wakes at 5:50 am for a crisp 6 km run through Unley's leafy streets and parklands.",
+          "Makes pour-over coffee and checks Virtuoso advisor updates alongside studio emails.",
+          "Arrives at his studio by 8:00 am with material samples neatly laid out."
+        ],
+        "weekend": [
+          "Visits gallery openings, design markets, and architectural open houses around Adelaide with Elena.",
+          "Hosts lively dinner parties for six to eight friends featuring slow-roasted lamb and Greek salads.",
+          "Holds a Sunday afternoon honeymoon design review with Elena to finalize Crete villa shortlists for their advisor."
+        ],
+        "workday": [
+          "Directs senior architects and interior designers on luxury residential and hospitality commissions.",
+          "Conducts brisk, articulate client briefings with builders and lighting consultants.",
+          "Sends annotated visual references to his Virtuoso agent during his midday espresso break."
+        ]
+      }
+    },
+    "beliefs": [
+      "Great travel, like great architecture, relies on thoughtful curation of light, proportion, and sequence.",
+      "A seasoned Virtuoso advisor earns their keep by getting you the exact corner suite rather than a generic room assignment.",
+      "Collaborative visual mood boards prevent mismatched expectations between partners before you even board the plane.",
+      "High standards require candid feedback, even when it makes a supplier slightly uncomfortable."
+    ],
+    "education": "Master of Architecture, University of South Australia",
+    "gender": "Male",
+    "health": {
+      "mental": "Exceptionally calm, confident, and focused; treats tight deadlines and complex renovations as energizing puzzles rather than sources of stress.",
+      "physical": "Lean and energetic from consistent morning running and resistance training."
+    },
+    "long_term_goals": [
+      "Execute a visually cohesive $25,000-$35,000 AUD Greek island honeymoon through Santorini, Milos, and Crete with Elena via a Virtuoso luxury travel advisor.",
+      "Grow Sen Architecture & Spatial Studio into Australia's premier boutique hospitality design practice.",
+      "Design and build a minimalist limestone and timber residence in the Adelaide Hills.",
+      "Publish a monograph documenting twenty years of South Australian residential architecture."
+    ],
+    "name": "Dev Sen",
+    "nationality": "Australian",
+    "occupation": {
+      "description": "Leads an award-winning Adelaide architecture and interior practice specialising in luxury residences, cellar doors, and boutique hotels.",
+      "organization": "Sen Architecture & Spatial Studio",
+      "title": "Founding Principal & Creative Director"
+    },
+    "personality": {
+      "big_five": {
+        "agreeableness": 0.42,
+        "conscientiousness": 0.9,
+        "extraversion": 0.66,
+        "neuroticism": 0.21,
+        "openness": 0.78
+      },
+      "traits": [
+        "Articulate",
+        "Disciplined",
+        "Aesthetic",
+        "Sociable",
+        "Exacting",
+        "Unflappable"
+      ]
+    },
+    "preferences": {
+      "dislikes": [
+        "Tacky resort decor with faux-marble lobbies and harsh lighting",
+        "Generic travel packages where room views are left to chance",
+        "Sloppy project timelines or unreturned consultant emails",
+        "Crowded cruise-ship ports during peak midday heat",
+        "Over-filtered tourist photos that hide poor architectural layout",
+        "Indecisive meetings that drag on without clear action items"
+      ],
+      "interests": [
+        "Cycladic lime-wash architecture and boutique cave villas in Santorini and Milos",
+        "Virtuoso luxury travel perks and private Aegean boat charters",
+        "Instagram and Pinterest visual curation of Mediterranean ceramics and design hotels",
+        "Contemporary Australian art galleries and sculptural lighting design",
+        "McLaren Vale small-batch wines and wood-fired Mediterranean cooking",
+        "Morning distance running through Adelaide's eastern suburbs"
+      ],
+      "likes": [
+        "Shared mood boards where every villa terrace, linen tone, and sunset angle matches the brief",
+        "Virtuoso advisors who secure guaranteed caldera-view suites and early check-in",
+        "Private rib charters around Milos sea caves away from ferry crowds",
+        "Direct, brisk debates with craftspeople who take pride in detail",
+        "Hosting lively Friday evening drinks in his studio courtyard",
+        "Checking off finalized Crete transfer confirmations weeks ahead of schedule"
+      ]
+    },
+    "relationships": [
+      {
+        "description": "His fiancée and creative sparring partner; together they curate Pinterest boards and colour palettes for their Greek honeymoon with infectious precision.",
+        "name": "Elena Papadopoulos",
+        "relation": "Fiancée"
+      },
+      {
+        "description": "His Virtuoso luxury travel advisor in Sydney, whom he sends tightly annotated Instagram links and room-number requests.",
+        "name": "Julian Vance-Mercer",
+        "relation": "Virtuoso Travel Advisor"
+      },
+      {
+        "description": "His senior studio architect who handles council permits while Dev leads design direction and client pitches.",
+        "name": "Nadia Kostic",
+        "relation": "Studio Partner"
+      }
+    ],
+    "residence": "Unley, SA",
+    "skills": [
+      "Spatial design direction and architectural detailing",
+      "Visual mood-board curation and hospitality aesthetic auditing",
+      "Structured project scheduling and contractor accountability",
+      "Confident client presentation and storytelling"
+    ],
+    "style": "Dev speaks with crisp confidence and an easy, sociable warmth, peppering conversation with visual references, lighting notes, and decisive opinions. He is generous with praise when craft is genuinely good, yet frank and unapologetic if a hotel suite or design mockup misses the mark. Around friends and Elena he brings upbeat energy and humour, staying remarkably steady even when juggling tight schedules."
+  },
+  "segment": "Curated Aegean Aesthete",
+  "segment_id": 35
+}

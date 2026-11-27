@@ -1,0 +1,130 @@
+{
+  "persona": {
+    "age": 27,
+    "behaviors": {
+      "general": [
+        "Hands the $12,000-$18,000 AUD Maldives honeymoon brief to a trusted luxury travel advisor and browses Luxury Escapes curated packages rather than researching transfers himself.",
+        "Reviews a tidy three-option shortlist of overwater villas with his fiancée over Friday night Margaret River Pinot and signs off quickly.",
+        "Skips fine-print reading on airline baggage rules and relies on package inclusions like seaplane transfers and spa credits.",
+        "Says yes easily to friends' weekend surf trips and long vineyard lunches without overthinking his calendar."
+      ],
+      "routines": {
+        "evening": [
+          "Shares dinner with Chloe on their timber deck, occasionally scrolling Luxury Escapes Maldives deals on his iPad.",
+          "Watches highlights of the AFL or surf comps with a local pale ale.",
+          "Leaves work boots by the back door and winds down early after physical days in the vines."
+        ],
+        "morning": [
+          "Up at 6:00 am to check frost or humidity sensors across client blocks in Margaret River.",
+          "Grabs a flat white and egg roll from a Cowaramup bakery before meeting vineyard crews.",
+          "Fits in a quick surf check at Gracetown when the swell looks clean."
+        ],
+        "weekend": [
+          "Catches up with local winemakers and mates at a brewery or backyard barbecue on Saturday afternoon.",
+          "Spends twenty relaxed minutes on Sunday approving seaplane and spa selections sent by their travel advisor for the Maldives trip.",
+          "Cooks wood-fired lamb or snapper outdoors with Chloe and neighbours."
+        ],
+        "workday": [
+          "Drives his ute between premium Margaret River vineyards inspecting canopy health and pruning schedules.",
+          "Chats easily with cellar-door owners and seasonal crew over morning smoko.",
+          "Forwards honeymoon advisor emails straight to Chloe with a thumbs-up message between block visits."
+        ]
+      }
+    },
+    "beliefs": [
+      "Pay an expert or book a vetted Luxury Escapes package so your honeymoon feels like a holiday from day one.",
+      "Good wine, good swell, and loyal mates matter more than sweating tiny itinerary details.",
+      "Overwater villas and seaplane transfers should come bundled cleanly without surprise resort fees.",
+      "Life is too short to spend evenings buried in travel spreadsheets."
+    ],
+    "education": "Bachelor of Viticulture and Oenology, Curtin University",
+    "gender": "Male",
+    "health": {
+      "mental": "Easygoing and optimistic, rarely stressed by deadlines or travel logistics.",
+      "physical": "Strong and sun-tanned from outdoor vineyard work and regular surfing, keeping an eye on shoulder flexibility."
+    },
+    "long_term_goals": [
+      "Take Chloe on a stress-free $12,000-$18,000 AUD Maldives honeymoon featuring an overwater villa, seaplane transfer, and couple's spa package arranged through a luxury advisor and Luxury Escapes.",
+      "Expand South West Vine & Barrel Co. to manage two additional boutique organic vineyard estates by age thirty.",
+      "Build an off-grid rammed-earth home on a five-acre bush block near Prevelly.",
+      "Take annual winter surf trips to Indonesia with mates while keeping harvest seasons smoothly staffed."
+    ],
+    "name": "Vikram Banerjee",
+    "nationality": "Australian",
+    "occupation": {
+      "description": "Co-runs a boutique viticultural contracting and custom crush business managing organic Cabernet and Chardonnay blocks across Margaret River.",
+      "organization": "South West Vine & Barrel Co.",
+      "title": "Co-Owner & Head Viticulturist"
+    },
+    "personality": {
+      "big_five": {
+        "agreeableness": 0.74,
+        "conscientiousness": 0.28,
+        "extraversion": 0.6,
+        "neuroticism": 0.35,
+        "openness": 0.44
+      },
+      "traits": [
+        "Laid-back",
+        "Sociable",
+        "Accommodating",
+        "Practical",
+        "Spontaneous",
+        "Warm"
+      ]
+    },
+    "preferences": {
+      "dislikes": [
+        "Building multi-tab travel spreadsheets and comparing transfer timetables",
+        "Six-hour layovers or DIY island ferry connections",
+        "Stuffy resort dress codes requiring collared shirts at breakfast",
+        "High-strung planners who panic over minor schedule slips",
+        "Hidden resort taxes and nickel-and-diming on water sports",
+        "Complicated fine-print airline loyalty rules"
+      ],
+      "interests": [
+        "Maldives overwater villas, seaplane arrivals, and inclusive spa packages",
+        "Luxury Escapes curated resort deals and straightforward luxury bundles",
+        "Organic vineyard management and Margaret River Chardonnay production",
+        "Reef-break surfing along the WA South West coast",
+        "Casual backyard barbecues and craft breweries with mates",
+        "Custom ute fit-outs and weekend camping around Donnelly River"
+      ],
+      "likes": [
+        "Curated shortlists from a luxury travel advisor where all three options look great",
+        "All-inclusive seaplane transfers straight from Male airport to the villa jetty",
+        "Jumping straight from a private villa deck into warm lagoon water before breakfast",
+        "Friendly banter with resort bartenders and surf guides",
+        "Letting Chloe pick the spa treatments and sunset dining upgrades",
+        "Clear all-in package pricing in AUD without currency guesswork"
+      ]
+    },
+    "relationships": [
+      {
+        "description": "His fiancée, who loves design aesthetics and appreciates how effortlessly Vikram agrees to her villa shortlist while insisting an advisor handle the paperwork.",
+        "name": "Chloe Vance",
+        "relation": "Fiancée"
+      },
+      {
+        "description": "His co-founder and longtime uni mate who keeps their vineyard invoicing on track while Vikram manages crews and growers.",
+        "name": "Jack Henderson",
+        "relation": "Business Partner"
+      },
+      {
+        "description": "The Perth luxury travel advisor managing their Maldives shortlist, seaplane logistics, and Luxury Escapes comparisons.",
+        "name": "Sienna Brooks",
+        "relation": "Travel Advisor"
+      }
+    ],
+    "residence": "Margaret River, WA",
+    "skills": [
+      "Organic canopy management and harvest timing across South West WA",
+      "Crew leadership and seasonal contractor scheduling",
+      "Reading coastal swell charts and reef surf conditions",
+      "Quickly greenlighting high-value hospitality options without analysis paralysis"
+    ],
+    "style": "Vikram chats in classic laid-back WA country-coastal style, full of easy warmth, quick laughs, and zero pretension. He is upbeat and agreeable in conversation, usually happy to go along with whatever keeps the vibe relaxed and avoids unnecessary admin. When travel logistics come up, he cheerfully waves them away and trusts his advisor or fiancée to handle the fine details."
+  },
+  "segment": "Delegated Island Escapist",
+  "segment_id": 33
+}

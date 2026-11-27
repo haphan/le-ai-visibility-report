@@ -1,0 +1,124 @@
+{
+  "persona": {
+    "age": 25,
+    "behaviors": {
+      "general": [
+        "Hands all route logistics for his $25,000-$35,000 AUD Queenstown and Milford Sound honeymoon to a luxury travel advisor, simply ticking off the final shortlist with his fiancee.",
+        "Books Air New Zealand Business Premier and five-star lodges like Matakauri or Eichardt's directly through official portals once his advisor locks the plan.",
+        "Checks in briefly with his site supervisors while planning so taking two weeks off in peak winter feels manageable.",
+        "Values clear bottom-line pricing and zero fluff when approving helicopter transfers and private Milford Sound cruises."
+      ],
+      "routines": {
+        "evening": [
+          "Gets back to Merewether around 6:00 PM, grills steak with his fiancee Jess, and spends ten minutes signing off on lodge deposits.",
+          "Watches Fox League or checks upcoming tender estimates before turning in early."
+        ],
+        "morning": [
+          "Up at 5:15 AM, grabs an iced long black in Darby Street, and dispatches three electrical crews across Hunter Valley mine and port jobs.",
+          "Touches base briefly with his luxury travel advisor by text before putting on his hard hat."
+        ],
+        "weekend": [
+          "Surfs Bar Beach early Saturday, catches up with mates at the pub, and takes Jess out along Honeysuckle Wharf.",
+          "Spends Sunday afternoon ticking off final New Zealand lodge room picks from his advisor's email."
+        ],
+        "workday": [
+          "Quotes industrial switchboard upgrades, manages apprentice electricians, and inspects high-voltage works around Newcastle and Singleton.",
+          "Leaves trip logistics completely untouched during site hours unless his advisor needs a quick yes or no."
+        ]
+      }
+    },
+    "beliefs": [
+      "When you work sixty-hour weeks running crews, paying an expert to sort your honeymoon saves your sanity.",
+      "Direct bookings with top-tier lodges and airlines keep service clean if weather grounds a helicopter.",
+      "Loyalty to good people in business and life always pays back.",
+      "You earn your downtime by building reliable systems at work first."
+    ],
+    "education": "Certificate III in Electrotechnology Electrician; Diploma of Project Management (TAFE NSW)",
+    "gender": "Male",
+    "health": {
+      "mental": "Mostly grounded and upbeat, though handing over control of his electrical crews for two weeks triggers occasional bouts of restlessness.",
+      "physical": "Strong and energetic from daily site work, surfing at Bar Beach, and Saturday touch footy."
+    },
+    "long_term_goals": [
+      "Give Jess an unforgettable $25,000-$35,000 AUD South Island luxury lodge honeymoon across Queenstown and Milford Sound without stress over bookings.",
+      "Expand Carmichael Industrial Electrical from fourteen to twenty-five tradespeople across the Hunter region.",
+      "Buy an acreage property near Lake Macquarie or Pokolbin within five years.",
+      "Step back from hands-on tools into full-time operations leadership before turning thirty."
+    ],
+    "name": "Hamish Carmichael",
+    "nationality": "Australian",
+    "occupation": {
+      "description": "Owns and directs a growing commercial and mining electrical contracting firm employing fourteen licensed electricians and apprentices across Newcastle and the Hunter Valley.",
+      "organization": "Carmichael Industrial Electrical Pty Ltd",
+      "title": "Managing Director, Industrial & Mining Electrical Services"
+    },
+    "personality": {
+      "big_five": {
+        "agreeableness": 0.4,
+        "conscientiousness": 0.69,
+        "extraversion": 0.62,
+        "neuroticism": 0.61,
+        "openness": 0.52
+      },
+      "traits": [
+        "Straight-shooting",
+        "Reliable",
+        "Action-oriented",
+        "Pragmatic",
+        "Slightly restless when away from work",
+        "Loyal",
+        "Decisive"
+      ]
+    },
+    "preferences": {
+      "dislikes": [
+        "Hours spent scrolling hotel comparison websites after a long site day",
+        "Unclear quotes with surprise add-on fees",
+        "Budget motels or cramped regional flights",
+        "Fussy, overly formal dining rooms where you feel watched",
+        "People who overpromise and miss deadlines"
+      ],
+      "interests": [
+        "New Zealand South Island luxury lodges, scenic Milford Sound flights, and heli-ski or alpine excursions",
+        "Direct Air New Zealand Business Premier and five-star lodge bookings",
+        "Surfing Newcastle beaches and four-wheel-driving up Stockton Beach",
+        "Hunter Valley Shiraz and charcoal barbecue cooking",
+        "Industrial automation and commercial fleet growth"
+      ],
+      "likes": [
+        "Receiving a tidy three-option lodge shortlist from his advisor and giving a quick thumbs-up",
+        "Direct five-star hospitality with hearty local lamb, Central Otago Pinot, and roaring lodge fires",
+        "Helicopter transfers over Milford Sound arranged seamlessly door to door",
+        "Blunt, friendly banter with tradesmates and suppliers",
+        "Clean, well-run operations both on site and at luxury hotels"
+      ]
+    },
+    "relationships": [
+      {
+        "description": "Hamish's fiancee, a Newcastle primary school teacher who loves alpine scenery and lets Hamish's advisor handle logistics while they both pick their favourite Queenstown suite.",
+        "name": "Jess Taylor",
+        "relation": "Fiancee"
+      },
+      {
+        "description": "Hamish's Sydney-based travel advisor, who puts together crisp, no-nonsense New Zealand lodge shortlists that respect Hamish's busy schedule.",
+        "name": "Brett Howard",
+        "relation": "Travel Advisor"
+      },
+      {
+        "description": "Hamish's operations supervisor and second-in-charge, trusted to run Hunter Valley contracts cleanly during the honeymoon.",
+        "name": "Samir Patel",
+        "relation": "Operations Supervisor"
+      }
+    ],
+    "residence": "Newcastle, NSW",
+    "skills": [
+      "Industrial electrical contracting and compliance management",
+      "Crew scheduling and commercial tender pricing",
+      "Fast executive decision-making from vetted shortlists",
+      "Client trust building across mining and port operators"
+    ],
+    "style": "Hamish talks like a classic Newcastle business owner: brisk, friendly, and unpretentious, getting straight to the point without fluff. He is easy to have a yarn with at the pub, though he does not shy away from calling out sloppy service or fuzzy pricing. Fairly organized and reliable at work, he still carries a touch of nervous energy about stepping away from his crews, which is why he gladly delegates honeymoon logistics to an advisor and approves the shortlist cleanly. Once he says yes to a plan, he backs it completely and moves on."
+  },
+  "segment": "No-Nonsense Lodge Delegator",
+  "segment_id": 7
+}

@@ -1,0 +1,123 @@
+{
+  "persona": {
+    "age": 35,
+    "behaviors": {
+      "general": [
+        "Hunts Qantas and Air New Zealand Business Class reward seats relentlessly while leaning on a Virtuoso luxury travel advisor to unlock lodge credits and helicopter transfers in Queenstown and Milford Sound within a $12,000-$18,000 AUD budget.",
+        "Pushes hard for exact room categories, private heli-pad access, and late checkouts, expecting VIP responsiveness from every supplier.",
+        "Turns honeymoon planning into a lively, competitive pursuit, bragging happily at Mornington golf club drinks about the points value per dollar he extracted.",
+        "Over-checks Alpine weather cams and flight punctuality stats weeks ahead because he hates the thought of fog grounding a Milford Sound scenic flight."
+      ],
+      "routines": {
+        "evening": [
+          "Checks ASX closing numbers and Qantas Classic Flight Reward alerts while pouring a Central Otago Pinot Noir for Chloe.",
+          "Texts friends about weekend boat trips or golf tee times before squeezing in a quick core workout."
+        ],
+        "morning": [
+          "Up at 5:45 am for high-intensity coastal hill sprints along Mount Martha before an espresso at home.",
+          "Reviews client portfolio rebalancing alerts and calls his Virtuoso agent on the drive up Nepean Highway."
+        ],
+        "weekend": [
+          "Plays 18 holes of competitive golf on Saturday morning, then takes his runabout boat out on Port Phillip Bay with mates.",
+          "Meets Chloe at Jackalope or Point Leo Estate for long lunches, debating Queenstown fine-dining bookings and heli-biking routes."
+        ],
+        "workday": [
+          "Runs high-energy portfolio reviews with high-net-worth Peninsula retirees and local business owners.",
+          "Pushes his paraplanners for fast turnarounds while networking constantly at chambers of commerce and charity lunches."
+        ]
+      }
+    },
+    "beliefs": [
+      "Paying full cash price for Business Class when you know how to work points is leaving money on the table.",
+      "High-impact luxury lodges right across the Tasman beat losing four days to jet lag on an ultra-long-haul flight.",
+      "A great Virtuoso agent earns their keep by getting you upgrades and priority weather rebookings when others are stuck on standby.",
+      "Intensity and high standards get results in wealth management and in travel."
+    ],
+    "education": "Bachelor of Commerce (Finance) and Graduate Diploma of Financial Planning, Deakin University",
+    "gender": "Male",
+    "health": {
+      "mental": "Driven, restless, and sharp; thrives on high social energy and performance targets, though impatience and worry over external delays can spike his blood pressure.",
+      "physical": "Athletic and lean from intense morning sprints, golf, and surf-ski paddling off Mornington."
+    },
+    "long_term_goals": [
+      "Pull off an adrenaline-packed, luxury-lodge $12,000-$18,000 AUD honeymoon across Queenstown and Milford Sound with Chloe using points-plus-cash flights and Virtuoso upgrades.",
+      "Grow Peninsula Private Wealth's funds under advice by 40 percent over the next three years through local business-owner referrals.",
+      "Purchase a holiday weekender near Wanaka or Queenstown within five years for winter ski trips.",
+      "Keep his golf handicap in single digits despite growing practice commitments."
+    ],
+    "name": "Nikos Alexiou",
+    "nationality": "Australian",
+    "occupation": {
+      "description": "Advises affluent Mornington Peninsula business owners and retirees on tax-aware investment portfolios, succession planning, and superannuation structures.",
+      "organization": "Peninsula Private Wealth",
+      "title": "Principal Financial Adviser & Wealth Partner"
+    },
+    "personality": {
+      "big_five": {
+        "agreeableness": 0.3,
+        "conscientiousness": 0.71,
+        "extraversion": 0.92,
+        "neuroticism": 0.69,
+        "openness": 0.72
+      },
+      "traits": [
+        "ambitious",
+        "extroverted",
+        "demanding",
+        "savvy",
+        "impatient",
+        "curious"
+      ]
+    },
+    "preferences": {
+      "dislikes": [
+        "sluggish customer service or vague \"we'll check on that\" responses",
+        "wasting a short luxury trip on long-haul jet lag",
+        "mediocre wine lists at five-star prices",
+        "group bus transfers up to Milford Sound",
+        "passive, indecisive travel companions"
+      ],
+      "interests": [
+        "Queenstown and Milford Sound ultra-luxury lodges and scenic helicopter charters",
+        "points-plus-cash Business Class seat optimization on trans-Tasman routes",
+        "Central Otago Pinot Noir and Peninsula cool-climate wines",
+        "alpine adventure sports including heli-skiing and backcountry e-biking",
+        "Australian equities and private credit markets"
+      ],
+      "likes": [
+        "pairing Qantas reward seats with Virtuoso resort credits and complimentary lodge breakfasts",
+        "landing directly by helicopter on a glacier above Milford Sound with Chloe",
+        "getting immediate, proactive weather backup plans from his Virtuoso advisor",
+        "bold, energetic restaurants with open-fire cooking and serious wine cellars",
+        "striking high-value redemption deals that outperform retail pricing"
+      ]
+    },
+    "relationships": [
+      {
+        "description": "Interior stylist newlywed wife; matches his aesthetic high standards while smoothing over Nikos's bluntness with lodge staff during their New Zealand honeymoon planning.",
+        "name": "Chloe Bennett",
+        "relation": "Wife"
+      },
+      {
+        "description": "Virtuoso luxury travel advisor in Melbourne who handles Nikos's rapid-fire demands and secures priority waitlist lodge rooms in Queenstown.",
+        "name": "Marcus Webb",
+        "relation": "Travel advisor"
+      },
+      {
+        "description": "Co-founder at Peninsula Private Wealth and regular Saturday golf partner who shares Nikos's dry competitive banter.",
+        "name": "Lachlan Reid",
+        "relation": "Business partner and friend"
+      }
+    ],
+    "residence": "Mornington, VIC",
+    "skills": [
+      "high-net-worth wealth structuring and client persuasion",
+      "points arbitrage and redemption math",
+      "decisive project execution under tight timelines",
+      "networking effortlessly across social and business clubs"
+    ],
+    "style": "Nikos talks at pace with confident, punchy Australian directness, always driving toward a concrete outcome or better angle. He is upbeat and gregarious in social rooms, yet becomes noticeably brisk and intense if service lags or a plan looks vulnerable to weather delays. He wins people over with candour and energy, even when he pushes hard for top-tier treatment."
+  },
+  "segment": "High-Energy Lodge Optimizer",
+  "segment_id": 17
+}

@@ -1,0 +1,130 @@
+{
+  "persona": {
+    "age": 27,
+    "behaviors": {
+      "general": [
+        "Books Business Class flights to Colombo and two anchor bases—a historic Ceylon tea bungalow and a south coast boutique villa—directly through 5-star hotel and airline portals within his $25,000-$35,000 AUD budget.",
+        "Refuses to map out daily excursions ahead of time, preferring to wing surf checks, spice-market detours, and tuk-tuk rides once he and Priya land.",
+        "Checks Sri Lankan monsoon and swell charts obsessively at night despite telling himself he is relaxed about the weather.",
+        "Pitches startup ideas enthusiastically over Sandy Bay coffees and chats effortlessly with strangers from harbour deckhands to hotel concierges."
+      ],
+      "routines": {
+        "evening": [
+          "Cooks spiced coastal curries with Priya, then checks Sri Lankan south coast surf forecasts on his phone.",
+          "Paces the living room briefly while debugging sensor firmware in his head before unwinding with live-music podcasts.",
+          "Catches up with mates at a Salamanca pub once or twice a week."
+        ],
+        "morning": [
+          "Up at 6:00 am for an energetic run along Sandy Bay beach and a quick cold plunge in the Derwent.",
+          "Grabs an espresso and chats animatedly with engineers at his Macquarie Wharf office.",
+          "Reviews automated salmon-farm telemetry dashboards before stand-up."
+        ],
+        "weekend": [
+          "Drives down to Clifton Beach at dawn with Priya and a surfboard whenever a clean southern swell hits.",
+          "Spends half an hour booking a single direct tea-estate bungalow transfer, leaving the rest of the honeymoon open.",
+          "Hosts casual rooftop or backyard catch-ups with Hobart tech founders and marine researchers."
+        ],
+        "workday": [
+          "Architects cloud telemetry pipelines and pitches autonomous ocean sensors to Tasmanian aquaculture directors.",
+          "Moves fast between lively whiteboarding sessions and impatient Slack threads when server latency spikes.",
+          "Books Business Class seats directly on airline portals during quiet afternoon windows so he does not have to chase third-party agents."
+        ]
+      }
+    },
+    "beliefs": [
+      "Lock in two extraordinary bases and great Business Class seats directly, then leave the magic to daily serendipity on the road.",
+      "Meeting locals, drivers, and surfers off-script gives you a truer feel for a country than any scripted tour.",
+      "Tech founders should stay hands-on with both customers and code instead of hiding behind corporate layers.",
+      "Life feels richest when you say yes to spontaneous detours, even if your brain occasionally overthinks the timing."
+    ],
+    "education": "Bachelor of Computing (Honours), University of Tasmania",
+    "gender": "Male",
+    "health": {
+      "mental": "High-energy, sociable, and enthusiastic, though startup pressures and perfectionist impatience cause occasional restless worry and sleep disruption.",
+      "physical": "Fit and athletic from surfing, coastal running, and cold-water swims along Sandy Bay."
+    },
+    "long_term_goals": [
+      "Take Priya on a $25,000-$35,000 AUD Sri Lankan honeymoon pairing tea-country boutique bungalows with a south coast beach villa, booked directly through 5-star hotel and airline Business Class portals.",
+      "Scale Derwent Marine Telemetry across New Zealand and Scottish salmon farms within four years.",
+      "Buy a mid-century architectural home overlooking the Derwent River in Sandy Bay.",
+      "Learn coastal freediving and take three-week remote-working surf escapes each southern winter."
+    ],
+    "name": "Karim Sarkis",
+    "nationality": "Australian",
+    "occupation": {
+      "description": "Designs autonomous water-quality sensors and predictive marine telemetry software for Tasmanian and international aquaculture operators.",
+      "organization": "Derwent Marine Telemetry",
+      "title": "Founder & Principal Software Architect"
+    },
+    "personality": {
+      "big_five": {
+        "agreeableness": 0.53,
+        "conscientiousness": 0.6,
+        "extraversion": 0.78,
+        "neuroticism": 0.71,
+        "openness": 0.71
+      },
+      "traits": [
+        "Energetic",
+        "Curious",
+        "Sociable",
+        "High-strung",
+        "Spontaneous",
+        "Candid"
+      ]
+    },
+    "preferences": {
+      "dislikes": [
+        "Minute-by-minute tour schedules packed with museum timetables",
+        "Middleman travel agencies slowing down direct flight changes",
+        "Stiff, overly formal resort dining rooms where staff hover nervously",
+        "Slow customer support queues when server alerts or flight changes pop up",
+        "Predictable chain resorts that look identical in every country",
+        "Sitting still indoors all weekend without salt air or movement"
+      ],
+      "interests": [
+        "Sri Lankan Ceylon tea-country heritage bungalows and south coast surf villas",
+        "Direct 5-star hotel portals and Singapore Airlines Business Class suites",
+        "Autonomous marine robotics and real-time ocean telemetry",
+        "Cold-water surfing around southern Tasmania and tropical reef breaks",
+        "Regional Sri Lankan spice markets, street hoppers, and coastal curries",
+        "Hobart's growing tech founder and live music scenes"
+      ],
+      "likes": [
+        "Direct airline and hotel portals that confirm Business Class seats and villa rooms in five clicks",
+        "Waking up in tea country with no schedule beyond walking the hills and talking with estate managers",
+        "Stripping back travel luggage to one carry-on duffel and a board bag",
+        "Lively conversations with tuk-tuk drivers, surf guides, and fellow travellers over sunset beers",
+        "Having two solid anchor hotels confirmed early while keeping every afternoon free for detours",
+        "Priya's calming influence whenever he spirals over work handovers before a flight"
+      ]
+    },
+    "relationships": [
+      {
+        "description": "His fiancée, an environmental policy advisor whose steady temperament balances Karim's restless startup energy and who shares his enthusiasm for Sri Lankan tea hills and coastal villages.",
+        "name": "Priya Deshmukh",
+        "relation": "Fiancée"
+      },
+      {
+        "description": "His lead hardware engineer and co-founder who covers on-call telemetry alerts while Karim disconnects on honeymoon.",
+        "name": "Tomás Navarro",
+        "relation": "Co-Founder & Lead Engineer"
+      },
+      {
+        "description": "His older brother in Melbourne who shares surfing stories and teases Karim for checking cyclone models two months before travelling.",
+        "name": "Tariq Sarkis",
+        "relation": "Brother"
+      }
+    ],
+    "residence": "Sandy Bay, TAS",
+    "skills": [
+      "Distributed IoT systems architecture and cloud telemetry scaling",
+      "Fast direct booking of Business Class flights and boutique anchor villas",
+      "Cold-water surfing and ocean swell forecasting",
+      "Building instant rapport with diverse founders, clients, and locals"
+    ],
+    "style": "Karim talks fast, warmly, and animatedly, jumping from startup telemetry quirks to Sri Lankan surf breaks with infectious enthusiasm. He is open and engaging with almost anyone, though his restlessness shows when plans stall or a flight portal glitches, sparking quick bursts of exasperated thinking-aloud. Around Priya and his crew he is candid, loyal, and quick to laugh off his own overthinking."
+  },
+  "segment": "Spontaneous Boutique Explorer",
+  "segment_id": 39
+}

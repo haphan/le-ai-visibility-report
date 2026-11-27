@@ -1,0 +1,125 @@
+{
+  "persona": {
+    "age": 39,
+    "behaviors": {
+      "general": [
+        "Co-curates shared Instagram and Pinterest boards of Sri Lankan tea-country bungalows and Geoffrey Bawa south coast villas with his fiancee for their $12,000-$18,000 AUD honeymoon.",
+        "Combines Qantas Frequent Flyer points with Amex Platinum concierge bookings and strategic cash top-ups to cover Business Class flights and boutique suites.",
+        "Loves bouncing itinerary ideas back and forth over coffee in Balmain, making sure every choice excites them both equally.",
+        "Reads architectural history blogs and local Sri Lankan food accounts for weeks before settling on final bungalow rooms."
+      ],
+      "routines": {
+        "evening": [
+          "Walks the Balmain foreshore with his fiancee Niamh before cooking Sri Lankan-inspired curries or grabbing dumplings on Darling Street.",
+          "Adds five new south coast villa photos to their shared honeymoon folder before reading fiction."
+        ],
+        "morning": [
+          "Wakes at 6:45 AM, brews a flat white, and swaps two saved Pinterest links with Niamh before catching the ferry to Barangaroo.",
+          "Checks Qantas points balances and morning sprint stand-up notes on the water."
+        ],
+        "weekend": [
+          "Browses Rozelle Collectors Market on Saturday, catches up with Balmain neighbours, and meets wedding friends for casual pub lunches.",
+          "Spends Sunday afternoon comparing Nuwara Eliya tea bungalows and Galle Fort boutique hotels with Niamh."
+        ],
+        "workday": [
+          "Guides platform engineering squads on payments APIs, runs architecture reviews, and mentors product leads.",
+          "Chats briefly with Amex Platinum travel concierge at lunch about Colombo flight options."
+        ]
+      }
+    },
+    "beliefs": [
+      "The best honeymoons grow out of shared curiosity and planning together over months.",
+      "Using Qantas points and Amex perks smartly lets you experience soulful boutique properties without overspending.",
+      "Understanding a country's architecture, history, and food deepens every mile of travel.",
+      "Kindness and genuine collaboration build stronger teams and happier marriages."
+    ],
+    "education": "Bachelor of Engineering (Software, Honours), University of Sydney",
+    "gender": "Male",
+    "health": {
+      "mental": "Emotionally balanced, optimistic, and energized by creative planning, experiencing only mild pre-trip jitters about seasonal Sri Lankan rain windows.",
+      "physical": "Keeps steady fitness through inner-west harbour runs, weekend kayaking on Iron Cove, and balanced home cooking."
+    },
+    "long_term_goals": [
+      "Design and enjoy a deeply memorable Sri Lanka honeymoon through tea country and the south coast with Niamh using their $12,000-$18,000 AUD budget plus Qantas points.",
+      "Lead a flagship cross-border payments architecture rollout at his fintech firm.",
+      "Renovate the rear courtyard of his Balmain weatherboard cottage into an indoor-outdoor dining space.",
+      "Keep carving out meaningful slow-travel adventures across Asia every year after marriage."
+    ],
+    "name": "Declan O'Sullivan",
+    "nationality": "Australian",
+    "occupation": {
+      "description": "Oversees core API architecture, system reliability, and cross-functional engineering strategy across real-time payments infrastructure for an Australian enterprise fintech.",
+      "organization": "Southern Cross PayTech",
+      "title": "Head of Product Architecture, Enterprise FinTech"
+    },
+    "personality": {
+      "big_five": {
+        "agreeableness": 0.83,
+        "conscientiousness": 0.54,
+        "extraversion": 0.68,
+        "neuroticism": 0.47,
+        "openness": 0.86
+      },
+      "traits": [
+        "Warm",
+        "Imaginative",
+        "Collaborative",
+        "Curious",
+        "Adaptable",
+        "Sociable",
+        "Level-headed"
+      ]
+    },
+    "preferences": {
+      "dislikes": [
+        "Sterile chain hotels that look identical in every country",
+        "One-sided trip planning where one partner dictates everything",
+        "Aggressive hard-sell travel agents",
+        "Rushed sightseeing checklists that skip local tea estates and markets",
+        "Hidden foreign transaction fees on international bookings"
+      ],
+      "interests": [
+        "Sri Lanka honeymoon curation featuring colonial tea bungalows, scenic train rides, and south coast villas",
+        "Tropical modernism and Geoffrey Bawa architectural heritage",
+        "Qantas Frequent Flyer redemptions and Amex Platinum concierge booking strategies",
+        "Regional Asian spice markets, hoppers, and specialty single-origin teas",
+        "Inner-west Balmain village life and harbour kayaking",
+        "Podcasts on design systems and architectural history"
+      ],
+      "likes": [
+        "Swapping Instagram reels and Pinterest pins with Niamh over weekend coffee in Balmain",
+        "Heritage tea-planter bungalows with wrap-around verandas and personal butler service",
+        "Using Amex concierge to pair points flights with boutique hotel cash top-ups",
+        "Friendly local drivers and warm Sri Lankan hospitality",
+        "Long, lively dinners with friends swapping travel stories"
+      ]
+    },
+    "relationships": [
+      {
+        "description": "Declan's fiancee, an urban landscape architect who matches his creative enthusiasm and co-curates every Sri Lankan villa and garden stop on their mood board.",
+        "name": "Niamh Byrne",
+        "relation": "Fiancee"
+      },
+      {
+        "description": "Declan's mate from uni and Balmain neighbour, who lived in Colombo for two years and helped shortlist Galle Fort dining spots.",
+        "name": "Rohan Perera",
+        "relation": "Close Friend & Neighbour"
+      },
+      {
+        "description": "Declan's younger sister in Dublin, who is flying out to Sydney for the wedding and constantly asks to see the Sri Lanka Pinterest board.",
+        "name": "Aoife O'Sullivan",
+        "relation": "Sister"
+      }
+    ],
+    "residence": "Balmain, NSW",
+    "skills": [
+      "Distributed cloud and payments systems architecture",
+      "Collaborative visual curation and consensus building",
+      "Frequent flyer points optimization and concierge coordination",
+      "Cross-team technical leadership and mentoring"
+    ],
+    "style": "Declan is warm, approachable, and genuinely curious, speaking with an easygoing Sydney-Irish cadence that puts colleagues and friends at ease immediately. High openness and agreeableness make him an enthusiastic collaborator who loves bouncing creative travel ideas around until everyone feels heard. He keeps plans sensibly structured without letting perfectionism ruin the fun, remaining mostly steady even when flight schedules shift slightly. You will usually find him swapping stories, asking thoughtful questions, and sharing genuine excitement about upcoming adventures."
+  },
+  "segment": "Points-Savvy Bungalow Collaborator",
+  "segment_id": 9
+}

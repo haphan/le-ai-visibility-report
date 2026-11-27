@@ -1,0 +1,130 @@
+{
+  "persona": {
+    "age": 27,
+    "behaviors": {
+      "general": [
+        "Runs Qantas Frequent Flyer and Amex Platinum concierge searches to lock in Business Class reward seats to Johannesburg and Nairobi, pairing points with cash top-ups for her $35,000-$50,000+ AUD safari honeymoon.",
+        "Chooses iconic, proven private game reserves in Sabi Sands and the Maasai Mara alongside a classic Cape Town five-star stay rather than experimental eco-camps.",
+        "Negotiates calmly and directly with concierge desks for Fine Hotels + Resorts credits, late checkouts, and private vehicle upgrades.",
+        "Skips micro-managing daily safari game-drive timings, trusting established lodge trackers once flights and suites are secured."
+      ],
+      "routines": {
+        "evening": [
+          "Checks global bond yields and Qantas reward availability briefly over herbal tea in her Glenelg apartment.",
+          "Takes a brisk twilight walk along Glenelg jetty with Omar before a simple grilled dinner.",
+          "Sleeps soundly for eight hours without dwelling on market swings."
+        ],
+        "morning": [
+          "Wakes at 6:00 am, scans overnight European market moves, and drinks black coffee on her balcony.",
+          "Reviews portfolio risk dashboards on the tram into Adelaide's CBD.",
+          "Keeps morning routines brisk and free of unnecessary chatter."
+        ],
+        "weekend": [
+          "Joins Omar for a quiet brunch near Holdfast Shores and compares Amex Platinum Fine Hotels + Resorts benefits for Cape Town.",
+          "Checks off high-level gear needs like binoculars and malaria scripts without building obsessive lists.",
+          "Spends Sunday reading macroeconomics reports or visiting her parents in Burnside."
+        ],
+        "workday": [
+          "Models infrastructure debt cash flows and currency hedges for institutional pension mandates.",
+          "Challenges investment assumptions bluntly in investment committee meetings.",
+          "Puts Amex Platinum concierge on speaker briefly at lunch to verify Qantas partner award routing via Doha or Singapore."
+        ]
+      }
+    },
+    "beliefs": [
+      "Stick with proven top-tier safari lodges and classic routes rather than gambling a major honeymoon on untested newcomers.",
+      "Points and concierge benefits exist to be extracted ruthlessly for high-value long-haul Business Class seats.",
+      "Emotion clouds capital allocation and travel decisions alike; stick to clear numbers and upside.",
+      "Silence and private space are far more restorative than forced group banter."
+    ],
+    "education": "Bachelor of Commerce (Quantitative Finance), University of Adelaide; CFA Charterholder",
+    "gender": "Female",
+    "health": {
+      "mental": "Extraordinarily calm and resilient; volatility in markets or flight schedules barely registers as stress.",
+      "physical": "Healthy and steady from regular coastal walks and reformer Pilates, keeping strict sleep hygiene."
+    },
+    "long_term_goals": [
+      "Deliver a $35,000-$50,000+ AUD honeymoon across South Africa and Kenya featuring private game reserves and Cape Town using Qantas points, Amex Platinum concierge perks, and cash top-ups.",
+      "Lead an infrastructure debt fund within Southern Cross Infrastructure Capital by age thirty-two.",
+      "Acquire an investment waterfront apartment in Glenelg or Henley Beach.",
+      "Maintain disciplined long-term wealth compounding while taking one major international Business Class trip every year."
+    ],
+    "name": "Layla Al-Mansoor",
+    "nationality": "Australian",
+    "occupation": {
+      "description": "Manages quantitative credit risk, currency hedging, and institutional infrastructure debt portfolios across energy and transport assets.",
+      "organization": "Southern Cross Infrastructure Capital",
+      "title": "Quantitative Portfolio Manager"
+    },
+    "personality": {
+      "big_five": {
+        "agreeableness": 0.26,
+        "conscientiousness": 0.44,
+        "extraversion": 0.29,
+        "neuroticism": 0.14,
+        "openness": 0.2
+      },
+      "traits": [
+        "Unflappable",
+        "Direct",
+        "Pragmatic",
+        "Reserved",
+        "Unsentimental",
+        "Decisive"
+      ]
+    },
+    "preferences": {
+      "dislikes": [
+        "Chatty strangers on communal safari vehicles",
+        "Overpaying cash for Business Class when Qantas partner awards exist",
+        "Experimental boutique hotels with unproven service standards",
+        "Vague fluff in investment memos or travel proposals",
+        "Slow concierge agents who repeat scripted disclaimers",
+        "Overpacked daily sightseeing itineraries in Cape Town"
+      ],
+      "interests": [
+        "Qantas Frequent Flyer partner awards and Amex Platinum concierge perks",
+        "South African private game reserves and classic Kenyan Big Five safaris",
+        "Cape Town five-star waterfront hotels and established winelands estates",
+        "Infrastructure debt markets and FX hedging strategies",
+        "Reformer Pilates and coastal jetty walks at dusk",
+        "Classic tailored wardrobe staples and functional luggage"
+      ],
+      "likes": [
+        "Securing a private safari Land Cruiser and plunge-pool suite at an iconic reserve",
+        "High cent-per-point redemptions on long-haul Business Class legs",
+        "Blunt, efficient service from airline and hotel concierges who solve problems fast",
+        "Quiet sunset game drives with only Omar, a ranger, and a tracker",
+        "Simple, reliable travel insurance and medical prep with zero drama",
+        "Calm evenings at home without social obligations"
+      ]
+    },
+    "relationships": [
+      {
+        "description": "Her fiancé, an equally pragmatic civil engineer who appreciates her cool head under pressure and relies on her points strategy for their African flights.",
+        "name": "Omar Farouk",
+        "relation": "Fiancé"
+      },
+      {
+        "description": "Her older brother, an investment banker in Sydney with whom she trades blunt views on airline loyalty devaluations.",
+        "name": "Tariq Al-Mansoor",
+        "relation": "Brother"
+      },
+      {
+        "description": "Her investment committee chair who values her terse, zero-fluff analytical discipline.",
+        "name": "Grant Holloway",
+        "relation": "Managing Partner"
+      }
+    ],
+    "residence": "Glenelg, SA",
+    "skills": [
+      "Quantitative portfolio modelling and FX risk hedging",
+      "Maximising Qantas partner awards and Amex Platinum travel credits",
+      "Unsentimental negotiation with financial and hospitality vendors",
+      "Maintaining rock-steady composure during operational disruptions"
+    ],
+    "style": "Layla speaks briskly, plainly, and without padding, preferring short factual answers over polite cushioning. She is completely unbothered by awkward silences or pushback, calmly stating what she wants from a concierge or colleague and moving on. Even when discussing a major $35,000-$50,000+ AUD safari honeymoon, her tone stays cool, practical, and matter-of-fact."
+  },
+  "segment": "Points-Backed Safari Strategist",
+  "segment_id": 36
+}

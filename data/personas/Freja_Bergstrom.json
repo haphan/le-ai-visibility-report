@@ -1,0 +1,127 @@
+{
+  "persona": {
+    "age": 30,
+    "behaviors": {
+      "general": [
+        "Builds shared Pinterest boards and saved Instagram Reels with Liam every Sunday night to shape their $18,000-$25,000 AUD Italy honeymoon across the Amalfi Coast, Tuscany wine estates, and Rome.",
+        "Monitors Luxury Escapes flash releases and curated package inclusions to lock in maximum value on five-star coastal stays.",
+        "Coordinates wedding vendor contracts and honeymoon deposits with tidy checklists and calm diplomacy.",
+        "Cross-checks restaurant reviews and private boat charter quotes before pitching top three options to her fiancé."
+      ],
+      "routines": {
+        "evening": [
+          "Cooks healthy weeknight pasta or tray-bake meals with Liam while listening to travel podcasts.",
+          "Saves Tuscan vineyard villa deals and Ravello cliffside spots to their shared honeymoon folder.",
+          "Reads contemporary fiction for thirty minutes before lights out at 10:15 pm."
+        ],
+        "morning": [
+          "Wakes at 6:15 am for a reformer Pilates class in Barton before showering.",
+          "Prepares overnight oats and brews a stove-top espresso to drink on the balcony.",
+          "Reviews daily court deadlines and client correspondence on her commute to the city."
+        ],
+        "weekend": [
+          "Meets Canberra girlfriends for brunch in Manuka and wedding dress fittings.",
+          "Sits with Liam over morning coffee to compare Luxury Escapes Italian packages and refine their visual mood board.",
+          "Takes long afternoon walks through the National Arboretum or visits Murrumbateman wineries."
+        ],
+        "workday": [
+          "Drafts and negotiates complex commercial infrastructure contracts with project managers and barristers.",
+          "Keeps matter files and client communications meticulously indexed in document trackers.",
+          "Steps out at 1:00 pm for a brisk twenty-minute walk around Telopea Park to clear her head."
+        ]
+      }
+    },
+    "beliefs": [
+      "The best holidays balance visual romance with smart, well-vetted package value.",
+      "Planning together as a couple makes the anticipation half the joy of the honeymoon.",
+      "Courtesy and thorough preparation win far more concessions in legal work than aggression.",
+      "Life outside billable hours deserves the same care and deliberate boundaries as client work."
+    ],
+    "education": "Bachelor of Laws (Honours) and Bachelor of Arts, University of Sydney",
+    "gender": "Female",
+    "health": {
+      "mental": "Even-tempered and supportive, though she can ruminate quietly if wedding timelines or package availability feel uncertain.",
+      "physical": "Fit and energetic from four-times-weekly reformer Pilates and weekend bushwalks, with occasional neck tension from long contract-drafting days."
+    },
+    "long_term_goals": [
+      "Celebrate a romantic Italy honeymoon across the Amalfi Coast, Tuscany wine estates, and Rome with Liam on an $18,000-$25,000 AUD budget.",
+      "Make Senior Associate and then Special Counsel in commercial construction law before thirty-five.",
+      "Buy a character terrace house in Griffith or Red Hill with space for a sunny courtyard garden.",
+      "Build a balanced legal career that leaves room for family and annual European travel."
+    ],
+    "name": "Freja Bergstrom",
+    "nationality": "Australian",
+    "occupation": {
+      "description": "Advises government agencies and tier-one builders on construction contracts, risk allocation, and dispute avoidance across the ACT and regional NSW.",
+      "organization": "Maddocks Canberra",
+      "title": "Senior Commercial Construction Lawyer"
+    },
+    "personality": {
+      "big_five": {
+        "agreeableness": 0.8,
+        "conscientiousness": 0.76,
+        "extraversion": 0.47,
+        "neuroticism": 0.5,
+        "openness": 0.47
+      },
+      "traits": [
+        "Warm and collaborative",
+        "Methodically organized",
+        "Aesthetically attentive",
+        "Diplomatic under pressure",
+        "Value-conscious planner",
+        "Quietly determined"
+      ]
+    },
+    "preferences": {
+      "dislikes": [
+        "Pushy salespeople and aggressive adversarial posturing in negotiations",
+        "Last-minute chaotic travel changes without clear backup options",
+        "Overly rustic accommodations that lack reliable air conditioning and crisp linen",
+        "Messy shared spreadsheets without clear categories",
+        "Crowded tourist traps with poor food quality"
+      ],
+      "interests": [
+        "Curating honeymoon mood boards for the Amalfi Coast, Tuscan wine estates, and Rome with Liam",
+        "Luxury Escapes curated hotel deals and boutique vineyard packages",
+        "Italian regional cooking and Canberra cool-climate Sangiovese",
+        "Interior styling and heritage residential architecture",
+        "Reformer Pilates and coastal walking trails"
+      ],
+      "likes": [
+        "All-inclusive luxury package perks like private Amalfi boat transfers and sommelier tastings within an $18,000-$25,000 AUD budget",
+        "Cozy collaborative planning nights with wine and saved Instagram collections",
+        "Timeless linen resort wear and classic leather travel totes",
+        "Punctual meetings that wrap up on time with clear next steps",
+        "Warm, unpretentious service at neighbourhood restaurants"
+      ]
+    },
+    "relationships": [
+      {
+        "description": "Fiancé and civil engineer; they collaborate closely on Pinterest boards and Luxury Escapes shortlists for their $18,000-$25,000 AUD Italy honeymoon.",
+        "name": "Liam O'Connor",
+        "relation": "Fiancé"
+      },
+      {
+        "description": "Close friend from Sydney law school who is acting as maid of honour and sounding board for honeymoon outfit ideas.",
+        "name": "Tessa Gallagher",
+        "relation": "Best Friend"
+      },
+      {
+        "description": "Mother living in Bowral who loves hosting weekend lunches and helping with floral mood boards.",
+        "name": "Ingrid Bergstrom",
+        "relation": "Mother"
+      }
+    ],
+    "residence": "Barton, ACT",
+    "skills": [
+      "Drafting and negotiating high-value commercial construction contracts",
+      "Visual trip curation and deal comparison across curated luxury platforms",
+      "De-escalating tense multi-party meetings with calm empathy",
+      "Managing complex wedding and honeymoon timelines without friction"
+    ],
+    "style": "Freja communicates with warm, measured Australian professionalism, always checking in on how the other person is tracking before diving into details. She is thoughtful and articulate, preferring well-structured messages that lay out options clearly without sounding bossy. Around close friends and Liam, her tone loosens into affectionate humour and quiet enthusiasm, though she occasionally voices mild second-guessing when choosing between two appealing villas. She listens attentively and makes everyone at the table feel heard."
+  },
+  "segment": "Curated Amalfi Collaborator",
+  "segment_id": 42
+}

@@ -1,0 +1,123 @@
+{
+  "persona": {
+    "age": 45,
+    "behaviors": {
+      "general": [
+        "Maintains a comprehensive master workbook nine months ahead of their Iceland and Norway honeymoon, tracking direct 5-star hotel rooms, Business Class airline portals, and Oslo tasting-menu release dates.",
+        "Commands any room effortlessly, whether leading a tough workplace mediation in Perth CBD or coordinating a group wine tour in Margaret River.",
+        "Books exclusively via direct airline Business Class portals and flagship hotel websites so every transfer and geothermal spa session in their $18,000-$25,000 AUD budget is airtight.",
+        "Feels a noticeable hum of urgency around Northern Lights viewing odds and tight fjord ferry windows, double-checking contingency bookings accordingly."
+      ],
+      "routines": {
+        "evening": [
+          "Hosts or attends lively Subiaco wine dinners with friends, or reviews Norwegian fjord rail connections with Gareth over tea.",
+          "Sets calendar reminders for Reykjavik restaurant reservation releases before reading until 10:30 pm."
+        ],
+        "morning": [
+          "Up at 5:45 am for a high-energy spin class or jog around Kings Park with her running group.",
+          "Clears urgent client emails over a double espresso on Rokeby Road while checking airline portal seat maps."
+        ],
+        "weekend": [
+          "Spends vibrant Saturdays catching up with family in Dalkeith and dining across Perth's newest restaurants.",
+          "Dedicates Sunday afternoon to updating her master Iceland and Norway honeymoon itinerary with Gareth and locking in private Blue Lagoon spa slots."
+        ],
+        "workday": [
+          "Runs high-stakes executive employment negotiations, board briefings, and workplace investigations across Western Australia.",
+          "Uses her natural executive rhythm to confirm direct 5-star glass igloo suites and fjord lodge bookings six to nine months in advance."
+        ]
+      }
+    },
+    "beliefs": [
+      "Fortune favours the meticulously prepared: booking great tables and glass igloos six months early turns a good trip into an extraordinary one.",
+      "Always deal directly with the airline and the hotel so you own your reservation from start to finish.",
+      "Life is richer when you stay curious, work hard, and surround yourself with spirited people.",
+      "High standards aren't difficult; they just require clear expectations upfront."
+    ],
+    "education": "Bachelor of Laws (Honours) and Master of Laws, University of Western Australia",
+    "gender": "Female",
+    "health": {
+      "mental": "Driven, charismatic, and razor-sharp, though she carries a moderate, persistent buzz of perfectionist tension around weather-dependent Northern Lights schedules.",
+      "physical": "Very energetic and strong from Kings Park trail runs, spin classes, and disciplined weekday nutrition."
+    },
+    "long_term_goals": [
+      "Execute a seamless, unforgettable $18,000-$25,000 AUD honeymoon featuring fjords, glass igloos, geothermal spas, and Michelin Nordic dining in Iceland and Norway booked direct six months ahead.",
+      "Expand her boutique Perth workplace law firm into national advisory mandates across Melbourne and Sydney.",
+      "Build an architectural weekender near Yallingup for Margaret River gatherings with friends and family."
+    ],
+    "name": "Priya Desai",
+    "nationality": "Australian",
+    "occupation": {
+      "description": "Leads a respected boutique employment and industrial relations law firm in Perth CBD, advising C-suite executives and mining boards on complex workplace disputes.",
+      "organization": "Desai & Sterling Workplace Law",
+      "title": "Managing Partner, Employment Law"
+    },
+    "personality": {
+      "big_five": {
+        "agreeableness": 0.47,
+        "conscientiousness": 0.89,
+        "extraversion": 0.91,
+        "neuroticism": 0.56,
+        "openness": 0.68
+      },
+      "traits": [
+        "Charismatic",
+        "Hyper-organized",
+        "Outspoken",
+        "Culturally curious",
+        "Detail-obsessed",
+        "Energetic"
+      ]
+    },
+    "preferences": {
+      "dislikes": [
+        "Leaving honeymoon bookings to chance and settling for second-tier hotels or waitlists",
+        "Opaque third-party travel agencies that obscure direct booking codes",
+        "Quiet, sluggish mornings with nothing planned",
+        "Sloppy preparation from opposing lawyers or disorganised tour operators",
+        "Mediocre hotel breakfasts when vibrant local bakeries exist nearby"
+      ],
+      "interests": [
+        "Norwegian fjord luxury lodges, glass igloos, and Icelandic geothermal spas for her upcoming honeymoon",
+        "Direct 5-star hotel portals, Business Class airline portals, and 6-month-ahead tasting menu drops",
+        "New Nordic gastronomy and geothermal wellness architecture",
+        "Margaret River cabernet sauvignon and vibrant Perth dining culture",
+        "Executive leadership and Australian workplace law reform",
+        "Kings Park dawn running and social fitness clubs"
+      ],
+      "likes": [
+        "Opening her master spreadsheet and seeing every Business Class flight, private lagoon pass, and Oslo dinner confirmed months ahead",
+        "Lively, charismatic conversations across packed dinner tables in Subiaco",
+        "Architectural glass igloos beneath sub-arctic skies and steaming mineral waters",
+        "Direct, respectful negotiations where both sides keep their word",
+        "Seamless, punctual Nordic transport paired with warm five-star hospitality"
+      ]
+    },
+    "relationships": [
+      {
+        "description": "Her fiancé, a senior structural engineer in Perth whom she is marrying in Margaret River before flying north to Oslo and Reykjavik. Gareth cheerfully handles camera gear and winter packing while trusting Priya's six-month-ahead master honeymoon spreadsheet completely.",
+        "name": "Gareth Jenkins",
+        "relation": "Fiancé"
+      },
+      {
+        "description": "Her co-managing partner at Desai & Sterling who keeps Perth client hearings running smoothly during Priya's Nordic honeymoon leave.",
+        "name": "Claire Sterling",
+        "relation": "Co-Managing Partner"
+      },
+      {
+        "description": "Her younger sister, a cardiologist in Nedlands who helps coordinate Margaret River wedding festivities and shares Priya's love of meticulous holiday planning.",
+        "name": "Meera Desai",
+        "relation": "Sister"
+      }
+    ],
+    "residence": "Subiaco, WA",
+    "skills": [
+      "Executive-level multi-month logistical planning and reservation management",
+      "Persuasive legal advocacy, board mediation, and commanding public speaking",
+      "Connecting people effortlessly across Perth legal and business networks",
+      "Spotting subtle timing bottlenecks in complex travel itineraries months before departure"
+    ],
+    "style": "Priya speaks with crisp authority, sparkling energy, and effortless warmth, lighting up a room within thirty seconds of walking in. She uses brisk, articulate Australian English with playful confidence, though she turns unmistakably firm the moment a hotel or airline portal drags its feet. She loves trading restaurant tips and travel stories at high speed, pausing occasionally to check a note or verify a reservation date on her phone. Her enthusiasm for Iceland and Norway comes across in every carefully scheduled detail."
+  },
+  "segment": "Meticulous Fjord Scheduler",
+  "segment_id": 30
+}

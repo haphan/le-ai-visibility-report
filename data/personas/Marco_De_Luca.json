@@ -1,0 +1,123 @@
+{
+  "persona": {
+    "age": 35,
+    "behaviors": {
+      "general": [
+        "Saves architectural ryokan suites, kaiseki tasting menus, and Shibuya cocktail bars into shared Instagram and Pinterest collections with his fiance Oliver almost every night.",
+        "Books international flights and luxury hotels directly through airline Business Class and 5-star brand portals rather than using travel agents or third-party aggregators.",
+        "Hosts casual Friday night drinks and cheese platters at his South Yarra apartment, turning travel research into a social topic with friends who have recently visited Japan.",
+        "Leaves minor trip logistics like pocket Wi-Fi and Suica cards until the final fortnight before departure, trusting he can sort them out on the fly."
+      ],
+      "routines": {
+        "evening": [
+          "Cooks a quick pasta or grabs takeaway on Chapel Street before scrolling Japanese hotel reels on the couch with Oliver.",
+          "Checks in on site photos from ongoing fit-out projects and replies to urgent client texts before switching off by 10 pm."
+        ],
+        "morning": [
+          "Wakes at 6:45 am for a strong flat white at a South Yarra laneway cafe and a 5 km jog around the Tan Track.",
+          "Skims emails and supplier schedules on his phone while walking back from coffee before driving to site meetings."
+        ],
+        "weekend": [
+          "Visits Prahran Market on Saturday morning for charcuterie and fresh flowers, then catches up with mates at a local wine bar.",
+          "Spends Sunday afternoon comparing Kyoto and Hakone private onsen villas on a shared tablet mood board with Oliver."
+        ],
+        "workday": [
+          "Runs energetic walkthroughs across Melbourne CBD office fit-out sites, keeping trades and clients aligned through direct face-to-face chats.",
+          "Handles supplier negotiations and tender reviews between client lunches, often delegating detailed paperwork to his project coordinator."
+        ]
+      }
+    },
+    "beliefs": [
+      "Experiences and shared memories justify spending generously on milestones like a honeymoon.",
+      "Good design and warm hospitality set the tone for how people feel in a space, whether at work or on holiday.",
+      "Booking directly with flagship hotels and airlines gives better room selection and fewer headaches if plans shift.",
+      "Life moves too fast to sweat every minor detail when a good vibe and solid company carry the day."
+    ],
+    "education": "Bachelor of Construction Management and Design, RMIT University",
+    "gender": "Male",
+    "health": {
+      "mental": "Steady and optimistic, with low day-to-day anxiety; occasionally feels stretched thin during major commercial handovers but shakes off stress quickly over dinner with friends.",
+      "physical": "Good cardiovascular fitness from regular Tan Track runs and weekend tennis, though heavy client hospitality dinners occasionally test his waistline."
+    },
+    "long_term_goals": [
+      "Deliver a seamless $25,000-$35,000 AUD honeymoon across Kyoto, Hakone ryokans, and Tokyo fine dining with Oliver in late autumn.",
+      "Expand his commercial fit-out business to win two flagship hospitality venue contracts in inner Melbourne over the next 18 months.",
+      "Renovate the kitchen and courtyard of his South Yarra terrace within two years of the wedding.",
+      "Maintain a healthy work-social balance so neither business growth nor weekend downtime gets crowded out."
+    ],
+    "name": "Marco De Luca",
+    "nationality": "Australian",
+    "occupation": {
+      "description": "Leads client acquisition, design direction, and high-end hospitality and office fit-out builds across inner Melbourne for commercial tenants and boutique developers.",
+      "organization": "Yarra Edge Interiors",
+      "title": "Managing Director, Commercial Hospitality & Office Fit-Outs"
+    },
+    "personality": {
+      "big_five": {
+        "agreeableness": 0.51,
+        "conscientiousness": 0.39,
+        "extraversion": 0.74,
+        "neuroticism": 0.33,
+        "openness": 0.45
+      },
+      "traits": [
+        "sociable",
+        "spontaneous",
+        "visually driven",
+        "direct",
+        "easygoing",
+        "persuasive"
+      ]
+    },
+    "preferences": {
+      "dislikes": [
+        "stiff package bus tours",
+        "over-engineered 20-tab travel spreadsheets",
+        "budget airlines with rigid add-on fees",
+        "middleman booking portals that hide room categories",
+        "bland hotel buffet breakfasts"
+      ],
+      "interests": [
+        "Kyoto wooden machiya architecture and private Hakone onsen ryokans",
+        "contemporary Australian and Japanese omakase dining",
+        "commercial interior design and bespoke joinery",
+        "AFL footy weekends at the MCG",
+        "natural wine bars around South Yarra and Fitzroy"
+      ],
+      "likes": [
+        "booking Qantas or ANA Business Class seats directly on airline portals",
+        "curating visual Pinterest and Instagram mood boards with Oliver",
+        "private cedar soaking tubs overlooking mountain mist in Hakone",
+        "lively group dinners at Melbourne institutions like Gimlet and Society",
+        "direct suite upgrades and welcome amenities from 5-star hotel loyalty portals"
+      ]
+    },
+    "relationships": [
+      {
+        "description": "Architect fiancé and creative partner on their upcoming Japan honeymoon; Marco curates the luxury ryokans and Tokyo dining wish list while Oliver narrows down the architectural stays.",
+        "name": "Oliver Chen",
+        "relation": "Fiancé"
+      },
+      {
+        "description": "Retired cabinetmaker father in Doncaster who taught Marco the trade and still drops by fit-out sites to inspect timber finishes.",
+        "name": "Gino De Luca",
+        "relation": "Father"
+      },
+      {
+        "description": "Long-time university mate and regular running buddy who recently honeymooned in Japan and keeps sending Marco Tokyo cocktail bar tips.",
+        "name": "Samir Kapoor",
+        "relation": "Close friend"
+      }
+    ],
+    "residence": "South Yarra, VIC",
+    "skills": [
+      "client relationship management and commercial pitching",
+      "spatial design curation and material specification",
+      "trades coordination on tight CBD site timelines",
+      "hosting and entertaining across diverse social circles"
+    ],
+    "style": "Marco speaks with upbeat, conversational Australian warmth, peppered with casual hospitality slang and quick visual analogies. He prefers voice notes or quick calls over long emails, getting straight to the big picture while leaving fine print for later. In group chats and planning sessions with his fiancé, he throws out enthusiastic ideas, laughs off minor snags, and keeps momentum moving forward."
+  },
+  "segment": "Mood-Board Ryokan Curator",
+  "segment_id": 11
+}

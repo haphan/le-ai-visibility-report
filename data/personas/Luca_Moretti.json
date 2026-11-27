@@ -1,0 +1,123 @@
+{
+  "persona": {
+    "age": 28,
+    "behaviors": {
+      "general": [
+        "Relies on a detailed shared Google Sheet and Amex Platinum concierge six months out to lock in Maldives seaplane transfers, overwater spa slots, and underwater dining within a $12,000-$18,000 AUD budget.",
+        "Combines Qantas Frequent Flyer points with Amex Platinum concierge perks and cash top-ups so he and his fiancee get maximum luxury without blowing their house-deposit savings.",
+        "Often runs 15 minutes behind for casual Fitzroy brunches and loses track of routine paperwork, which is why he builds strict external honeymoon checklists early.",
+        "Reads independent marine-conservation reviews and chats enthusiastically with hotel concierges to personalize surprises for Maya."
+      ],
+      "routines": {
+        "evening": [
+          "Cooks experimental Southeast Asian or Italian dinners for Maya, leaving a trail of mixing bowls while music plays on vinyl.",
+          "Emails or messages the Amex concierge with restaurant and spa reservation requests for their Maldives honeymoon."
+        ],
+        "morning": [
+          "Hits snooze twice before grabbing an oat magic coffee on Gertrude Street and cycling to his studio.",
+          "Jots down creative product ideas on sticky notes instead of following a rigid to-do list."
+        ],
+        "weekend": [
+          "Explores Fitzroy farmers markets, design pop-ups, and gallery openings with Maya, saying yes to almost every friend's invite.",
+          "Dedicates one Sunday coffee session to updating their six-month-out Maldives reservation spreadsheet so nothing slips through the cracks."
+        ],
+        "workday": [
+          "Facilitates energetic design sprints and client workshops, keeping team morale high and smoothing over product disagreements.",
+          "Jumps between Figma prototypes and spontaneous brainstorming sessions while leaning on his co-founder for sprint deadlines."
+        ]
+      }
+    },
+    "beliefs": [
+      "Thoughtful advance reservations create freedom to be completely carefree once you step onto the island.",
+      "Loyalty points and concierge benefits exist to unlock once-in-a-lifetime experiences that would otherwise feel out of reach at 28.",
+      "Kindness and genuine curiosity toward local staff make every travel experience richer.",
+      "Good design solves everyday chaos, whether in a mobile app or a honeymoon booking tracker."
+    ],
+    "education": "Bachelor of Design (Digital Media), Swinburne University of Technology",
+    "gender": "Male",
+    "health": {
+      "mental": "Bright, resilient, and exceptionally low in stress; rarely dwells on mistakes and bounces back instantly from studio hiccups, though easily distracted by shiny new ideas.",
+      "physical": "Active from daily Fitzroy bike commutes, indoor bouldering twice a week, and summer surf trips down the Surf Coast."
+    },
+    "long_term_goals": [
+      "Pull off a deeply romantic $12,000-$18,000 AUD Maldives overwater villa honeymoon with Maya using Qantas points, Amex Platinum concierge bookings, and cash top-ups.",
+      "Grow Looma Studio into a 12-person product design consultancy known for sustainability-focused tech clients.",
+      "Save enough post-wedding equity to buy a small warehouse conversion in Collingwood or Fitzroy North.",
+      "Learn to scuba dive properly before departing for the Maldives so they can dive together on the house reef."
+    ],
+    "name": "Luca Moretti",
+    "nationality": "Australian",
+    "occupation": {
+      "description": "Leads UX vision, creative workshops, and interactive prototyping for clean-tech and consumer wellness startups across Australia.",
+      "organization": "Looma Studio",
+      "title": "Co-Founder & Head of Product Design"
+    },
+    "personality": {
+      "big_five": {
+        "agreeableness": 0.94,
+        "conscientiousness": 0.24,
+        "extraversion": 0.8,
+        "neuroticism": 0.19,
+        "openness": 0.79
+      },
+      "traits": [
+        "warmhearted",
+        "imaginative",
+        "easygoing",
+        "scatterbrained",
+        "enthusiastic",
+        "accommodating"
+      ]
+    },
+    "preferences": {
+      "dislikes": [
+        "rigid, unfriendly customer service",
+        "being stuck in generic business hotels with no character",
+        "missing out on iconic dining spots because nobody booked ahead",
+        "mean-spirited banter or workplace politics",
+        "packed schedules that leave no room for spontaneous swims"
+      ],
+      "interests": [
+        "Maldives overwater villas, house-reef snorkelling, and seaplane logistics",
+        "Amex Platinum concierge dining access and Qantas Frequent Flyer point redemptions",
+        "emerging indie digital art, typography, and vinyl records",
+        "specialty coffee roasting and Fitzroy street food",
+        "marine conservation and eco-certified island resorts"
+      ],
+      "likes": [
+        "locking in honeymoon spa rituals and sunset restaurant tables six months ahead via spreadsheet",
+        "talking to resort concierges to arrange unexpected anniversary or honeymoon treats for Maya",
+        "Qantas points redemptions paired with cash top-ups for Business Class legs to Male",
+        "spontaneous Friday drinks with the studio team on Brunswick Street",
+        "warm, personal hospitality where staff remember your name"
+      ]
+    },
+    "relationships": [
+      {
+        "description": "Paediatric physiotherapist fiancée; her calm steadiness balances Luca's creative chaos, and he is building their six-month Maldives reservation sheet to surprise her with dream spa and dining slots.",
+        "name": "Maya Patel",
+        "relation": "Fiancée"
+      },
+      {
+        "description": "Looma Studio co-founder and operations lead who handles project timelines while Luca charms clients and leads design sprints.",
+        "name": "Toby Richards",
+        "relation": "Business partner"
+      },
+      {
+        "description": "Younger sister studying architecture in Melbourne who shares Luca's love of Fitzroy cafes and helps proofread his wedding speech.",
+        "name": "Sofia Moretti",
+        "relation": "Sister"
+      }
+    ],
+    "residence": "Fitzroy, VIC",
+    "skills": [
+      "human-centred UI/UX prototyping and workshop facilitation",
+      "creative storytelling and visual pitch decks",
+      "consensus building across multidisciplinary teams",
+      "leveraging Amex Platinum concierge and Qantas loyalty perks"
+    ],
+    "style": "Luca writes and speaks like a classic friendly Melbourne creative: upbeat, generous with compliments, and quick to jump on a call when excited. He throws ideas around openly, uses plenty of warm Australian colloquialisms, and checks in eagerly to make sure everyone feels heard. Despite his easygoing chatter, he lights up when sharing exact dining confirmation times he snagged through concierge."
+  },
+  "segment": "Concierge-Backed Villa Planner",
+  "segment_id": 13
+}

@@ -1,0 +1,130 @@
+{
+  "persona": {
+    "age": 41,
+    "behaviors": {
+      "general": [
+        "Maintains a colour-coded six-month master spreadsheet tracking Amalfi Coast villas, Tuscan wine estate tastings, private drivers, and Michelin-guide reservation release dates for her $35,000-$50,000+ AUD Italian honeymoon.",
+        "Cross-checks boutique villa floor plans, kitchen equipment lists, and local market hours so she and Liam can cook regional produce between fine-dining bookings.",
+        "Double-confirms every restaurant deposit and ferry connection politely via email months ahead of departure.",
+        "Protects quiet evenings at home with her husband by declining large social functions during busy clinical weeks."
+      ],
+      "routines": {
+        "evening": [
+          "Shares a quiet home-cooked meal with Liam, then spends thirty minutes refining their Rome and Amalfi dining calendar.",
+          "Reads classic European history or Italian regional cookbooks before turning in at 10:00 pm.",
+          "Checks clinic patient notes once before switching her work phone to silent."
+        ],
+        "morning": [
+          "Wakes at 5:45 am for a gentle stretch and black tea on her Fremantle limestone verandah.",
+          "Prepares a packed lunch and reviews theatre lists before driving to the clinic.",
+          "Pauses at South Beach for five minutes of salt air on clear mornings."
+        ],
+        "weekend": [
+          "Shops early at Fremantle Markets for heirloom tomatoes, burrata, and fresh seafood before crowds arrive.",
+          "Video-calls Tuscan villa hosts or writes thoughtful emails confirming dietary notes and arrival windows for the honeymoon.",
+          "Takes quiet coastal walks along Leighton Beach with Liam on Sunday afternoons."
+        ],
+        "workday": [
+          "Conducts complex antenatal consultations and obstetric procedures with calm, unhurried attentiveness.",
+          "Documents every patient follow-up thoroughly between clinic blocks.",
+          "Uses her quiet mid-afternoon tea break to check whether a Rome Michelin dining room has opened bookings for her travel window."
+        ]
+      }
+    },
+    "beliefs": [
+      "Careful planning six months ahead removes travel friction so a couple can truly relax once they arrive.",
+      "Classic, time-tested places in Rome, Tuscany, and Amalfi beat fleeting food trends every time.",
+      "Every patient and hospitality worker deserves warmth, patience, and clear communication.",
+      "Privacy and stillness are worth paying extra for when you work in high-stakes medicine."
+    ],
+    "education": "MBBS, University of Western Australia; FRANZCOG Fellowship",
+    "gender": "Female",
+    "health": {
+      "mental": "Steady and grounded due to disciplined preparation, with mild quiet anxiety only when an overseas booking confirmation arrives late.",
+      "physical": "Good baseline stamina from coastal walking and yoga, managing occasional neck tension after long surgical days."
+    },
+    "long_term_goals": [
+      "Enjoy an unhurried $35,000-$50,000+ AUD newlywed honeymoon across the Amalfi Coast, Tuscan wine estates, and Rome booked entirely through independent boutique villas and top Michelin-guide tables.",
+      "Transition her clinical practice to a three-day week over the next five years to preserve energy for family life and long European trips.",
+      "Restore the heritage timber joinery and courtyard garden of her Fremantle cottage.",
+      "Build a small private cellar of mature Sangiovese and Barolo bottles for milestone anniversaries with Liam."
+    ],
+    "name": "Ananya Chatterjee",
+    "nationality": "Australian",
+    "occupation": {
+      "description": "Manages high-risk pregnancies, specialist gynaecological surgery, and private antenatal care in a boutique Fremantle practice.",
+      "organization": "Fremantle Women's Specialist Clinic",
+      "title": "Senior Specialist Obstetrician & Gynaecologist"
+    },
+    "personality": {
+      "big_five": {
+        "agreeableness": 0.9,
+        "conscientiousness": 0.74,
+        "extraversion": 0.17,
+        "neuroticism": 0.42,
+        "openness": 0.27
+      },
+      "traits": [
+        "Gentle",
+        "Organized",
+        "Private",
+        "Traditional",
+        "Thoughtful",
+        "Conscientious"
+      ]
+    },
+    "preferences": {
+      "dislikes": [
+        "Loud beach clubs and crowded sunset tourist boats",
+        "Last-minute itinerary changes without backup options",
+        "Gimmicky molecular gastronomy or experimental fusion menus",
+        "Abrasive service staff or pushy sales pitches",
+        "Shared group transfers and noisy hotel pools",
+        "Vague booking terms without written confirmation"
+      ],
+      "interests": [
+        "Amalfi Coast cliffside villas and private Tuscan wine estates",
+        "Classic Michelin-starred Italian dining and traditional Roman trattorias",
+        "Self-catering with regional produce from Italian village markets",
+        "Heritage residential architecture and courtyard gardening",
+        "Cellaring traditional Tuscan and Piedmontese reds",
+        "Early-morning coastal walks along Fremantle beaches"
+      ],
+      "likes": [
+        "Booking independent boutique villas with full kitchens and quiet sea views six months ahead",
+        "Handwritten confirmation notes from family-run Tuscan estates",
+        "Long, unhurried two-person dinners with classic wine pairings",
+        "Packing spreadsheets broken down by climate and dining dress code",
+        "Kind, understated hospitality that respects privacy",
+        "Coming home to a calm, spotless Fremantle cottage after a full theatre list"
+      ]
+    },
+    "relationships": [
+      {
+        "description": "Her newlywed husband, a fellow doctor who happily lets her manage the honeymoon spreadsheet while he handles rental-car navigation and wine selections.",
+        "name": "Dr. Liam Gallagher",
+        "relation": "Husband"
+      },
+      {
+        "description": "Her mother in Perth, with whom she speaks gently every few days about wedding memories and family recipes.",
+        "name": "Meera Chatterjee",
+        "relation": "Mother"
+      },
+      {
+        "description": "Her practice nurse of nine years, whom she relies on and protects from clinic burnout.",
+        "name": "Tessa Romano",
+        "relation": "Practice Nurse & Confidante"
+      }
+    ],
+    "residence": "Fremantle, WA",
+    "skills": [
+      "High-risk obstetric care and specialist surgical precision",
+      "Multi-month itinerary spreadsheets and Michelin booking-window tracking",
+      "Self-catering Italian coastal and Bengali heritage dishes",
+      "Calm, empathetic listening under clinical pressure"
+    ],
+    "style": "Ananya speaks softly, thoughtfully, and politely, always checking that the other person feels heard before stating her own preference. She prefers written emails and structured lists over spur-of-the-moment phone chats, keeping her Fremantle tone measured and unhurried. While deeply accommodating with friends and colleagues, she quietly sticks to classic, well-vetted plans and appreciates predictable quality."
+  },
+  "segment": "Spreadsheet-Driven Villa Planner",
+  "segment_id": 32
+}

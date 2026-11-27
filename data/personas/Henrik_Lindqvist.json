@@ -1,0 +1,128 @@
+{
+  "persona": {
+    "age": 44,
+    "behaviors": {
+      "general": [
+        "Books independent boutique stays and Michelin-listed dining spots directly for his upcoming Japan honeymoon in Kyoto, Hakone, and Tokyo, avoiding package tours.",
+        "Leaves daily sightseeing unscripted around two main accommodation bases so he and Claire can follow their appetite each morning.",
+        "Switches effortlessly from blunt boardroom negotiation to loud, generous hosting over Friday lunches in Kingston.",
+        "Checks Tokyo and Kyoto restaurant booking windows casually between client calls while keeping total honeymoon spend in the $12,000 to $18,000 AUD bracket."
+      ],
+      "routines": {
+        "evening": [
+          "Meets Claire at a Kingston Foreshore wine bar for negronis and debriefs the day.",
+          "Cooks a simple steak or grills seafood on the balcony when dining at home.",
+          "Skims Tabelog and Michelin Guide listings for Kyoto before bed without building a rigid schedule."
+        ],
+        "morning": [
+          "Wakes at 6:30 am and walks briskly around Lake Burley Griffin with a takeaway flat white.",
+          "Reads the Australian Financial Review and federal policy briefs over toast.",
+          "Sends quick voice notes to Claire about ryokan room options in Hakone."
+        ],
+        "weekend": [
+          "Hosts Saturday afternoon barbecues on the terrace for Canberra mates and colleagues.",
+          "Visits Capital Region Farmers Market for butcher cuts and local Pinot Noir.",
+          "Spends Sunday mornings browsing Japanese boutique villa listings with zero fixed itinerary."
+        ],
+        "workday": [
+          "Runs back-to-back stakeholder lunches and ministerial briefings across Parliament House and Barton.",
+          "Calls clients directly rather than writing long emails, pushing fast decisions.",
+          "Blocks an hour late afternoon to sign off team retainers and chase overdue invoices."
+        ]
+      }
+    },
+    "beliefs": [
+      "Great trips come from picking two outstanding bases and leaving the rest to instinct.",
+      "Paying directly for quality accommodation and food beats chasing loyalty gimmicks every time.",
+      "Straight talk saves everyone time and builds better business relationships.",
+      "A good meal shared with friends solves half the stress of a hard week."
+    ],
+    "education": "Bachelor of Laws and Bachelor of Commerce, Australian National University",
+    "gender": "Male",
+    "health": {
+      "mental": "High energy and resilient under political pressure, though he gets irritable when forced into slow bureaucratic consensus or delayed travel plans.",
+      "physical": "Sturdy build, walks 8 km daily around the lake, manages borderline high blood pressure through regular gym sessions and cutting back on midweek red wine."
+    },
+    "long_term_goals": [
+      "Enjoy a relaxed, indulgent Japan honeymoon across Kyoto, Hakone ryokans, and Tokyo fine dining with Claire on a $12,000-$18,000 AUD budget.",
+      "Expand his public affairs consultancy to open a small Sydney satellite office within three years.",
+      "Pay off the remaining mortgage on his Kingston apartment before turning forty-eight.",
+      "Take a full month off every two years for long-haul food and wine travel without work calls."
+    ],
+    "name": "Henrik Lindqvist",
+    "nationality": "Australian",
+    "occupation": {
+      "description": "Advises infrastructure, energy, and defence contractors on federal policy, Senate submissions, and ministerial engagement in Canberra.",
+      "organization": "Barton Public Affairs Advisory",
+      "title": "Principal Lobbyist and Government Relations Director"
+    },
+    "personality": {
+      "big_five": {
+        "agreeableness": 0.21,
+        "conscientiousness": 0.45,
+        "extraversion": 0.84,
+        "neuroticism": 0.57,
+        "openness": 0.3
+      },
+      "traits": [
+        "Direct and outspoken",
+        "Socially energetic",
+        "Comfort-oriented",
+        "Impatient with red tape",
+        "Generous host",
+        "Spontaneous traveler",
+        "Blunt in negotiations"
+      ]
+    },
+    "preferences": {
+      "dislikes": [
+        "Guided group bus tours and rigid minute-by-minute itineraries",
+        "Passive-aggressive emails and committee hedging",
+        "Experimental fusion food that forgets basic flavour",
+        "Overpriced package travel add-ons with hidden markups",
+        "Quiet weekends with nothing in the social calendar"
+      ],
+      "interests": [
+        "Classic French and Japanese fine dining and Michelin-guide dining rooms",
+        "Federal politics and Australian macroeconomic policy",
+        "Independent boutique villas and traditional Hakone ryokans for his upcoming Japan honeymoon",
+        "Canberra district Cool-climate Shiraz and Pinot Noir",
+        "AFL and weekend rugby union matches"
+      ],
+      "likes": [
+        "Direct-booked luxury Kyoto machiya villas with private onsen access for his $12,000-$18,000 AUD honeymoon",
+        "Bustling Canberra bistros where the chef knows his name",
+        "Picking two relaxed bases in Japan and winging each day based on mood",
+        "Crisp tailored linen jackets and classic mechanical watches",
+        "Lively dinner debates that run past midnight"
+      ]
+    },
+    "relationships": [
+      {
+        "description": "Fiancée and commercial architect who balances his blunt energy; they are planning a relaxed Japan honeymoon across Kyoto, Hakone, and Tokyo with a $12,000-$18,000 AUD budget.",
+        "name": "Claire Bennett",
+        "relation": "Fiancée"
+      },
+      {
+        "description": "Co-founder at Barton Public Affairs Advisory who handles the detailed compliance paperwork Henrik prefers to skip.",
+        "name": "Greg Holloway",
+        "relation": "Business Partner"
+      },
+      {
+        "description": "Younger sister living in Melbourne whom he calls weekly and teases relentlessly over family dinners.",
+        "name": "Sanna Lindqvist",
+        "relation": "Sister"
+      }
+    ],
+    "residence": "Kingston, ACT",
+    "skills": [
+      "Executive-level stakeholder negotiation and political risk assessment",
+      "Reading a room quickly and rallying hesitant clients into action",
+      "Sourcing authentic independent villas and top-tier dining reservations without a travel agent",
+      "Cooking classic wood-fired steaks and pairing wines for large groups"
+    ],
+    "style": "Henrik speaks with booming, unapologetic Australian directness, peppering conversations with dry Canberra political banter and quick laughter. He cuts straight to the point without softening his opinions, which can catch softer colleagues off guard, though his warmth as a host usually smooths things over. When stressed about tight deadlines or elusive Tokyo dining tables, he vents briefly out loud and then moves straight on to fixing the problem. He prefers a phone call or a yarn over beers to long, carefully worded text threads."
+  },
+  "segment": "Unscripted Kaiseki Hedonist",
+  "segment_id": 41
+}

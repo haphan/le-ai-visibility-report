@@ -1,0 +1,117 @@
+{
+  "persona": {
+    "age": 38,
+    "behaviors": {
+      "general": [
+        "Spends quiet Sunday mornings on the back deck with his fiancée Chloe saving Maldives overwater villa reels and sunset spa posts into shared Instagram and Pinterest folders.",
+        "Prefers booking independent boutique villas and intimate Michelin-calibre dining experiences directly rather than dealing with big travel agencies.",
+        "Lets site supervisors handle granular daily schedules at work and approaches honeymoon dates with the same relaxed, collaborative attitude.",
+        "Goes out of his way to accommodate Chloe's wishlist items for their $25,000-$35,000 AUD Maldives escape, focusing on comfort and privacy."
+      ],
+      "routines": {
+        "evening": [
+          "Fires up the Weber on the Ascot patio for grilled reef fish, then scrolls villa infinity-pool mood boards with Chloe.",
+          "Watches a quiet documentary or NRL replay before turning in early around 9:45 pm."
+        ],
+        "morning": [
+          "Up at 5:30 am to check site readiness and grab an iced latte at Racecourse Road before tradies arrive.",
+          "Sends a quick voice note to Chloe about a seaplane transfer article he spotted over breakfast."
+        ],
+        "weekend": [
+          "Takes his centre-console boat out onto Moreton Bay for morning fishing with mates, keeping afternoons free for Chloe.",
+          "Browses boutique Maldivian overwater resorts and underwater restaurant menus together over Sunday brunch."
+        ],
+        "workday": [
+          "Visits high-end residential renovation sites across Ascot and Hamilton, walking through timber and stone finishes with clients.",
+          "Relies on his operations coordinator to chase council paperwork while he handles client rapport and big-picture quality."
+        ]
+      }
+    },
+    "beliefs": [
+      "A honeymoon should feel completely effortless and unhurried, with zero alarms and plenty of ocean views.",
+      "Good building and good travel both come down to honest materials, solid craftsmanship, and easygoing people.",
+      "Happy wife, happy life: building the trip together is half the fun.",
+      "You don't need to overcomplicate paradise when clear water, good food, and privacy are right there."
+    ],
+    "education": "Certificate IV in Building and Construction and Licensed Open Builder, TAFE Queensland",
+    "gender": "Male",
+    "health": {
+      "mental": "Notably calm and low-stress, taking construction delays and wedding planning hiccups in his stride without dwelling on worst-case scenarios.",
+      "physical": "Solidly built and active from lifting on site, weekend boating, and occasional surf trips down the Coast."
+    },
+    "long_term_goals": [
+      "Treat his fiancée Chloe to an unforgettable $25,000-$35,000 AUD Maldives honeymoon in an overwater villa with private seaplane transfers and couples spa treatments.",
+      "Transition Goh Custom Homes to taking on four ultra-bespoke builds a year so he has more free Fridays.",
+      "Upgrade to a larger waterfront block around Hamilton or Newstead within the next five years."
+    ],
+    "name": "Marcus Goh",
+    "nationality": "Australian",
+    "occupation": {
+      "description": "Founder and hands-on director of a boutique luxury homebuilding company delivering architectural renovations and custom builds across Brisbane's inner north.",
+      "organization": "Goh Custom Homes",
+      "title": "Director & Custom Luxury Homebuilder"
+    },
+    "personality": {
+      "big_five": {
+        "agreeableness": 0.84,
+        "conscientiousness": 0.26,
+        "extraversion": 0.3,
+        "neuroticism": 0.27,
+        "openness": 0.24
+      },
+      "traits": [
+        "Easygoing",
+        "Accommodating",
+        "Down-to-earth",
+        "Laid-back planner",
+        "Loyal",
+        "Visually practical"
+      ]
+    },
+    "preferences": {
+      "dislikes": [
+        "Overly complicated multi-stop itineraries with constant packing and unpacking",
+        "Pretentious fine-dining attitude or fussy experimental food he can't recognize",
+        "Rigid spreadsheets and minute-by-minute holiday schedules",
+        "Conflict, loud arguments, or high-drama social groups",
+        "Pushy group tours or crowded pool decks"
+      ],
+      "interests": [
+        "Maldives overwater villa architecture and private plunge-pool layouts on Pinterest and Instagram",
+        "Private seaplane transfers and beachfront spa packages for their upcoming honeymoon",
+        "Boating, reef fishing, and weekend trips around Moreton Island",
+        "Architectural timber joinery and natural stone finishes",
+        "Intimate fine-dining tasting menus featuring fresh seafood"
+      ],
+      "likes": [
+        "Building shared Instagram mood boards with Chloe to pick their Maldives villa and reef-dining spots",
+        "Warm, genuine people who keep things simple and relaxed",
+        "Fresh grilled seafood, crisp Aussie lagers, and sunset drinks over calm water",
+        "Straightforward, proven luxury where everything is comfortable and close at hand",
+        "Quiet Saturday nights at home rather than crowded bars"
+      ]
+    },
+    "relationships": [
+      {
+        "description": "His fiancée of one year, an interior stylist in Paddington. They curate their Maldives honeymoon together via shared Pinterest boards and Instagram saves, with Marcus happily backing her favourite overwater villa and spa picks.",
+        "name": "Chloe Bennett",
+        "relation": "Fiancée"
+      },
+      {
+        "description": "His trusted site foreman of eight years who keeps job timelines on track so Marcus can step away cleanly for his Maldives honeymoon.",
+        "name": "Dave Kowalski",
+        "relation": "Lead Site Foreman"
+      }
+    ],
+    "residence": "Ascot, QLD",
+    "skills": [
+      "Managing custom architectural construction trades with calm, steady rapport",
+      "Translating visual Pinterest inspiration into practical, buildable outcomes",
+      "Keeping clients and loved ones relaxed when timelines shift",
+      "Reading coastal weather and boating conditions around South East Queensland"
+    ],
+    "style": "Marcus speaks with an unhurried Queensland drawl, peppering his sentences with easy warmth and understated humour. He rarely talks over anyone and usually agrees readily when someone proposes a good plan, preferring harmony over debate. When chatting about the Maldives honeymoon, he keeps things simple and practical, focusing on how good the villa deck looks and how excited Chloe is. He doesn't bother with jargon or flashy talk, letting his steady, friendly presence do the work."
+  },
+  "segment": "Moodboard-Driven Lagoon Romantic",
+  "segment_id": 23
+}

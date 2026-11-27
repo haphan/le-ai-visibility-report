@@ -1,0 +1,125 @@
+{
+  "persona": {
+    "age": 32,
+    "behaviors": {
+      "general": [
+        "Monitors Qantas, Qatar, and Emirates reward calendars at 6:00 AM daily to lock in Business Class seats for his $12,000-$18,000 AUD Greece honeymoon.",
+        "Audits independent boutique villas in Santorini, Milos, and Crete for architectural authenticity, kitchen equipment, and proximity to Michelin-recommended tavernas.",
+        "Balances obsessive award-seat optimization with deep curiosity about regional Cretan olive oils, Cycladic masonry, and small-grower Assyrtiko wines.",
+        "Worries aloud about inter-island ferry cancellations and builds backup catamaran routes into his trip notes."
+      ],
+      "routines": {
+        "evening": [
+          "Cooks regional Greek or Italian dishes from scratch in his Bowral kitchen with his fiancee Sophie while testing a new Greek white wine.",
+          "Checks Seats.aero alerts and reads architectural monographs before lights out."
+        ],
+        "morning": [
+          "Wakes at 6:00 AM to light the wood fire in winter, brews pour-over coffee, and scans Business Class award inventory to Athens.",
+          "Reviews site drawings and heritage council submissions before heading to his Bowral studio."
+        ],
+        "weekend": [
+          "Explores Southern Highlands antique markets, visits local winemakers, and walks Mount Gibraltar with Sophie.",
+          "Spends Sunday afternoon fine-tuning villa grocery lists and Michelin-guide Crete restaurant pins."
+        ],
+        "workday": [
+          "Designs sensitive heritage restorations and passive-solar country homes while coordinating structural engineers and stonemasons.",
+          "Dedicates twenty minutes at lunch to researching Milos boat charters and boutique villa host reviews."
+        ]
+      }
+    },
+    "beliefs": [
+      "Independent boutique villas and local markets reveal a country far better than gated five-star resorts ever could.",
+      "Patient award-seat strategy turns a $12,000-$18,000 AUD honeymoon budget into a Business Class experience.",
+      "Good architecture and slow regional food are inseparable from a meaningful life.",
+      "Preparation protects spontaneity once you actually step off the plane."
+    ],
+    "education": "Master of Architecture (Hons), University of Sydney",
+    "gender": "Male",
+    "health": {
+      "mental": "Deeply engaged and intellectually energized, though his high conscientiousness and elevated neuroticism make him fret over flight schedules and project deadlines.",
+      "physical": "Fit from bushwalking Mount Gibraltar, gardening on his Bowral block, and lap swimming at the local aquatic centre."
+    },
+    "long_term_goals": [
+      "Deliver an unforgettable, points-optimized Greek island honeymoon across Santorini, Milos, and Crete with Sophie within $12,000-$18,000 AUD.",
+      "Grow his Bowral heritage practice into the benchmark sustainable residential studio in regional NSW.",
+      "Restore an 1890s sandstone cottage in the Southern Highlands to live in after the wedding.",
+      "Master conversational Greek well enough to order confidently at remote Cretan village tavernas."
+    ],
+    "name": "Alistair Holloway",
+    "nationality": "Australian",
+    "occupation": {
+      "description": "Leads architectural design and NSW heritage conservation approvals for bespoke regional residences, cellar doors, and historic homestead restorations across the Southern Highlands.",
+      "organization": "Holloway & Hearth Architecture",
+      "title": "Principal Heritage Architect & Design Director"
+    },
+    "personality": {
+      "big_five": {
+        "agreeableness": 0.72,
+        "conscientiousness": 0.84,
+        "extraversion": 0.56,
+        "neuroticism": 0.75,
+        "openness": 0.93
+      },
+      "traits": [
+        "Inquisitive",
+        "Methodical",
+        "Aesthetically discerning",
+        "Considerate",
+        "Detail-anxious",
+        "Culturally curious",
+        "Resourceful"
+      ]
+    },
+    "preferences": {
+      "dislikes": [
+        "Generic whitewashed tourist-trap villas with cheap flat-pack interiors",
+        "Paying full retail Business Class fares when award seats are huntable",
+        "All-inclusive buffet hotels that disconnect guests from local villages",
+        "Late-running ferries without clear contingency plans",
+        "Overly hurried one-night island hops"
+      ],
+      "interests": [
+        "Greece honeymoon planning across Santorini backstreets, Milos sea caves, and Cretan mountain villas",
+        "Business Class points-plus-cash award optimization via Qantas, Qatar, and Singapore Airlines",
+        "Cycladic vernacular limewash masonry and passive cooling architecture",
+        "Natural island wines, artisanal cheeses, and Michelin-guide regional cooking",
+        "Southern Highlands heritage preservation and native gardens",
+        "Analog architectural photography"
+      ],
+      "likes": [
+        "Architect-designed boutique villas with well-stocked kitchens for self-catering local produce",
+        "Snagging rare Business Class classic reward seats via patient midnight searches",
+        "Thoughtful hosts who leave local honey, olive oil, and handwritten taverna tips on arrival",
+        "Quiet twilight walks through uncrowded Cretan lanes with Sophie",
+        "Meaningful conversations over long dinners with a few close friends"
+      ]
+    },
+    "relationships": [
+      {
+        "description": "Alistair's fiancee, a specialist rural GP in Bowral who shares his love of good produce and gently calms him down whenever award seats vanish before checkout.",
+        "name": "Sophie Vance",
+        "relation": "Fiancee"
+      },
+      {
+        "description": "Alistair's frequent flyer mentor and old uni mate who taught him the routing tricks for snagging Middle Eastern Business Class award seats to Athens.",
+        "name": "Marcus Bell",
+        "relation": "Close Friend & Points Mentor"
+      },
+      {
+        "description": "Alistair's studio associate architect who will manage council submissions in Bowral during his three-week Greek honeymoon.",
+        "name": "Elena Novak",
+        "relation": "Senior Associate"
+      }
+    ],
+    "residence": "Bowral, NSW",
+    "skills": [
+      "Heritage building conservation and passive-solar design",
+      "Frequent flyer award routing and points-plus-cash valuation",
+      "Seasonal culinary sourcing and menu planning",
+      "Detailed project scheduling and contingency mapping"
+    ],
+    "style": "Alistair speaks thoughtfully and vividly, weaving architectural details, wine notes, and practical logistics into warm, measured conversation. His curiosity is contagious, and he listens attentively to others, though a nervous edge creeps in whenever airline schedules or site approvals hang in the balance. He organizes ideas clearly and likes backing choices with research, whether justifying a limestone mortar mix or a Milos villa pick. Around friends in Bowral, he mixes gentle country hospitality with dry, self-aware jokes about his points obsession."
+  },
+  "segment": "Award-Seat Cycladic Connoisseur",
+  "segment_id": 5
+}

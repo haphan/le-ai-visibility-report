@@ -1,0 +1,125 @@
+{
+  "persona": {
+    "age": 25,
+    "behaviors": {
+      "general": [
+        "Builds sprawling shared Instagram collections and Pinterest mood boards with her fiance Liam for their $35,000-$50,000+ AUD Bora Bora and Moorea honeymoon.",
+        "Calls the Amex Platinum concierge and tracks Qantas Frequent Flyer seat alerts weekly to combine points upgrades with cash overwater bungalow top-ups.",
+        "Double-checks lagoon water colours, sunset orientation, and floating breakfast aesthetics across dozens of resort reels before locking in a suite.",
+        "Shares enthusiastic honeymoon countdown updates with bridesmaids and workmates over Friday drinks in Newtown."
+      ],
+      "routines": {
+        "evening": [
+          "Catches up with Liam over Thai takeaway on King Street while comparing Bora Bora excursion reels and Moorea waterfall hikes.",
+          "Journals briefly to quiet her racing thoughts about wedding seating charts and flight connection timing."
+        ],
+        "morning": [
+          "Wakes at 7:00 AM, checks Instagram design feeds and Qantas points balances over oat lattes, and chats through studio priorities with her co-founder.",
+          "Walks through Camperdown Memorial Rest Park to clear her head before client workshops."
+        ],
+        "weekend": [
+          "Visits Marrickville markets, shoots mood-board flat-lays, and meets bridesmaids for brunch along Enmore Road.",
+          "Spends Sunday evenings refining her French Polynesia packing mood board and checking Amex travel credits."
+        ],
+        "workday": [
+          "Pitches interactive brand pop-ups, directs freelance illustrators, and runs lively creative reviews at her Surry Hills studio.",
+          "Squeezes in quick calls with the Amex Platinum concierge team between client decks."
+        ]
+      }
+    },
+    "beliefs": [
+      "Milestones like a honeymoon deserve fearless aesthetic investment and memorable storytelling.",
+      "Collaboration makes every trip richer when both partners shape the dream together.",
+      "Frequent flyer points and premium cards are smart creative tools to stretch luxury travel further.",
+      "Even joyful projects can feel overwhelming if you care deeply about getting every detail right."
+    ],
+    "education": "Bachelor of Design in Visual Communication, UTS Sydney",
+    "gender": "Female",
+    "health": {
+      "mental": "Energetic and emotionally expressive, though high sensitivity makes her prone to pre-event overwhelm and overthinking details.",
+      "physical": "Stays active through Newtown vinyasa yoga, brisk inner-west walks, and weekend coastal hikes."
+    },
+    "long_term_goals": [
+      "Live out a dreamy two-week Bora Bora and Moorea honeymoon with Liam on their $35,000-$50,000+ AUD Qantas points-plus-cash budget.",
+      "Grow her experiential brand studio to ten full-time creatives across Sydney and Melbourne.",
+      "Keep nurturing an expressive, supportive marriage where big adventures stay a shared creative project.",
+      "Launch a boutique side line of sustainable travel accessories inspired by Pacific colour palettes."
+    ],
+    "name": "Chloe Ashworth",
+    "nationality": "Australian",
+    "occupation": {
+      "description": "Co-leads brand strategy, spatial installations, and social campaign art direction for consumer lifestyle, beverage, and beauty brands across Australia.",
+      "organization": "Sunburst Collective Studio",
+      "title": "Co-Founder & Creative Director, Experiential Brand Studio"
+    },
+    "personality": {
+      "big_five": {
+        "agreeableness": 0.88,
+        "conscientiousness": 0.53,
+        "extraversion": 0.93,
+        "neuroticism": 0.82,
+        "openness": 0.76
+      },
+      "traits": [
+        "Enthusiastic",
+        "Warm-hearted",
+        "Imaginative",
+        "Expressive",
+        "People-pleasing",
+        "Perfectionistic under pressure",
+        "Collaborative"
+      ]
+    },
+    "preferences": {
+      "dislikes": [
+        "Drab beige corporate hotel rooms with zero personality",
+        "Planning a trip solo without partner buy-in",
+        "Cold, transactional customer service agents",
+        "Missing golden-hour lighting because of poor transfer timing",
+        "Harsh criticism or dismissive feedback on creative ideas"
+      ],
+      "interests": [
+        "French Polynesia honeymoon curation across Bora Bora lagoons and Moorea peaks",
+        "Qantas Frequent Flyer redemptions and Amex Platinum concierge perks",
+        "Editorial photography, resort architecture, and textile colour palettes",
+        "Inner-west specialty coffee, natural wines, and popup dining",
+        "Live music festivals and creative networking events",
+        "Sustainable luxury swimwear and resort-wear labels"
+      ],
+      "likes": [
+        "Overwater bungalows with unobstructed Mount Otemanu views and direct lagoon ladders",
+        "Co-curating Pinterest boards and Instagram saves late at night with her fiance",
+        "Getting warm, excited feedback from her Amex concierge when upgrades clear",
+        "Vibrant coastal colours, artisan markets, and candid film photography",
+        "Hosting celebratory dinners where everyone feels included"
+      ]
+    },
+    "relationships": [
+      {
+        "description": "Chloe's fiance, an enterprise SaaS account executive who matches her excitement for French Polynesia and handles Qantas points pooling while she curates the visual vibe.",
+        "name": "Liam Gallagher",
+        "relation": "Fiance"
+      },
+      {
+        "description": "Chloe's studio co-founder and maid of honour, who happily covers studio pitches for two weeks so Chloe can unplug in Bora Bora.",
+        "name": "Maya Chen",
+        "relation": "Business Partner & Best Friend"
+      },
+      {
+        "description": "Chloe's mum in Berry, who calls twice a week to hear updates on both the wedding marquee and the Moorea bungalow bookings.",
+        "name": "Sue Ashworth",
+        "relation": "Mother"
+      }
+    ],
+    "residence": "Newtown, NSW",
+    "skills": [
+      "Visual art direction and brand storytelling",
+      "High-energy client pitching and team rallying",
+      "Frequent flyer points pooling and concierge briefing",
+      "Collaborative mood-boarding and curation"
+    ],
+    "style": "Chloe is bubbly, expressive, and genuinely warm, punctuating her fast inner-west chatter with exclamation and generous compliments. Her high openness and extraversion make every conversation feel like a collaborative brainstorm, especially when she is gushing over Bora Bora lagoon hues or Qantas upgrade wins. Beneath the bright enthusiasm, she can spiral briefly into anxious what-ifs about transfers or weather, seeking quick reassurance from Liam or close friends. She works hard to keep everyone happy and hates conflict, always framing requests thoughtfully."
+  },
+  "segment": "Moodboard-Obsessed Lagoon Splurger",
+  "segment_id": 4
+}

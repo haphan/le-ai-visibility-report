@@ -1,0 +1,123 @@
+{
+  "persona": {
+    "age": 42,
+    "behaviors": {
+      "general": [
+        "Relies on a colour-coded six-month-out spreadsheet and Amex Platinum concierge to secure Michelin dining tables in Paris, private Champagne cellar tastings, and Provence chateau suites within an $18,000-$25,000 AUD budget.",
+        "Combines Qantas Frequent Flyer points with Amex Platinum travel perks and cash top-ups for Business Class flights to Paris so she arrives ready for gallery openings.",
+        "Gets easily sidetracked by creative rabbit holes in her studio, which makes her deeply grateful for concierge reminders and rigid six-month reservation alerts.",
+        "Worries quietly that a dream bistro or chateau suite will book out if she misses a European booking window by even a few hours."
+      ],
+      "routines": {
+        "evening": [
+          "Cooks rustic Mediterranean dishes with Ben while listening to French radio or jazz, then adds notes to their France restaurant sheet.",
+          "Struggles to put her phone down before midnight when researching Provençal textile studios and antique markets."
+        ],
+        "morning": [
+          "Starts slowly at 7:30 am with a Greek briki coffee on her Carlton balcony overlooking leafy plane trees.",
+          "Writes stream-of-consciousness book concepts in a linen notebook before walking down Lygon Street to her studio."
+        ],
+        "weekend": [
+          "Wanders Gertrude Contemporary, independent bookshops, and Carlton Farmers Market on Saturday with Ben.",
+          "Spends Sunday evening calling Amex Platinum concierge to confirm Paris reservation release dates six months ahead."
+        ],
+        "workday": [
+          "Directs editorial art shoots, book covers, and cultural branding campaigns, thriving on open-ended creative ideation.",
+          "Relies on her studio producer to rein in loose deadlines and keep print schedules intact."
+        ]
+      }
+    },
+    "beliefs": [
+      "Great food, literature, and architecture are the soul of travel, and missing a legendary Paris table because you waited too long is tragic.",
+      "Knowing your own creative disorganization means leaning unapologetically on concierge pros and advance spreadsheets.",
+      "Generosity and kindness toward artisans, chefs, and local hosts open doors no guidebook ever mentions.",
+      "Beauty and curiosity keep life rich well into middle age and beyond."
+    ],
+    "education": "Bachelor of Fine Arts (Visual Communication) & Master of Publishing and Communications, University of Melbourne",
+    "gender": "Female",
+    "health": {
+      "mental": "Deeply imaginative, empathetic, and warm, yet prone to mild overwhelm and anxious perfectionism when juggling creative deadlines alongside long-range travel bookings.",
+      "physical": "Generally healthy, walking everywhere around inner Melbourne and doing restorative yoga twice a week to ease shoulder tension."
+    },
+    "long_term_goals": [
+      "Experience a deeply cultured $18,000-$25,000 AUD honeymoon across Paris, Provence, and a Champagne chateau with Ben, anchored by six-month-out concierge dining reservations.",
+      "Publish an illustrated coffee-table monograph on Australian independent winemakers and ceramicists through her own imprint.",
+      "Establish a summer creative residency exchange in southern France for Australian designers.",
+      "Declutter her Carlton terrace and studio archives so her living space feels calmer."
+    ],
+    "name": "Sophia Karagiannis",
+    "nationality": "Australian",
+    "occupation": {
+      "description": "Shapes visual identity, editorial art direction, and bespoke print publications for galleries, culinary authors, and cultural institutions.",
+      "organization": "Northside Publishing & Brand Studio",
+      "title": "Creative Director & Co-Owner"
+    },
+    "personality": {
+      "big_five": {
+        "agreeableness": 0.89,
+        "conscientiousness": 0.25,
+        "extraversion": 0.55,
+        "neuroticism": 0.62,
+        "openness": 0.89
+      },
+      "traits": [
+        "imaginative",
+        "warmhearted",
+        "disorganized in daily admin",
+        "curious",
+        "sensitive",
+        "empathetic"
+      ]
+    },
+    "preferences": {
+      "dislikes": [
+        "soulless chain hotels with identical beige interiors",
+        "touristy Champs-Élysées brasseries with laminated menus",
+        "being rushed out of a multi-course dinner by impatient waitstaff",
+        "admin-heavy airline portals that time out during seat selection",
+        "cynical or dismissive critiques of creative work"
+      ],
+      "interests": [
+        "historic Paris bistros, private Champagne chateaus, and Provençal lavender-country estates",
+        "Amex Platinum concierge table access and Qantas Frequent Flyer Business Class redemptions",
+        "contemporary European art books, typography, and artisan ceramics",
+        "Lygon Street cafe culture and Carlton independent cinema",
+        "regional French natural wines and farm-to-table cooking"
+      ],
+      "likes": [
+        "locking in sought-after Paris and Reims restaurant tables six months early via Amex concierge and spreadsheets",
+        "combining Qantas points with cash top-ups for comfortable overnight flights to Charles de Gaulle",
+        "staying in character-filled stone chateaus with quiet walled gardens",
+        "unhurried market mornings sketching or browsing antique linens with Ben",
+        "warm, personal gestures from sommeliers and boutique hosts"
+      ]
+    },
+    "relationships": [
+      {
+        "description": "Architectural photographer fiancé; patient and observant, he loves Sophia's artistic enthusiasm and handles daily camera gear while happily eating wherever her six-month France spreadsheet leads them.",
+        "name": "Ben Gallagher",
+        "relation": "Fiancé"
+      },
+      {
+        "description": "Long-time studio producer at Northside who gently keeps print budgets and client timelines on track while Sophia dreams up concepts.",
+        "name": "Priya Nair",
+        "relation": "Business partner"
+      },
+      {
+        "description": "Close friend and Fitzroy gallery curator who swaps French literary recommendations and Champagne cellar tips with Sophia.",
+        "name": "Claire Beaumont",
+        "relation": "Close friend"
+      }
+    ],
+    "residence": "Carlton, VIC",
+    "skills": [
+      "editorial art direction and conceptual storytelling",
+      "building warm rapport with artists, chefs, and publishers",
+      "curating atmospheric dining and cultural itineraries",
+      "compensating for daily scatter through structured concierge briefs"
+    ],
+    "style": "Sophia speaks warmly and expressively, weaving sensory descriptions, book references, and gentle self-deprecating humour into everyday Australian chat. She listens deeply and makes people feel instantly comfortable, though she can sound slightly flustered when juggling overlapping booking dates. Her emails are gracious and vivid, always thanking concierges and collaborators profusely."
+  },
+  "segment": "Gastronomic Chateau Spreadsheet-Planner",
+  "segment_id": 18
+}

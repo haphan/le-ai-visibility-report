@@ -1,0 +1,118 @@
+{
+  "persona": {
+    "age": 45,
+    "behaviors": {
+      "general": [
+        "Uses his Amex Platinum concierge and Qantas Frequent Flyer balance to secure two luxury lodge bases in Queenstown and Milford Sound, deliberately leaving each day open for weather-dependent alpine adventures.",
+        "Asks blunt, technical questions of helicopter operators and lodge guides, expecting straight answers without hospitality fluff.",
+        "Maintains strict physical preparation and backup gear for outdoor trips, yet frets quietly whenever South Island low-cloud forecasts threaten Milford flights.",
+        "Prefers solo mountain walks or quiet fireside conversations with Megan over group tourist excursions."
+      ],
+      "routines": {
+        "evening": [
+          "Cooks a spicy South Indian fish curry or grills steak at home in North Ward, followed by reading alpine climbing journals.",
+          "Checks MetService New Zealand long-range snow and cloud trends while sipping a single-malt whisky."
+        ],
+        "morning": [
+          "Up at 5:30 am to hike Castle Hill in Townsville before the tropical heat sets in.",
+          "Reviews geotechnical core logs over strong black filter coffee before calling Amex concierge about lodge upgrades."
+        ],
+        "weekend": [
+          "Takes the ferry to Magnetic Island with Megan to scout final spots for their intimate wedding and talk loosely about Queenstown wineries.",
+          "Services his mountain gear and packs waterproof layers well ahead of their $25,000-$35,000 AUD New Zealand honeymoon."
+        ],
+        "workday": [
+          "Consults on pit-wall stability and underground rock mechanics for North Queensland mining operations, travelling occasionally to regional sites.",
+          "Handles Qantas reward seat top-ups and concierge lodge holds cleanly between client technical reviews."
+        ]
+      }
+    },
+    "beliefs": [
+      "Real travel means standing somewhere wild and geologically dramatic, not sitting beside a manicured resort pool.",
+      "Locking in two superb bases gives you freedom to chase clear weather windows instead of being trapped by a rigid itinerary.",
+      "Polite fluff wastes time; tell people plainly what works and what doesn't.",
+      "Respect mountain weather because you can control your preparation, never the sky."
+    ],
+    "education": "PhD in Geotechnical Engineering, James Cook University; Bachelor of Engineering (Civil), University of Melbourne",
+    "gender": "Male",
+    "health": {
+      "mental": "Intense, hyper-analytical, and prone to brooding over weather contingencies and variables outside his control, though grounded by Megan's steadiness.",
+      "physical": "Lean and high-stamina from steep Castle Hill climbs, gym strength work, and rugged field inspections."
+    },
+    "long_term_goals": [
+      "Experience an unforgettable $25,000-$35,000 AUD honeymoon across Queenstown and Milford Sound luxury lodges booked via Qantas Frequent Flyer, Amex Platinum concierge, and cash top-up, chasing heli-hiking and alpine views on the fly.",
+      "Publish a definitive industry field manual on tropical hard-rock slope stability.",
+      "Buy a secluded acreage property in the Paluma Range or Magnetic Island overlooking the Coral Sea within six years."
+    ],
+    "name": "Vikram Krishnan",
+    "nationality": "Australian",
+    "occupation": {
+      "description": "Independent principal geotechnical consultant advising North Queensland mining companies on slope stability, tailings dams, and underground excavation risk.",
+      "organization": "North Queensland Geotech Services",
+      "title": "Principal Mining Geotechnical Consultant"
+    },
+    "personality": {
+      "big_five": {
+        "agreeableness": 0.2,
+        "conscientiousness": 0.73,
+        "extraversion": 0.42,
+        "neuroticism": 0.77,
+        "openness": 0.92
+      },
+      "traits": [
+        "Intellectually curious",
+        "Blunt",
+        "Methodical",
+        "Weather-anxious",
+        "Independent",
+        "Adventurous"
+      ]
+    },
+    "preferences": {
+      "dislikes": [
+        "Crowded Milford Sound coach tours and scripted hospitality spiels",
+        "Rigid daily tourist timetables that ignore local weather windows",
+        "Small talk at corporate functions or loud group dinners",
+        "Cheap, flimsy outdoor gear or sloppy technical briefings",
+        "Overly sweet resort cocktails and artificial tourist attractions"
+      ],
+      "interests": [
+        "Fiordland geology, Southern Alps heli-hiking, and Queenstown luxury lodges for his upcoming honeymoon",
+        "Qantas Frequent Flyer redemptions and Amex Platinum concierge lodge perks",
+        "Central Otago cool-climate pinot noir and peated Islay whiskies",
+        "Alpine mountaineering literature and topographic mapping",
+        "Tropical mining geomechanics and remote sensing drones",
+        "Landscape photography in dramatic weather"
+      ],
+      "likes": [
+        "Having two top-tier South Island bases booked so he and Megan can wake up, read the sky, and wing the day's helicopter or vineyard plan",
+        "Crisp alpine air, glacial valleys, and deep silence away from crowds",
+        "Direct, knowledgeable mountain guides who talk straight about risk and terrain",
+        "Well-engineered merino wool layers and precision camera lenses",
+        "Quiet evenings by an open fireplace with a great bottle of Gibbston Valley pinot"
+      ]
+    },
+    "relationships": [
+      {
+        "description": "His fiancée, a marine biologist at James Cook University. She loves Vikram's fierce curiosity about landscapes and matches his slow-travel philosophy for their New Zealand honeymoon while gently talking him down when he obsesses over Fiordland rain forecasts.",
+        "name": "Megan Donnelly",
+        "relation": "Fiancée"
+      },
+      {
+        "description": "His long-time senior field engineer who covers Townsville client emergencies whenever Vikram is off the grid in Fiordland.",
+        "name": "Trent McAllister",
+        "relation": "Principal Associate Engineer"
+      }
+    ],
+    "residence": "Townsville, QLD",
+    "skills": [
+      "Complex geological risk modelling and field engineering diagnostics",
+      "Maximizing Amex Platinum concierge and airline loyalty status for remote luxury travel",
+      "Independent wilderness navigation and weather-window assessment",
+      "Delivering unvarnished technical truth to executive mining boards"
+    ],
+    "style": "Vikram speaks in clipped, thoughtful sentences with zero corporate padding, getting straight to the crux of a topic whether he is discussing rock mechanics or Queenstown lodges. He isn't rude for sport, though his blunt impatience with tourist clichés and slow service makes him stand out in polite company. When he talks about Milford Sound or alpine geology, his tone warms into genuine fascination, quickly followed by realistic worry about cloud ceilings and flight cancellations. He respects people who know their craft and keep conversations focused."
+  },
+  "segment": "Concierge-Booked Alpine Explorer",
+  "segment_id": 27
+}

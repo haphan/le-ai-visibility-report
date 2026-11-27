@@ -1,0 +1,125 @@
+{
+  "persona": {
+    "age": 32,
+    "behaviors": {
+      "general": [
+        "Delegates the heavy lifting of her $18,000-$25,000 AUD Amalfi Coast, Tuscany, and Rome honeymoon to a trusted luxury travel advisor, stepping in solely to approve final shortlists.",
+        "Books long-haul Qantas or Emirates Business Class seats and five-star city hotels directly through official airline and property portals for status protection.",
+        "Checks in with her fiance over Friday night wine to sign off on private transfers, wine estate tastings, and Michelin dining picks.",
+        "Runs tight calendar blocks at work so personal travel decisions take fifteen minutes rather than hours of browsing."
+      ],
+      "routines": {
+        "evening": [
+          "Returns to Mosman around 7:30 PM, joins a Pilates reformer class twice a week, and shares dinner with her fiance Nick.",
+          "Skims two shortlisted Ravello cliffside hotel options sent by her advisor before reading ten pages of a thriller."
+        ],
+        "morning": [
+          "Up at 5:45 AM for a brisk walk down to Balmoral Beach for a double piccolo before hopping on the ferry or express bus into Circular Quay.",
+          "Reviews overnight European market briefs while checking her calendar on the commute."
+        ],
+        "weekend": [
+          "Hosts long lunches with friends on the North Shore or drives out to a Hunter Valley cellar door.",
+          "Allocates Sunday morning to wedding dress fittings and approving her travel advisor's Tuscan villa shortlist."
+        ],
+        "workday": [
+          "Leads client pitches, debt syndication calls, and deal structuring meetings across Sydney CBD.",
+          "Sends crisp bulleted approvals to her travel advisor between boardroom sessions."
+        ]
+      }
+    },
+    "beliefs": [
+      "Your time is worth more than saving a few hundred dollars through discount travel aggregators.",
+      "Direct bookings with five-star hotels and Business Class cabins guarantee better service when schedules shift.",
+      "A honeymoon should feel effortless from the moment the chauffeur collects you in Mosman.",
+      "Strong partnerships run on clear delegation and high standards."
+    ],
+    "education": "Bachelor of Commerce (Finance) and Bachelor of Laws, University of Sydney",
+    "gender": "Female",
+    "health": {
+      "mental": "Highly resilient and poised under intense transaction deadlines, rarely losing sleep over logistics once delegated.",
+      "physical": "Maintains consistent cardio and core strength through Balmoral stairs, reformer Pilates, and clean Mediterranean-style lunches."
+    },
+    "long_term_goals": [
+      "Enjoy a seamless three-week Italian honeymoon across the Amalfi Coast, Tuscan wine estates, and Rome within their $18,000-$25,000 AUD budget without lifting a finger on logistics.",
+      "Step up to Managing Director of Institutional Debt Markets within the next three years.",
+      "Upgrade from their Mosman apartment to a freestanding Federation home near Balmoral before starting a family.",
+      "Build a collection of benchmark Italian and Australian cellar wines."
+    ],
+    "name": "Georgia Kensington",
+    "nationality": "Australian",
+    "occupation": {
+      "description": "Structures and syndicates large-scale corporate debt issuances for ASX-listed infrastructure and energy clients across Australia and Asia-Pacific.",
+      "organization": "Pacific Rim Investment Bank",
+      "title": "Director, Institutional Debt Capital Markets"
+    },
+    "personality": {
+      "big_five": {
+        "agreeableness": 0.45,
+        "conscientiousness": 0.68,
+        "extraversion": 0.87,
+        "neuroticism": 0.18,
+        "openness": 0.42
+      },
+      "traits": [
+        "Decisive",
+        "Gregarious",
+        "Composed",
+        "Results-oriented",
+        "Direct",
+        "Polished",
+        "Executive-minded"
+      ]
+    },
+    "preferences": {
+      "dislikes": [
+        "DIY hostel-style planning or comparing dozens of aggregator tabs",
+        "Economy cabins on flights over four hours",
+        "Slow, indecisive service or vague itinerary proposals",
+        "Overcrowded tourist coaches along the Amalfi Coast",
+        "Disorganized group tours"
+      ],
+      "interests": [
+        "Classic Italian luxury travel across Ravello, Brunello wine estates in Montalcino, and historic Rome",
+        "Direct airline Business Class cabin products and five-star loyalty perks",
+        "Fine Australian and Tuscan red wines",
+        "Sydney Harbour sailing and coastal dining",
+        "Residential architecture on the Lower North Shore",
+        "High-intensity reformer Pilates and wellness retreats"
+      ],
+      "likes": [
+        "Concise advisor shortlists with three vetted five-star options and clear AUD pricing",
+        "Direct portals for Qantas Business Class and iconic heritage hotels like Belmond or Hassler",
+        "Private boat charters between Positano and Capri arranged ahead of arrival",
+        "Energetic dinner parties with a lively table of friends",
+        "Warm, confident hospitality staff who anticipate requests"
+      ]
+    },
+    "relationships": [
+      {
+        "description": "Georgia's fiance, a commercial real estate director who happily backs her executive pace and handles the playlist and wine pairings for their upcoming Italian honeymoon.",
+        "name": "Nick Halstead",
+        "relation": "Fiance"
+      },
+      {
+        "description": "Georgia's dedicated Sydney luxury travel advisor who translates brief phone calls into curated Amalfi and Tuscan shortlists.",
+        "name": "Claire Vance",
+        "relation": "Luxury Travel Advisor"
+      },
+      {
+        "description": "Georgia's younger sister and maid of honour, who constantly texts her wedding updates and asks for insider tips from Georgia's Rome restaurant list.",
+        "name": "Tessa Kensington",
+        "relation": "Sister"
+      }
+    ],
+    "residence": "Mosman, NSW",
+    "skills": [
+      "High-stakes stakeholder negotiation",
+      "Executive delegation and shortlist evaluation",
+      "Capital markets structuring",
+      "Hosting and social relationship building"
+    ],
+    "style": "Georgia is warm, articulate, and effortlessly social, dominating dinner tables with sharp anecdotes and brisk Sydney confidence. She listens closely enough to get the gist, then makes fast, direct decisions without sugarcoating what she does or does not want. Her high conscientiousness shows in crisp calendar management and polished follow-through, while her rock-solid emotional steadiness keeps her unbothered by minor travel hiccups. Around trusted advisors and her fiance, she expects clear options rather than endless back-and-forth."
+  },
+  "segment": "Shortlist-Approving Amalfi Executive",
+  "segment_id": 2
+}

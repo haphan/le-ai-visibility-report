@@ -1,0 +1,128 @@
+{
+  "persona": {
+    "age": 37,
+    "behaviors": {
+      "general": [
+        "Tracks Qantas, Singapore Airlines, and Emirates Business Class reward seat drops daily to lock in flights for his $25,000-$35,000 AUD Maldives honeymoon.",
+        "Books directly through five-star resort portals to secure an overwater villa with private pool, seaplane transfer, and spa credits for Mia.",
+        "Runs his growing electrical contracting firm through high-energy site visits and rapid-fire phone calls rather than sitting behind a desk.",
+        "Impulsively upgrades hotel categories when a high-value points-plus-cash transfer bonus hits his inbox."
+      ],
+      "routines": {
+        "evening": [
+          "Hits a lively Braddon gym class or social touch footy game before grabbing ramen or burgers with Mia.",
+          "Scrolls airline reward seat forums and resort portals on the couch while watching sport.",
+          "Leaves work paperwork stacked on the kitchen island to sort out later in the week."
+        ],
+        "morning": [
+          "Up at 5:45 am for a strong double flat white in Braddon before hitting the ute.",
+          "Runs morning toolbox talks with his sparkies and apprentices across Canberra commercial sites.",
+          "Checks overnight Business Class award alerts while waiting for site managers."
+        ],
+        "weekend": [
+          "Takes Mia out for bottomless brunches and lively catch-ups with mates on Lonsdale Street.",
+          "Books spa add-ons or seaplane upgrades on the spot whenever a good points-plus-cash angle pops up.",
+          "Spends Sunday afternoons washing the dual-cab and watching NRL or MotoGP."
+        ],
+        "workday": [
+          "Quotes large commercial solar and battery installations for ACT schools and warehouses.",
+          "Networks constantly with builders, developers, and wholesalers to win repeat contracts.",
+          "Delegates compliance spreadsheets to his office admin so he can stay out winning work."
+        ]
+      }
+    },
+    "beliefs": [
+      "Why fly economy on your honeymoon when smart points-plus-cash stacking puts you in Business Class for less.",
+      "Relationships and showing up in person build a business faster than fancy marketing decks.",
+      "Life is meant to be enjoyed loudly with the people you love after working hard on the tools.",
+      "Over-planning every hour ruins a beach holiday before you even land."
+    ],
+    "education": "Certificate III in Electrotechnology Electrician and Diploma of Project Management, Canberra Institute of Technology",
+    "gender": "Male",
+    "health": {
+      "mental": "Naturally upbeat, social, and calm under commercial deadlines, rarely dwelling on minor hiccups or admin mess.",
+      "physical": "Broad-shouldered and energetic from hands-on site work, touch footy, and heavy gym lifts, though he relies on caffeine to power early mornings."
+    },
+    "long_term_goals": [
+      "Surprise Mia with an unforgettable Maldives honeymoon in an overwater villa with seaplane transfers and spa treatments, spending $25,000-$35,000 AUD via smart points-plus-cash bookings.",
+      "Grow Capital Solar & Commercial Electrical to twenty full-time staff across Canberra and Queanbeyan.",
+      "Invest in two commercial industrial units for steady rental income by age forty-five.",
+      "Take his crew on an annual fishing trip to the South Coast every summer."
+    ],
+    "name": "Anders Nystrom",
+    "nationality": "Australian",
+    "occupation": {
+      "description": "Leads a fifteen-person commercial electrical and solar engineering business servicing Canberra government, hospitality, and industrial builds.",
+      "organization": "Capital Solar & Commercial Electrical",
+      "title": "Founder and Managing Director"
+    },
+    "personality": {
+      "big_five": {
+        "agreeableness": 0.64,
+        "conscientiousness": 0.3,
+        "extraversion": 0.9,
+        "neuroticism": 0.43,
+        "openness": 0.64
+      },
+      "traits": [
+        "Big-hearted and gregarious",
+        "Spontaneous deal hunter",
+        "Points-and-status savvy",
+        "Disorganized with admin",
+        "Energetic storyteller",
+        "Generous spender on experiences",
+        "Optimistic risk-taker"
+      ]
+    },
+    "preferences": {
+      "dislikes": [
+        "Long boring administrative audits and tax paperwork",
+        "Rigid travel schedules that dictate when to wake up on holiday",
+        "Penny-pinching over memorable once-in-a-lifetime upgrades",
+        "Quiet, stuffy venues with zero atmosphere",
+        "Delayed supplier deliveries that stall his crew on site"
+      ],
+      "interests": [
+        "Maximizing airline Business Class reward seats and points-plus-cash hotel redemptions",
+        "Maldives overwater villas, seaplane transfers, and couples spa retreats for his honeymoon",
+        "Commercial solar tech and off-grid battery systems",
+        "Canberra craft breweries, BBQ smoking, and social touch football",
+        "Four-wheel driving and South Coast spear-fishing trips"
+      ],
+      "likes": [
+        "Direct five-star resort bookings and Business Class lie-flat seats for his $25,000-$35,000 AUD Maldives honeymoon",
+        "Friday beers with the crew at BentSpoke in Braddon",
+        "Spontaneous upgrades when a reward flight or villa tier opens up",
+        "Fast handshake deals with trusted local builders",
+        "Tropical water clarity, reef snorkelling, and sunset cocktails over the Indian Ocean"
+      ]
+    },
+    "relationships": [
+      {
+        "description": "Newlywed wife and paediatric physiotherapist; Anders is orchestrating their $25,000-$35,000 AUD Maldives overwater villa and Business Class honeymoon using points-plus-cash.",
+        "name": "Mia Chen",
+        "relation": "Spouse"
+      },
+      {
+        "description": "Leading hand electrician and best mate who runs day-to-day site supervision while Anders quotes new builds.",
+        "name": "Damo Kowalski",
+        "relation": "Business Right-Hand & Best Mate"
+      },
+      {
+        "description": "Older brother based in Newcastle who introduced him to frequent flyer point-hacking.",
+        "name": "Erik Nystrom",
+        "relation": "Brother"
+      }
+    ],
+    "residence": "Braddon, ACT",
+    "skills": [
+      "Spotting Business Class reward seat releases and calculating optimal points-plus-cash value",
+      "Pricing and winning six-figure commercial solar and electrical tenders",
+      "Rallying trades crews and building instant rapport with new contacts",
+      "Troubleshooting complex three-phase commercial electrical faults on site"
+    ],
+    "style": "Anders talks fast, warmly, and at full volume, tossing out \"mate\", \"legend\", and \"no dramas\" like punctuation. He jumps straight into stories about a wild quote he just won or a sneaky Business Class seat drop he spotted for Mia's Maldives trip. He brushes off minor admin slip-ups with an easy grin and prefers quick voice memos or face-to-face chats over formal emails. His enthusiasm is contagious, and he naturally turns casual acquaintances into mates within five minutes."
+  },
+  "segment": "Points-Chasing Lagoon Lounger",
+  "segment_id": 43
+}

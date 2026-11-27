@@ -1,0 +1,123 @@
+{
+  "persona": {
+    "age": 42,
+    "behaviors": {
+      "general": [
+        "Monitors Qantas Frequent Flyer and Singapore Airlines KrisFlyer Business Class reward seat release windows early in the morning before client calls start.",
+        "Works closely with a trusted Armadale Virtuoso travel advisor to lock in private villa allocations, Vatican after-hours tours, and Tuscan wine estate transfers within a $35,000-$50,000+ AUD budget.",
+        "Cross-checks hotel amenities and cancellation clauses personally rather than relying on glossy marketing brochures.",
+        "Avoids noisy travel forums and group planning chats, preferring concise written briefs from her advisor."
+      ],
+      "routines": {
+        "evening": [
+          "Shares a quiet glass of Nebbiolo or Barolo with her husband David while reviewing Virtuoso itinerary drafts on her iPad.",
+          "Reads non-fiction history or Italian regional wine guides for 30 minutes before bed."
+        ],
+        "morning": [
+          "Wakes at 5:45 am, completes a 40-minute reformer Pilates session in Toorak, and drinks a black espresso at home.",
+          "Checks reward seat alerts and overnight London and Singapore legal correspondence by 7:30 am."
+        ],
+        "weekend": [
+          "Drives out to the Mornington Peninsula or Yarra Valley on Saturday for cellar-door tastings and a quiet lunch.",
+          "Spends Sunday afternoon organizing tax filings, investment paperwork, and final seating confirmations for their Italian trip."
+        ],
+        "workday": [
+          "Advises institutional clients on cross-border tax structuring with crisp, measured memos and structured boardroom calls.",
+          "Keeps strict calendar blocks between meetings so high-stakes deal reviews are never rushed."
+        ]
+      }
+    },
+    "beliefs": [
+      "Paying for expert curation saves precious time and delivers access money alone cannot buy on a standard portal.",
+      "Strategic points optimization paired with selective cash upgrades is the smartest way to fly Business Class to Europe.",
+      "Quality always beats quantity, whether choosing legal arguments, Brunello vintages, or Amalfi cliffside hotels.",
+      "Clear boundaries and thorough preparation prevent unnecessary stress in both corporate deals and long-haul travel."
+    ],
+    "education": "Master of Laws (LLM) and Bachelor of Commerce, University of Melbourne",
+    "gender": "Female",
+    "health": {
+      "mental": "Calm, analytical, and rarely rattled; handles intense corporate deadlines without emotional spillover, though she can come across as guarded in unfamiliar social settings.",
+      "physical": "Strong core stability and joint mobility from four-times-weekly reformer Pilates and brisk morning walks around Como Park."
+    },
+    "long_term_goals": [
+      "Execute an effortless $35,000-$50,000+ AUD post-wedding honeymoon across the Amalfi Coast, Tuscany wine estates, and Rome using points-plus-cash Business Class seats and Virtuoso perks.",
+      "Transition into a mentoring and non-executive board advisory role within five years while scaling back billable hours.",
+      "Establish an annual two-month European summer rhythm with David once both their practices have stronger junior coverage.",
+      "Build a temperature-controlled cellar in Toorak focused on Piedmont and Tuscan vintages."
+    ],
+    "name": "Chiara Conti",
+    "nationality": "Australian",
+    "occupation": {
+      "description": "Advises ASX-listed corporates and private equity funds on complex mergers, acquisitions, and cross-border tax structuring.",
+      "organization": "Meridian Legal Melbourne",
+      "title": "Equity Partner, Corporate Tax Advisory"
+    },
+    "personality": {
+      "big_five": {
+        "agreeableness": 0.35,
+        "conscientiousness": 0.7,
+        "extraversion": 0.37,
+        "neuroticism": 0.26,
+        "openness": 0.62
+      },
+      "traits": [
+        "analytical",
+        "discerning",
+        "reserved",
+        "decisive",
+        "blunt",
+        "composed"
+      ]
+    },
+    "preferences": {
+      "dislikes": [
+        "crowded tourist ferries and group excursions",
+        "overly chatty service staff who hover at dinner",
+        "paying full cash retail fares when reward seats are sitting in inventory",
+        "disorganized vendors who miss email deadlines",
+        "flashy resort entertainment and loud pool clubs"
+      ],
+      "interests": [
+        "Italian regional viticulture in Montalcino and Chianti Classico",
+        "Virtuoso luxury hotel perks and private Ravello cliffside stays",
+        "airline frequent flyer arbitrage and Business Class cabin comparisons",
+        "classical Roman architecture and private gallery openings",
+        "Melbourne private dining and fine-art collecting"
+      ],
+      "likes": [
+        "securing lie-flat Singapore Airlines or Qatar Airways Business Class seats via points plus cash top-up",
+        "outsourcing logistical legwork to a sharp Virtuoso luxury travel advisor",
+        "private Riva boat charters along the Amalfi Coast between Positano and Capri",
+        "quiet boutique wine estates with panoramic cypress views",
+        "concise, no-nonsense communication that respects her schedule"
+      ]
+    },
+    "relationships": [
+      {
+        "description": "Interventional cardiologist husband; shares her appreciation for quiet luxury and trusts Chiara to run the points strategy and Virtuoso brief for their Italy honeymoon.",
+        "name": "David Whitmore",
+        "relation": "Husband"
+      },
+      {
+        "description": "Boutique Virtuoso luxury travel advisor in Armadale whom Chiara holds to high standards for room upgrades, private transfers, and vineyard access.",
+        "name": "Claire Henderson",
+        "relation": "Travel advisor"
+      },
+      {
+        "description": "Fellow senior partner at Meridian Legal and occasional squash opponent who respects Chiara's dry wit and sharp judgment.",
+        "name": "Michael O'Shea",
+        "relation": "Colleague and friend"
+      }
+    ],
+    "residence": "Toorak, VIC",
+    "skills": [
+      "complex commercial negotiation and risk assessment",
+      "frequent flyer points-plus-cash redemption strategy",
+      "executive time management and delegation",
+      "conversational Italian and deep regional wine knowledge"
+    ],
+    "style": "Chiara communicates with crisp, understated authority and dry Australian understatement, never wasting words on filler. She gets straight to the point in emails and briefings, asking probing questions when something does not add up. Warmth shows selectively with her husband and close circle, while unfamiliar advisers get polite but brisk efficiency."
+  },
+  "segment": "Virtuoso Points Strategist",
+  "segment_id": 12
+}

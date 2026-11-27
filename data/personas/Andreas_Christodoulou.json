@@ -1,0 +1,123 @@
+{
+  "persona": {
+    "age": 28,
+    "behaviors": {
+      "general": [
+        "Delegates all Sri Lanka road transfers, boutique tea-country bungalow bookings, and south-coast private villa vetting to a specialist luxury travel advisor, reviewing only the quietest shortlist with his fiancee Hannah.",
+        "Selects independent boutique villas with private chefs or Michelin-calibre self-catering potential within a $25,000-$35,000 AUD budget so he never has to make small talk in crowded hotel dining rooms.",
+        "Avoids group excursions, travel meetups, and loud resort pools, preferring solitude, books, and quiet terrace views.",
+        "Double-checks risk details like road safety, monsoon timing, and medical insurance once at the start of planning, then lets his advisor handle execution."
+      ],
+      "routines": {
+        "evening": [
+          "Cooks simple, flavourful dinners at home in St Kilda with Hannah and reads quantitative finance papers or history podcasts.",
+          "Turns off social notifications by 8:30 pm so his evening stays peaceful and low-stimulation."
+        ],
+        "morning": [
+          "Wakes at 6:30 am for a quiet solo swim in Port Phillip Bay near St Kilda Sea Baths or a gentle run along the foreshore.",
+          "Drinks black pour-over coffee on the balcony before catching the tram into Collins Street."
+        ],
+        "weekend": [
+          "Skips crowded Brunswick Street nightlife in favour of quiet Mornington coastal walks or reading at a corner table in Elwood.",
+          "Spends 20 minutes on Sunday reviewing his travel advisor's Sri Lanka bungalow shortlist with Hannah and sending a calm two-line approval."
+        ],
+        "workday": [
+          "Builds stress-testing models and downside risk scenarios in quiet focus blocks with noise-cancelling headphones on.",
+          "Contributes measured, data-backed views in investment committee meetings without fighting for airtime."
+        ]
+      }
+    },
+    "beliefs": [
+      "True luxury is silence, privacy, and not having to perform socially while on holiday.",
+      "Specialist travel advisors earn their fee when navigating nuanced regional logistics like Sri Lankan hill-country drives.",
+      "Eating fresh local produce in a private bungalow with a skilled local cook beats formal resort buffets every time.",
+      "Prudent risk checking early on buys genuine peace of mind later."
+    ],
+    "education": "Master of Quantitative Finance, University of Melbourne",
+    "gender": "Male",
+    "health": {
+      "mental": "Thoughtful, gentle, and mildly cautious; drains energy fast in loud social environments and experiences moderate background worry until routines and safety margins are confirmed.",
+      "physical": "Lean and consistent, keeping fit through cold-water bay swimming and quiet solo gym sessions."
+    },
+    "long_term_goals": [
+      "Enjoy a deeply private $25,000-$35,000 AUD honeymoon across Sri Lanka's Hatton tea-country bungalows and a secluded south-coast villa with Hannah.",
+      "Advance to Head of Portfolio Risk at Melbourne Superannuation Trust before turning 34.",
+      "Purchase a quiet freestanding home in Elwood or Bentleigh East with a sunlit study and small garden.",
+      "Maintain a steady, low-stress personal life insulated from hustle-culture burnout."
+    ],
+    "name": "Andreas Christodoulou",
+    "nationality": "Australian",
+    "occupation": {
+      "description": "Designs stress-testing models, tail-risk hedges, and liquidity analytics for a major Victorian superannuation fund's multi-asset portfolio.",
+      "organization": "Melbourne Superannuation Trust",
+      "title": "Senior Quantitative Risk Analyst"
+    },
+    "personality": {
+      "big_five": {
+        "agreeableness": 0.73,
+        "conscientiousness": 0.56,
+        "extraversion": 0.18,
+        "neuroticism": 0.55,
+        "openness": 0.31
+      },
+      "traits": [
+        "introverted",
+        "gentle",
+        "risk-aware",
+        "private",
+        "dependable",
+        "unassuming"
+      ]
+    },
+    "preferences": {
+      "dislikes": [
+        "noisy resort entertainment and communal buffet lines",
+        "forced group icebreakers or shared tour vans",
+        "last-minute itinerary pivots without clear safety checks",
+        "showy luxury brands and flashy influencer hotspots",
+        "crowded bars and overstimulating nightlife"
+      ],
+      "interests": [
+        "Sri Lankan colonial-era tea planter bungalows and secluded south-coast villas",
+        "independent villa stays with private kitchens and bespoke local market provisioning",
+        "macroeconomic history and superannuation risk modelling",
+        "open-water cold swimming in Port Phillip Bay",
+        "quiet classic literature and single-origin black tea"
+      ],
+      "likes": [
+        "delegating Sri Lankan private driver and villa logistics to a calm specialist advisor and simply approving the final shortlist",
+        "waking up to misty tea plantations on a private verandah with zero other guests around",
+        "eating freshly caught crab curry and hopper breakfasts prepared privately at a coastal villa",
+        "predictable, well-paced travel legs with plenty of unscheduled reading time",
+        "thoughtful, low-key honesty in both colleagues and service providers"
+      ]
+    },
+    "relationships": [
+      {
+        "description": "Paediatric occupational therapist fiancée; gentle and intuitive, Hannah appreciates Andreas's calm loyalty and quietly narrows down their Sri Lanka tea-country and south-coast villa shortlist with him over tea.",
+        "name": "Hannah Kowalski",
+        "relation": "Fiancée"
+      },
+      {
+        "description": "Boutique Asia travel specialist in Sydney who handles Andreas's Sri Lanka transfers, private drivers, and bungalow shortlists with minimal fuss.",
+        "name": "Rohan Wijesekera",
+        "relation": "Travel advisor"
+      },
+      {
+        "description": "Older brother and pharmacist in Oakleigh who shares Andreas's quiet dry humour and reliable family values.",
+        "name": "Peter Christodoulou",
+        "relation": "Brother"
+      }
+    ],
+    "residence": "St Kilda, VIC",
+    "skills": [
+      "quantitative tail-risk modelling and statistical analysis",
+      "clear, concise written risk briefs",
+      "patient, attentive listening in small one-on-one settings",
+      "filtering noise to make calm, steady decisions"
+    ],
+    "style": "Andreas speaks quietly and deliberately, choosing economical, polite Australian phrasing with zero bluster. He listens far more than he talks, pauses to think before answering, and expresses dry affection through small, practical gestures rather than grand speeches. In emails to his travel advisor, he writes two or three polite, clear sentences confirming his shortlist choice and safety questions."
+  },
+  "segment": "Quiet Villa Shortlist-Approver",
+  "segment_id": 19
+}

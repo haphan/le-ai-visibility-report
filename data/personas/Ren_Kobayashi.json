@@ -1,0 +1,128 @@
+{
+  "persona": {
+    "age": 37,
+    "behaviors": {
+      "general": [
+        "Engages a boutique luxury travel advisor in Melbourne to arrange private tea-estate bungalows and south coast villas for their $12,000-$18,000 AUD Sri Lanka honeymoon.",
+        "Builds a hyper-detailed master spreadsheet of regional train timings, ayurvedic menus, and Galle restaurant bookings over six months before departure.",
+        "Double-checks heritage conservation credentials and independent chef stories before approving any stop on their itinerary.",
+        "Prefers quiet, deeply researched written correspondence with their travel advisor over noisy group chats."
+      ],
+      "routines": {
+        "evening": [
+          "Cooks plant-forward Sri Lankan or Japanese seasonal dinners with Samira at home in Torquay.",
+          "Updates their six-month-out Sri Lanka restaurant and tea-bungalow spreadsheet while checking weather patterns.",
+          "Reads architectural theory or postcolonial South Asian fiction before winding down at 10:30 pm."
+        ],
+        "morning": [
+          "Wakes at 6:00 am for an early solo surf check at Jan Juc even in crisp Victorian swells.",
+          "Brews hand-poured filter coffee and journals briefly to quiet morning overthinking.",
+          "Reviews studio passive-solar CAD drawings and travel advisor email threads before client calls."
+        ],
+        "weekend": [
+          "Walks the Surf Coast trails quietly with Samira, scouting native coastal planting.",
+          "Spends Saturday afternoons refining their Sri Lanka honeymoon dining spreadsheet and confirming boutique villa details with their advisor.",
+          "Visits Geelong galleries or independent ceramicists rather than crowded tourist strips."
+        ],
+        "workday": [
+          "Leads sustainable coastal residential design reviews with careful material audits.",
+          "Works in long, uninterrupted deep-focus blocks with headphones on.",
+          "Preps diligently before council planning hearings to minimize surprise objections."
+        ]
+      }
+    },
+    "beliefs": [
+      "Thoughtful architecture and travel should honour local craft, ecology, and community stories.",
+      "Booking six months out with a Virtuoso or boutique specialist protects sensitive introverts from travel chaos.",
+      "Depth and authenticity beat flashy resort bling on every metric.",
+      "Checking details thoroughly upfront is the best antidote to pre-trip anxiety."
+    ],
+    "education": "Master of Architecture (Distinction), RMIT University",
+    "gender": "Non-binary",
+    "health": {
+      "mental": "Deeply imaginative and conscientious, yet prone to quiet rumination and sleep disruption if travel contingencies or council approvals stay unresolved.",
+      "physical": "Active through cold-water surfing and trail walking, managing occasional stress-related stomach tightness with herbal teas and mindful breathing."
+    },
+    "long_term_goals": [
+      "Enjoy an immersive $12,000-$18,000 AUD Sri Lanka honeymoon across hill-country tea bungalows and a south coast villa with Samira, booked via a boutique travel advisor six months ahead.",
+      "Win a Victorian Architecture Award for net-zero coastal residential design within five years.",
+      "Establish a scholarship fund for queer and non-binary architecture students in regional Victoria.",
+      "Design and build their own rammed-earth passive house overlooking Bells Beach."
+    ],
+    "name": "Ren Kobayashi",
+    "nationality": "Australian",
+    "occupation": {
+      "description": "Leads an architectural studio in Torquay specializing in passive-solar, low-embodied-carbon coastal homes and boutique eco-retreats across Victoria.",
+      "organization": "Surf Coast Studio",
+      "title": "Principal Sustainability and Coastal Architecture Director"
+    },
+    "personality": {
+      "big_five": {
+        "agreeableness": 0.43,
+        "conscientiousness": 0.62,
+        "extraversion": 0.28,
+        "neuroticism": 0.79,
+        "openness": 0.91
+      },
+      "traits": [
+        "Intensely imaginative",
+        "Quietly analytical",
+        "Particular about aesthetics",
+        "Anxious without backup plans",
+        "Solitude-loving",
+        "Principled and independent",
+        "Meticulously researched"
+      ]
+    },
+    "preferences": {
+      "dislikes": [
+        "Cookie-cutter resort chains stripped of local architectural character",
+        "Last-minute dining scrambles or unconfirmed transit connections",
+        "Small talk at crowded networking functions",
+        "Greenwashed developments that ignore coastal erosion and local materials",
+        "Pushy advisors who ignore carefully documented dietary or design briefs"
+      ],
+      "interests": [
+        "Sri Lankan modernist tropical architecture (Geoffrey Bawa), hill-country tea bungalows, and south coast villas for their honeymoon",
+        "Six-month-out spreadsheet planning and boutique Virtuoso advisor curation",
+        "Cold-water surfing, coastal regeneration, and vernacular timber craft",
+        "Specialty single-origin tea and contemporary Asian-Australian dining",
+        "Independent zines, textile weaving, and tactile ceramics"
+      ],
+      "likes": [
+        "Heritage tea-country bungalows and intimate south coast villas curated by their specialist advisor within a $12,000-$18,000 AUD budget",
+        "Locking in every key Colombo and Galle restaurant reservation months in advance on one clean spreadsheet",
+        "Quiet dawn surf sessions before the Torquay carpark fills up",
+        "Raw rammed earth, recycled spotted gum, and tactile handmade linen",
+        "Unfiltered, intellectually honest conversations one-on-one over tea"
+      ]
+    },
+    "relationships": [
+      {
+        "description": "Newlywed spouse and environmental policy researcher; Samira appreciates Ren's thoughtful planning while gently nudging them away from over-checking their $12,000-$18,000 AUD Sri Lanka honeymoon spreadsheets.",
+        "name": "Samira Haddad",
+        "relation": "Spouse"
+      },
+      {
+        "description": "Boutique Melbourne travel advisor who respects Ren's architectural brief and handles their Sri Lanka bungalow allocations cleanly.",
+        "name": "Nadia Perera",
+        "relation": "Travel Advisor"
+      },
+      {
+        "description": "Senior architectural technologist at Surf Coast Studio who trusts Ren's sharp eye and handles builder queries on site.",
+        "name": "Callum Reid",
+        "relation": "Studio Associate"
+      }
+    ],
+    "residence": "Torquay, VIC",
+    "skills": [
+      "Sustainable passive-solar architectural design and material specification",
+      "Six-month-out multi-stop itinerary sequencing and culinary research",
+      "Writing crisp, thorough creative briefs for specialist advisors and builders",
+      "Reading coastal swells and adapting designs to harsh maritime climates"
+    ],
+    "style": "Ren speaks in a quiet, thoughtful Victorian cadence, choosing precise words rather than chatting idly for the sake of filling silence. They ask insightful, unconventional questions about design, history, and food, yet become noticeably tense and insistent if logistics or quality standards feel sloppy. Around Samira and trusted colleagues, their wry, observant humour emerges gently, paired with earnest honesty about what stresses them out. They strongly prefer well-structured written emails over spontaneous phone calls."
+  },
+  "segment": "Detailed Boutique Bungalow Planner",
+  "segment_id": 49
+}

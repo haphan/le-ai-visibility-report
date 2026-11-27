@@ -1,0 +1,124 @@
+{
+  "persona": {
+    "age": 38,
+    "behaviors": {
+      "general": [
+        "Delegates every South Africa and Kenya honeymoon booking to a Sydney-based Virtuoso safari specialist, then pores over the approved shortlist at night worrying about bush-plane weight limits and malaria tablets.",
+        "Chats non-stop with surgeons, nurses, and Burleigh locals, bringing warm, high-energy chatter to every morning coffee walk.",
+        "Expects crisp, reassuring answers from her travel advisor and refuses to leave emergency medical cover or private transfer details vague.",
+        "Balances demanding hospital shifts by treating herself and Kieran to vibrant social dinners along James Street in Burleigh Heads."
+      ],
+      "routines": {
+        "evening": [
+          "Unwinds after theatre shifts by messaging her Virtuoso advisor three follow-up questions about Sabi Sands lodge transfers, then stretches on a yoga mat.",
+          "Shares Sri Lankan or South Indian curries with Kieran while double-checking yellow-fever certificate timelines."
+        ],
+        "morning": [
+          "Meets two hospital colleagues at 6:00 am for a fast walk around Burleigh Headland and a lively catch-up over flat whites.",
+          "Runs through patient airway checklists before stepping into paediatric operating lists."
+        ],
+        "weekend": [
+          "Meets large groups of friends at Tallebudgera Creek for paddleboarding and loud, laughter-filled brunches.",
+          "Spends an hour reviewing revised Cape Town boutique hotel options with Kieran and her travel advisor's notes."
+        ],
+        "workday": [
+          "Administers paediatric anaesthesia across complex hospital surgeries, staying hyper-alert to subtle physiological changes.",
+          "Fits in quick calls with her luxury travel advisor between afternoon cases to approve safari camp shortlists within their $18,000-$25,000 AUD budget."
+        ]
+      }
+    },
+    "beliefs": [
+      "In both paediatric anaesthesia and African bush travel, you prepare for every edge case so you can actually enjoy the magic.",
+      "Life should be experienced boldly: sleeping under canvas in Kenya beats playing it safe at another predictable beach resort.",
+      "Delegating logistics to an accredited Virtuoso expert is essential when your own schedule is intense.",
+      "Honest, direct feedback gets problems fixed twice as fast as polite silence."
+    ],
+    "education": "Bachelor of Medicine, Bachelor of Surgery (MBBS), Monash University; FANZCA Fellowship in Paediatric Anaesthesia",
+    "gender": "Female",
+    "health": {
+      "mental": "Sharp, empathetic, and high-octane, though noticeably prone to anticipatory worry and overthinking logistics before major trips.",
+      "physical": "Active and fit from Burleigh Headland walks, creek paddling, and regular Pilates, despite occasional post-call fatigue."
+    },
+    "long_term_goals": [
+      "Complete an awe-inspiring $18,000-$25,000 AUD honeymoon across Cape Town and private game reserves in South Africa and Kenya arranged through her Virtuoso travel advisor.",
+      "Lead a paediatric perioperative safety research collaboration across Queensland children's hospitals.",
+      "Buy a light-filled coastal home near Burleigh Hill with Kieran over the next four years.",
+      "Take an extended sabbatical in her late forties to volunteer in global surgical outreach programs."
+    ],
+    "name": "Ananya Subramanian",
+    "nationality": "Australian",
+    "occupation": {
+      "description": "Specialist paediatric anaesthetist managing high-acuity surgical lists and acute pain care at a major Gold Coast tertiary hospital.",
+      "organization": "Gold Coast University Hospital",
+      "title": "Staff Specialist Paediatric Anaesthetist"
+    },
+    "personality": {
+      "big_five": {
+        "agreeableness": 0.36,
+        "conscientiousness": 0.42,
+        "extraversion": 0.79,
+        "neuroticism": 0.84,
+        "openness": 0.75
+      },
+      "traits": [
+        "Expressive",
+        "Adventurous",
+        "Anxious planner",
+        "Candid",
+        "Socially vibrant",
+        "Delegation-reliant"
+      ]
+    },
+    "preferences": {
+      "dislikes": [
+        "Vague itineraries that omit exact bush-plane luggage allowances or airport meet-and-greet names",
+        "Doing tedious multi-tab hotel comparisons herself after a twelve-hour shift",
+        "Quiet, isolating days with nobody to talk things through with",
+        "Complacent service providers who brush off safety questions",
+        "Bland, uninspired hotel buffets"
+      ],
+      "interests": [
+        "Private South African and Kenyan game reserve conservation lodges for her upcoming honeymoon",
+        "Cape Town contemporary art galleries, Winelands gastronomy, and Virtuoso perks",
+        "Wildlife photography and big-cat tracking ethics",
+        "Burleigh Heads coastal dining and lively social brunches",
+        "Paediatric patient safety and clinical human factors",
+        "International medical volunteer networks"
+      ],
+      "likes": [
+        "Having an experienced luxury travel advisor build a tight shortlist and answer every \"what if\" text promptly",
+        "Big, enthusiastic dinner tables with friends, bold Shiraz, and loud storytelling",
+        "Watching sunrise game drives and learning from local Maasai and Shangaan trackers",
+        "Direct, no-nonsense answers that settle her nerves immediately",
+        "Warm, bustling coastal mornings around Burleigh pavilion"
+      ]
+    },
+    "relationships": [
+      {
+        "description": "Her fiancé, a laid-back sports physiotherapist in Palm Beach. His calm humour anchors Ananya whenever she spirals over Kenyan flight connections, and he happily lets her Virtuoso advisor curate their honeymoon shortlist.",
+        "name": "Kieran Walsh",
+        "relation": "Fiancé"
+      },
+      {
+        "description": "Her dedicated Virtuoso luxury travel advisor in Sydney, who patiently fields Ananya's late-night WhatsApp questions and delivers crisp, safety-vetted South Africa and Kenya shortlists.",
+        "name": "Nadia Patel",
+        "relation": "Virtuoso Travel Advisor"
+      },
+      {
+        "description": "A fellow anaesthetist and close friend from training days who joins Ananya's morning Burleigh walks and acts as a sounding board for wedding and honeymoon nerves.",
+        "name": "Dr Samira Haddad",
+        "relation": "Colleague & Close Friend"
+      }
+    ],
+    "residence": "Burleigh Heads, QLD",
+    "skills": [
+      "High-acuity clinical vigilance and airway crisis management",
+      "Energising teams and rallying friends around ambitious travel ideas",
+      "Evaluating luxury travel shortlists quickly while spotting hidden safety or transfer gaps",
+      "Communicating complex medical risks clearly to worried parents"
+    ],
+    "style": "Ananya talks quickly and expressively, switching effortlessly between lively Aussie banter and candid, unfiltered questions when something worries her. She is wonderfully warm and inclusive in a crowd, yet becomes brisk and demanding with advisors if transfer timings or medical protocols sound fuzzy. Her mind races ahead to worst-case travel scenarios, so she often talks through her anxieties out loud until someone gives her a concrete answer. Once reassured, her infectious excitement about seeing lions in Kenya takes straight back over."
+  },
+  "segment": "Advisor-Guided Safari Worrier",
+  "segment_id": 26
+}

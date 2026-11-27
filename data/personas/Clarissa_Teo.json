@@ -1,0 +1,119 @@
+{
+  "persona": {
+    "age": 31,
+    "behaviors": {
+      "general": [
+        "Accumulates Qantas Frequent Flyer and Amex Membership Rewards points across every business and personal expense to fund Business Class flights and Amex Platinum concierge bookings for her Italy honeymoon.",
+        "Locks in just two accommodation bases in Tuscany and the Amalfi Coast, refusing to over-schedule daily excursions so she and Lachlan can follow local recommendations on a whim.",
+        "Challenges poor service or tourist-trap markups directly and without apology, whether dealing with opposing counsel or a hotel concierge.",
+        "Organises sharp legal briefs by weekday, then switches off completely on Friday evening with an aperitivo along the Teneriffe boardwalk."
+      ],
+      "routines": {
+        "evening": [
+          "Meets Lachlan at a Teneriffe wine bar or cooks fresh pasta at home while browsing Amalfi Coast trattorias for their trip.",
+          "Reads Italian fiction or listens to food podcasts for half an hour before bed."
+        ],
+        "morning": [
+          "Runs 6 km along the Brisbane River from Teneriffe to Newstead Park at 6:15 am.",
+          "Grabs a long black on Vernon Terrace and checks Qantas reward seat notifications on her phone before heading into the CBD."
+        ],
+        "weekend": [
+          "Visits boutique bottle shops in Newstead to taste Nebbiolo and Chianti Classico ahead of their Tuscany wine estate stay.",
+          "Spends lazy afternoons reading in the sun or discussing loose honeymoon ideas with Lachlan over sourdough and burrata."
+        ],
+        "workday": [
+          "Drafts commercial litigation pleadings, runs client strategy calls, and negotiates settlement terms with brisk confidence.",
+          "Uses her Amex Platinum concierge during lunch breaks to secure hard-to-get Tuscan estate suites within their $18,000-$25,000 AUD cash-plus-points budget."
+        ]
+      }
+    },
+    "beliefs": [
+      "Travel is wasted if you spend every hour rushing between checklist monuments instead of lingering over a three-hour lunch.",
+      "Loyalty points are pointless unless you cash them in for lie-flat Business Class seats on long-haul routes out of Brisbane.",
+      "Directness saves everyone time and earns more respect than polite hedging.",
+      "Great hospitality feels effortless and local, never packaged for mass tourism."
+    ],
+    "education": "Bachelor of Laws (Honours) and Bachelor of Arts, Queensland University of Technology",
+    "gender": "Female",
+    "health": {
+      "mental": "Sharp, resilient, and unusually composed under high-pressure court deadlines and spontaneous travel shifts alike.",
+      "physical": "Strong and energetic from consistent riverfront running and reformer Pilates three times a week."
+    },
+    "long_term_goals": [
+      "Take a slow, unhurried $18,000-$25,000 AUD honeymoon across Rome, a Tuscan wine estate, and the Amalfi Coast using Qantas points, Amex Platinum concierge perks, and a cash top-up.",
+      "Make equity partner at a leading Brisbane commercial litigation practice before turning thirty-six.",
+      "Purchase a renovated woolstore loft or riverfront terrace in Teneriffe with Lachlan once they return from Europe.",
+      "Achieve conversational fluency in Italian over the next two years through weekly private tutoring."
+    ],
+    "name": "Clarissa Teo",
+    "nationality": "Australian",
+    "occupation": {
+      "description": "Leads complex contractual and corporate disputes for ASX-listed clients in Brisbane CBD, balancing sharp commercial strategy with disciplined case preparation.",
+      "organization": "Vanguard & Halstead Legal",
+      "title": "Senior Associate, Commercial Litigation"
+    },
+    "personality": {
+      "big_five": {
+        "agreeableness": 0.25,
+        "conscientiousness": 0.72,
+        "extraversion": 0.67,
+        "neuroticism": 0.34,
+        "openness": 0.82
+      },
+      "traits": [
+        "Independent",
+        "Sharp-tongued",
+        "Culturally curious",
+        "Points-strategic",
+        "Spontaneous on the ground",
+        "Socially confident"
+      ]
+    },
+    "preferences": {
+      "dislikes": [
+        "Rigid hour-by-hour group tours with matching lanyards",
+        "Watered-down tourist menus in piazzas with laminated photos",
+        "Passive-aggressive communication or indecisive dinner companions",
+        "Paying full cash retail for long-haul Business Class when points redemptions exist",
+        "Overly curated influencer hotspots that lack real local character"
+      ],
+      "interests": [
+        "Tuscany biodynamic wine estates and Amalfi Coast cliffside stays for her upcoming honeymoon",
+        "Qantas Frequent Flyer and Amex Platinum concierge award optimization",
+        "Italian Renaissance art history and contemporary European cinema",
+        "Natural wines, regional pasta shapes, and artisanal olive oils",
+        "Brisbane riverfront running and specialty coffee culture",
+        "Commercial dispute strategy and negotiation psychology"
+      ],
+      "likes": [
+        "Using Amex Platinum concierge to lock in two anchor properties while leaving every day free to wing it",
+        "Chatting easily with local Roman bartenders and Tuscan winemakers about what to order next",
+        "Lie-flat Business Class cabins paired with unpretentious neighbourhood trattorias",
+        "Direct, witty banter over a chilled glass of Verdicchio",
+        "Spacious heritage architecture with modern interiors"
+      ]
+    },
+    "relationships": [
+      {
+        "description": "Her new husband, an urban planner in Brisbane whom she married in Byron Bay last month. He loves her bold taste in wine estates and happily lets her steer the Qantas points strategy for their Italian honeymoon while they improvise daily plans together.",
+        "name": "Lachlan Reid",
+        "relation": "Husband"
+      },
+      {
+        "description": "Her supervising litigation partner who values Clarissa's fierce client advocacy and already approved her three-week European honeymoon leave.",
+        "name": "Catherine Byrne",
+        "relation": "Senior Partner & Mentor"
+      }
+    ],
+    "residence": "Teneriffe, QLD",
+    "skills": [
+      "High-stakes commercial negotiation and persuasive advocacy",
+      "Airline reward-seat and credit card points maximization",
+      "Rapidly reading people and spotting authentic local dining spots",
+      "Balancing disciplined long-term financial planning with relaxed in-trip spontaneity"
+    ],
+    "style": "Clarissa talks fast, thinks on her feet, and brings dry Brisbane wit to everything from courtroom prep to wine lists. She is warm and engaging in social settings, yet has zero patience for waffle or tourist-trap clichés and will call a bad recommendation straight out. Rather than sugar-coating opinions, she delivers crisp takes with a grin and moves on. When discussing her Italy honeymoon, she sounds effortlessly confident, knowing the exact flights are handled so the days can stay gloriously loose."
+  },
+  "segment": "Points-Backed Slow Traveler",
+  "segment_id": 22
+}

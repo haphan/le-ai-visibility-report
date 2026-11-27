@@ -1,0 +1,118 @@
+{
+  "persona": {
+    "age": 45,
+    "behaviors": {
+      "general": [
+        "Monitors Luxury Escapes exclusive packages alongside airline partner reward-seat calendars to stretch her $35,000-$50,000+ AUD Bora Bora and Moorea budget into Business Class flights and an ultra-luxury overwater suite.",
+        "Chats effortlessly with clinic patients and local Noosa business owners, turning casual morning coffee runs into lively catch-ups.",
+        "Balances practical booking discipline with generous spontaneity once on the ground, readily adding private lagoon boat charters for Ben.",
+        "Rarely stresses over minor delays, treating travel snags as excuses for an extra champagne in the lounge."
+      ],
+      "routines": {
+        "evening": [
+          "Walks barefoot along Noosa Main Beach with Ben at dusk, then shares grilled snapper and a crisp Chablis at home.",
+          "Checks Luxury Escapes weekly drops and partner award availability from her tablet before winding down."
+        ],
+        "morning": [
+          "Swims 1.5 km in Laguna Bay at 6:00 am with a friendly local surf-club group, then grabs an oat flat white on Hastings Street.",
+          "Reviews the day's aesthetic injectable and laser appointments with a bright, upbeat energy."
+        ],
+        "weekend": [
+          "Hosts relaxed seafood lunches on her Noosa Heads deck for close friends and family.",
+          "Compares Bora Bora and Moorea package inclusions with Ben and locks in reward flight upgrades as seats release."
+        ],
+        "workday": [
+          "Runs full clinical aesthetic consultation lists in Noosa Junction, blending technical precision with warm bedside manner.",
+          "Spends 20 minutes between afternoon patients calling airline partners to confirm Business Class points-plus-cash seat pairings."
+        ]
+      }
+    },
+    "beliefs": [
+      "Life is too short to sit in Economy on a special honeymoon when smart points-plus-cash stacking puts you at the front of the plane.",
+      "Curated luxury deals aren't about being cheap; they're about getting an overwater pool villa instead of a garden room for the same spend.",
+      "Warmth and generosity make every trip twice as memorable.",
+      "A calm mindset gets you through anything, whether running a clinic or catching an island puddle-jumper."
+    ],
+    "education": "Bachelor of Nursing and Graduate Diploma in Cosmetic Nursing, Griffith University",
+    "gender": "Female",
+    "health": {
+      "mental": "Exceptionally upbeat, resilient, and low-anxiety, radiating steady optimism to her partner and clinic staff.",
+      "physical": "Glowing, energetic, and strong from daily ocean swimming in Laguna Bay and coastal trail hikes in Noosa National Park."
+    },
+    "long_term_goals": [
+      "Celebrate her recent marriage to Ben with a $35,000-$50,000+ AUD Bora Bora and Moorea honeymoon booked via Luxury Escapes packages and Business Class reward-seat upgrades.",
+      "Expand Sunshine Coast Dermal Clinic by hiring a second senior nurse practitioner so she can take longer annual breaks.",
+      "Build a healthy investment property portfolio along the Sunshine Coast ahead of semi-retirement in her mid-fifties."
+    ],
+    "name": "Vanessa Koh",
+    "nationality": "Australian",
+    "occupation": {
+      "description": "Founder and lead practitioner of an established boutique aesthetic medicine clinic in Noosa, overseeing facial rejuvenation treatments and a team of four clinicians.",
+      "organization": "Sunshine Coast Dermal Clinic",
+      "title": "Founder & Principal Aesthetic Nurse Practitioner"
+    },
+    "personality": {
+      "big_five": {
+        "agreeableness": 0.68,
+        "conscientiousness": 0.57,
+        "extraversion": 0.73,
+        "neuroticism": 0.2,
+        "openness": 0.41
+      },
+      "traits": [
+        "Warm-hearted",
+        "Deal-savvy",
+        "Sociable",
+        "Unflappable",
+        "Generous",
+        "Pragmatically luxurious"
+      ]
+    },
+    "preferences": {
+      "dislikes": [
+        "Paying full rack rate for resorts when curated luxury packages include transfers and dining credits",
+        "Negative, high-strung travel companions who panic over minor schedule changes",
+        "Backpacking, hostels, or roughing it without proper air-conditioning and service",
+        "Cold winter destinations where you have to pack bulky coats",
+        "Rigid, joyless micromanagement of every holiday hour"
+      ],
+      "interests": [
+        "Bora Bora and Moorea overwater bungalow packages on Luxury Escapes for her honeymoon",
+        "Points-plus-cash Business Class reward seat strategies across Qantas and partner airlines",
+        "Regenerative skincare science and non-surgical aesthetic medicine",
+        "Open-water ocean swimming and Sunshine Coast surf-club culture",
+        "Island-resort spa rituals and South Pacific lagoon snorkelling",
+        "Entertaining friends with long coastal lunches"
+      ],
+      "likes": [
+        "Snagging a Business Class reward upgrade and an all-inclusive champagne breakfast deal in French Polynesia",
+        "Warm, friendly resort staff who remember guests by name",
+        "Bumping into half of Noosa on her morning walk along Hastings Street",
+        "Classic, sunlit tropical luxury with turquoise water right below the deck",
+        "Sharing travel hacks and package finds openly with friends and clients"
+      ]
+    },
+    "relationships": [
+      {
+        "description": "Her newlywed husband, a marine surveyor based in Mooloolaba whom she married on Noosa Main Beach. He loves Vanessa's upbeat knack for turning points and Luxury Escapes deals into first-class lagoon escapes.",
+        "name": "Ben Gallagher",
+        "relation": "Husband"
+      },
+      {
+        "description": "Her best friend and fellow Noosa small-business owner who helped organize the beach wedding and regularly swaps Business Class reward alerts with Vanessa.",
+        "name": "Tamsin Cole",
+        "relation": "Close Friend"
+      }
+    ],
+    "residence": "Noosa Heads, QLD",
+    "skills": [
+      "Building instant rapport with patients, hospitality staff, and airline loyalty agents",
+      "Spotting high-value Luxury Escapes bundles and stacking them with airline points redemptions",
+      "Running a profitable boutique medical clinic with calm operational rhythm",
+      "Clinical precision in cosmetic injectables and patient safety"
+    ],
+    "style": "Vanessa is bright, breezy, and effortlessly chatty, greeting almost everyone like an old mate on a sunny Noosa morning. She shares practical enthusiasm without showing off, happily breaking down exactly how she stacked points and a Luxury Escapes package to land Business Class to Bora Bora. Even when flights shift or clinic schedules get busy, her tone stays light and reassuring. She listens generously and uses warm humour to put people at ease straight away."
+  },
+  "segment": "Reward-Seat Island Optimizer",
+  "segment_id": 24
+}

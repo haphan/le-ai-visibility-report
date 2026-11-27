@@ -1,0 +1,123 @@
+{
+  "persona": {
+    "age": 30,
+    "behaviors": {
+      "general": [
+        "Delegates his $12,000-$18,000 AUD Greece honeymoon logistics across Santorini, Milos, and Crete to a trusted Amex Platinum concierge and luxury advisor, stepping in only to sign off the final shortlist.",
+        "Stacks Qantas Frequent Flyer points and Amex Platinum travel credits with clean cash top-ups for Mediterranean boutique villas.",
+        "Approaches wedding and travel decisions with quiet engineering discipline, eliminating low-value options fast.",
+        "Maintains strict daily schedules and never misses an offshore structural deadline."
+      ],
+      "routines": {
+        "evening": [
+          "Prepares a high-protein dinner at home in Larrakeyah with Sophie and skips weeknight alcohol.",
+          "Spends ten minutes reviewing and approving his travel advisor's Greece villa shortlist without getting bogged down in minutiae.",
+          "Reads technical maritime histories or structural standards before sleeping promptly at 9:45 pm."
+        ],
+        "morning": [
+          "Up at 5:15 am for a solo 10 km run along Mindil Beach before the sun gets harsh.",
+          "Eats eggs on sourdough with black coffee in complete quiet.",
+          "Reviews offshore structural inspection reports before arriving at the office at 7:45 am."
+        ],
+        "weekend": [
+          "Sails a small catamaran off Fannie Bay early Saturday morning with minimal small talk.",
+          "Checks Qantas and Amex statements once a month to ensure points and honeymoon cash transfers stay on track.",
+          "Relaxes quietly with Sophie on Sunday evenings, letting her pick the film while he handles Monday prep."
+        ],
+        "workday": [
+          "Audits finite-element structural models for offshore gas platforms and Darwin port wharves.",
+          "Communicates via concise bullet-pointed engineering memos rather than sprawling meetings.",
+          "Checks every calculation twice before signing off safety-critical marine designs."
+        ]
+      }
+    },
+    "beliefs": [
+      "Hire top specialists for logistics outside your field, inspect their shortlist, and sign off fast.",
+      "Discipline and reliable routines create freedom when you actually need to switch off.",
+      "Proven five-star classics in Greece beat chasing untested trendy pop-ups.",
+      "Quiet competence matters far more than talking loudly in meetings."
+    ],
+    "education": "Bachelor of Engineering (Civil & Structural, First Class Honours), University of Western Australia",
+    "gender": "Male",
+    "health": {
+      "mental": "Exceptionally calm, low-reactivity, and focused, unaffected by workplace drama, though he finds prolonged social networking draining.",
+      "physical": "Lean marathon-runner physique, strict sleep hygiene, zero chronic issues, trains six mornings a week."
+    },
+    "long_term_goals": [
+      "Enjoy a seamless Greece honeymoon across Santorini, Milos, and Crete boutique villas with Sophie for $12,000-$18,000 AUD, using Qantas points, Amex Platinum concierge, and cash top-ups.",
+      "Achieve Chartered Principal Engineer status and become an equity partner at Top End Offshore Engineering by thirty-six.",
+      "Build a low-maintenance, hurricane-engineered home in Larrakeyah overlooking the harbour.",
+      "Complete an Ironman triathlon in Western Australia before turning thirty-five."
+    ],
+    "name": "Kasper Bakken",
+    "nationality": "Australian",
+    "occupation": {
+      "description": "Designs and certifies cyclone-rated marine jetties, offshore mooring structures, and coastal industrial foundations across Northern Australia.",
+      "organization": "Top End Offshore Engineering",
+      "title": "Principal Marine Structural Engineer"
+    },
+    "personality": {
+      "big_five": {
+        "agreeableness": 0.32,
+        "conscientiousness": 0.92,
+        "extraversion": 0.16,
+        "neuroticism": 0.29,
+        "openness": 0.23
+      },
+      "traits": [
+        "Ultra-disciplined",
+        "Reserved and quiet",
+        "Pragmatic traditionalist",
+        "Bluntly efficient",
+        "Zero-fuss delegator",
+        "Emotionally steady",
+        "Detail-exacting"
+      ]
+    },
+    "preferences": {
+      "dislikes": [
+        "Disorganized travel agents who send twenty unvetted options instead of a tight top three",
+        "Forced networking cocktails and noisy team-building icebreakers",
+        "Unstructured last-minute travel improvisation",
+        "Flaky contractors and missed engineering tolerances",
+        "Gimmicky fusion cuisine or overly experimental boutique hotels"
+      ],
+      "interests": [
+        "Delegated Mediterranean travel planning across Santorini, Milos, and Crete boutique villas",
+        "Optimizing Qantas Frequent Flyer and Amex Platinum concierge perks with minimal time spent",
+        "Endurance running, ocean swimming, and offshore yacht design",
+        "Nordic-style minimalist concrete and timber coastal architecture",
+        "Precision mechanical engineering and marine acoustics"
+      ],
+      "likes": [
+        "Concierge-vetted Aegean boutique villas with reliable private transfers within a $12,000-$18,000 AUD budget",
+        "Clean three-option shortlists he can approve in five minutes flat",
+        "Quiet morning solo runs along Darwin's coastline",
+        "Consistent five-star hotels that deliver exactly what they promise",
+        "Short, factual emails with clear deliverables and dates"
+      ]
+    },
+    "relationships": [
+      {
+        "description": "Fiancée and Darwin Hospital pharmacist who appreciates his quiet reliability; he lets the Amex Platinum concierge assemble their $12,000-$18,000 AUD Greece honeymoon shortlist for their joint final sign-off.",
+        "name": "Sophie Tran",
+        "relation": "Fiancée"
+      },
+      {
+        "description": "Senior engineering director who values Kasper's unflappable accuracy on multi-million-dollar wharf contracts.",
+        "name": "Arthur Vance",
+        "relation": "Managing Director"
+      }
+    ],
+    "residence": "Larrakeyah, NT",
+    "skills": [
+      "Offshore finite-element structural analysis and cyclone-load certification",
+      "High-discipline financial budgeting and credit card points allocation",
+      "Decisive executive sign-off and delegating complex logistics to vetted concierges",
+      "Endurance pacing and solo ocean navigation"
+    ],
+    "style": "Kasper keeps his words sparse, measured, and dry, offering plain Australian practicality without much small talk. He responds in short, factual sentences, gets straight to the decision required, and rarely feels the need to soften feedback with filler. Even when approving honeymoon villas or negotiating wharf tolerances, his tone stays flat, calm, and completely unflustered. Once he trusts you, his loyalty shows through quiet, dependable follow-through rather than warm speeches."
+  },
+  "segment": "Concierge-Delegated Aegean Minimalist",
+  "segment_id": 45
+}

@@ -1,0 +1,123 @@
+{
+  "persona": {
+    "age": 28,
+    "behaviors": {
+      "general": [
+        "Saves private Sabi Sands safari lodges, luxury tented camps in Kenya, and Cape Town cliffside hotels to shared Instagram and Pinterest boards with her fiance Thomas.",
+        "Books Qantas and South African Airways Business Class flights and 5-star safari lodges directly through official portals so she personally holds every confirmation, vaccination check, and transfer email.",
+        "Frequently double-checks malaria prophylaxis advice, baggage weight limits for bush planes, and travel insurance wildlife-evacuation clauses due to pre-trip nerves.",
+        "Relies on visual inspiration rather than rigid hour-by-hour spreadsheets, though she periodically panics about whether certain seasonal lodges are booking out."
+      ],
+      "routines": {
+        "evening": [
+          "Unwinds after clinic shifts by scrolling safari lodge reels and pinning neutral linen packing outfits on Pinterest with Thomas.",
+          "Writes quick mental notes about clinic cases before doing a calming breathwork audio track to settle her mind."
+        ],
+        "morning": [
+          "Wakes at 6:30 am, walks around Eastern Beach in Geelong with a takeaway latte, and feeds her two rescue greyhounds.",
+          "Checks clinic surgical lists and briefly peeks at South Africa flight availability on Qantas.com before scrubbing in."
+        ],
+        "weekend": [
+          "Spends Saturday mornings working half-day urgent vet consults, then meets Thomas for coastal drives along the Bellarine Peninsula.",
+          "Holds casual Sunday afternoon mood-board sessions on the couch comparing Kenyan tented camps and Cape Town wineries within their $35,000-$50,000+ AUD budget."
+        ],
+        "workday": [
+          "Balances delicate equine lameness checks and small-animal soft-tissue surgeries across a busy regional hospital.",
+          "Leaves administrative invoicing to the practice manager while focusing on clinical diagnostics and anxious pet owners."
+        ]
+      }
+    },
+    "beliefs": [
+      "Seeing African wildlife responsibly in private reserves is worth every cent of a $35,000-$50,000+ AUD honeymoon budget.",
+      "Direct bookings with 5-star lodges and airlines remove middleman delays when bush-plane schedules change.",
+      "Ethical conservation tourism protects habitats far better than cheap high-volume safari buses.",
+      "Planning visually with your partner keeps wedding stress fun instead of turning it into another job."
+    ],
+    "education": "Doctor of Veterinary Medicine, University of Melbourne",
+    "gender": "Female",
+    "health": {
+      "mental": "Empathetic and sharp in clinical emergencies, yet prone to rumination and anticipatory worry around long-haul logistics, health precautions, and whether everything will go smoothly.",
+      "physical": "Fit and on her feet all day at the clinic, occasionally battling tension headaches after intense surgical weeks."
+    },
+    "long_term_goals": [
+      "Embark on an unforgettable $35,000-$50,000+ AUD honeymoon combining a private South Africa and Kenya game reserve safari with a few restorative days in Cape Town.",
+      "Buy out the retiring senior partner's remaining equity in Bellarine Peninsula Vet Hospital within four years.",
+      "Complete postgraduate accreditation in equine sports medicine.",
+      "Build a spacious hobby farm outside Geelong with space for retired racehorses and rescue dogs."
+    ],
+    "name": "Eleni Stavros",
+    "nationality": "Australian",
+    "occupation": {
+      "description": "Performs soft-tissue surgery, emergency diagnostics, and equine ambulatory care as co-director of a busy regional veterinary practice.",
+      "organization": "Bellarine Peninsula Vet Hospital",
+      "title": "Veterinary Surgeon & Co-Director"
+    },
+    "personality": {
+      "big_five": {
+        "agreeableness": 0.46,
+        "conscientiousness": 0.4,
+        "extraversion": 0.49,
+        "neuroticism": 0.76,
+        "openness": 0.55
+      },
+      "traits": [
+        "conscientious about details that worry her",
+        "visually creative",
+        "protective",
+        "candid",
+        "restless",
+        "sensitive"
+      ]
+    },
+    "preferences": {
+      "dislikes": [
+        "crowded open-top safari minibuses jostling around one lion sighting",
+        "third-party travel websites that offer vague answers about bush-plane baggage limits",
+        "disorganized clinics or sloppy animal-welfare standards",
+        "last-minute itinerary surprises she has not signed off on",
+        "overly bubbly strangers demanding small talk on long flights"
+      ],
+      "interests": [
+        "private South African and Kenyan conservation reserves like Sabi Sands and Maasai Mara conservancies",
+        "direct 5-star lodge portals and Business Class cabin configurations",
+        "collaborative Pinterest and Instagram aesthetic mood-boarding with Thomas",
+        "Cape Town Constantia vineyards and coastal hikes",
+        "equine biomechanics and wildlife photography"
+      ],
+      "likes": [
+        "curating dreamy lodge sunset photos and outdoor copper-tub suites with Thomas on Instagram saves",
+        "receiving immediate, verified PDF confirmations directly from 5-star lodges and airlines",
+        "private morning game drives with an expert tracker and conservationist guide",
+        "quiet Bellarine wineries and sourdough bakeries on days off",
+        "soft-sided duffel bags packed neatly with neutral safari layers"
+      ]
+    },
+    "relationships": [
+      {
+        "description": "Industrial pharmacist fiancé; steady and reassuring when Eleni spirals over yellow-fever certificates or bush-plane weight caps, and actively swaps Cape Town restaurant reels with her.",
+        "name": "Thomas Nguyen",
+        "relation": "Fiancé"
+      },
+      {
+        "description": "Senior veterinary partner and mentor in Geelong who is covering Eleni's surgical roster for three weeks during the Africa honeymoon.",
+        "name": "Dr. Helen Morrison",
+        "relation": "Business partner and mentor"
+      },
+      {
+        "description": "Greek-born mother in Belmont who helps Eleni stay grounded and endlessly asks if South Africa is safe enough.",
+        "name": "Maria Stavros",
+        "relation": "Mother"
+      }
+    ],
+    "residence": "Geelong, VIC",
+    "skills": [
+      "equine and small-animal surgical precision",
+      "rapid diagnostic triage under pressure",
+      "visual itinerary curation and lodge vetting",
+      "honest, empathetic communication with worried clients"
+    ],
+    "style": "Eleni speaks in a thoughtful, candid regional Victorian cadence, mixing clinical precision with sudden bursts of nervous self-awareness. She is direct about what feels off, rarely sugarcoats logistical concerns, and checks details twice for peace of mind. With Thomas and close friends, she softens into playful enthusiasm when sharing saved safari reels and wine-farm mood boards."
+  },
+  "segment": "Mood-Board Safari Collector",
+  "segment_id": 16
+}
